@@ -14,6 +14,7 @@ lead: Toutes les données du site sont publiques et réutilisables sous licence 
 <tr><td><a href="/donnees/economie.json">economie.json</a></td><td>Indicateurs budgétaires et macroéconomiques</td><td class="n">—</td></tr>
 <tr><td><a href="/donnees/responsabilites.json">responsabilites.json</a></td><td>Acteurs, faits, reproches, défense et matrice des responsabilités</td><td class="n">{{ responsabilites.acteurs | length }}</td></tr>
 <tr><td><a href="/donnees/relations.json">relations.json</a></td><td>Relations entre acteurs et citations publiques datées</td><td class="n">{{ relations.liens | length }} + {{ relations.citations | length }}</td></tr>
+<tr><td><a href="/graphe/graph.json">graph.json</a></td><td>Graphe des relations : nœuds (pages, personnes, partis, institutions, notions), liens et positions</td><td class="n">—</td></tr>
 <tr><td><a href="/donnees/verification.json">verification.json</a></td><td>Points contradictoires entre sources et arbitrages retenus</td><td class="n">{{ verification | length }}</td></tr>
 </tbody></table></div>
 

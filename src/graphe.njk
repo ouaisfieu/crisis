@@ -1,0 +1,59 @@
+---
+title: Graphe des relations
+lead: Naviguez dans le site comme dans une carte. Chaque point est une page, une personne, un parti, une institution ou une notion ; chaque trait, un lien entre pages, une mention, une appartenance ou une relation conflictuelle.
+bodyClass: page-graph
+---
+<a id="g-base" href="/" hidden>Accueil</a>
+<div class="graph" id="graph-app" data-src="graph.json">
+  <div class="graph-toolbar">
+    <div class="graph-search" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="g-results">
+      <label class="sr-only" for="g-q">Chercher un nœud</label>
+      <input id="g-q" type="search" placeholder="Chercher : De Wever, kern, budget…  ( / )" autocomplete="off" aria-autocomplete="list" aria-controls="g-results">
+      <ul id="g-results" role="listbox" hidden></ul>
+    </div>
+    <button type="button" class="g-btn" id="g-filters-btn" aria-expanded="false" aria-controls="g-filters">Filtres</button>
+    <div class="g-zoom" role="group" aria-label="Zoom">
+      <button type="button" class="g-btn" id="g-zoom-in" aria-label="Zoomer">+</button>
+      <button type="button" class="g-btn" id="g-zoom-out" aria-label="Dézoomer">−</button>
+      <button type="button" class="g-btn" id="g-fit" aria-label="Recadrer tout le graphe">⤢</button>
+    </div>
+  </div>
+
+  <div class="graph-filters" id="g-filters" hidden>
+    <fieldset>
+      <legend>Afficher</legend>
+      <div id="g-types" class="g-chips"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Liens</legend>
+      <div id="g-kinds" class="g-checks"></div>
+      <label class="g-check"><input type="checkbox" id="g-weak"> Montrer aussi les mentions isolées</label>
+      <label class="g-check"><input type="checkbox" id="g-labels"> Toujours afficher les noms</label>
+    </fieldset>
+    <button type="button" class="g-link" id="g-reset">Réinitialiser</button>
+  </div>
+
+  <canvas id="g-canvas" tabindex="0" aria-label="Graphe interactif. Utilisez la recherche ou la vue en liste sous le graphe pour une navigation au clavier."></canvas>
+  <div class="graph-tip" id="g-tip" hidden></div>
+
+  <aside class="graph-panel" id="g-panel" hidden aria-live="polite">
+    <button type="button" class="g-close" id="g-close" aria-label="Fermer le panneau">×</button>
+    <div id="g-panel-body"></div>
+  </aside>
+
+  <p class="graph-hint small" id="g-hint">Survolez un point pour voir ses liens · cliquez pour l'explorer · double-cliquez pour ouvrir la page · glissez pour déplacer · molette ou pincement pour zoomer.</p>
+  <noscript><p class="note">Le graphe nécessite JavaScript. Le contenu reste accessible par le menu et la <a href="/glossaire/">liste des notions</a>.</p></noscript>
+</div>
+
+<details class="graph-list-wrap">
+  <summary>Vue en liste (accessible au clavier et aux lecteurs d'écran)</summary>
+  <div id="g-list"><p class="small">Chargement…</p></div>
+</details>
+
+<div class="prose">
+<h2>Comment le graphe est construit</h2>
+<p>Il est recalculé à chaque mise à jour du site. Les <strong>liens entre pages</strong> sont les liens internes du texte. Les <strong>mentions</strong> relient une page à une personne, un parti, une institution ou une notion du <a href="/glossaire/">glossaire</a> chaque fois que son nom apparaît dans le texte, hors listes de sources ; l'épaisseur du trait suit le nombre de mentions, et les mentions uniques sont masquées par défaut pour garder la carte lisible. Les <strong>appartenances</strong> relient une personne à son parti, et les <strong>relations conflictuelles</strong> reprennent les neuf relations documentées dans <a href="/relations/">Relations &amp; médias</a>. La taille d'un point reflète son nombre de liens : elle dit de qui et de quoi le site parle le plus, pas qui pèse le plus dans la crise.</p>
+<p class="small">Données brutes : <a href="graph.json">graph.json</a>.</p>
+</div>
+
+<script type="module" src="/assets/js/graph.js"></script>

@@ -8,6 +8,7 @@
   "nav": [
     { "url": "/", "label": "L'essentiel" },
     { "url": "/suivi/", "label": "Et maintenant ?" },
+    { "url": "/graphe/", "label": "Graphe" },
     { "url": "/chronologie/", "label": "Chronologie" },
     { "url": "/chute/", "label": "La chute" },
     { "url": "/responsabilites/", "label": "Responsabilités" },

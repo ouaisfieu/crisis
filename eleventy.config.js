@@ -1,4 +1,5 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { buildGraph } from "./scripts/build-graph.js";
 
 const esc = (s) =>
   String(s ?? "")
@@ -151,6 +152,12 @@ export default function (eleventyConfig) {
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/(^-|-$)/g, "")
   );
+
+  // Graphe des relations : calculé à partir des pages rendues et des données.
+  eleventyConfig.on("eleventy.after", ({ results, dir }) => {
+    const r = buildGraph(results, { outDir: dir.output });
+    console.log(`[graphe] ${r.nodes} nœuds, ${r.links} liens`);
+  });
 
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
