@@ -1,0 +1,72 @@
+---
+title: Budget et économie
+lead: La chute ne règle rien au problème de fond. Sans nouvelles mesures, le déficit se creuserait jusqu'en 2029 et la dette approcherait 117 % du PIB.
+---
+<div class="prose">
+<p>Les deux grandes institutions de prévision s'accordent sur la direction : le déficit se creuse après 2026 et la dette grimpe vers 115-117 % du PIB. Leurs chiffres diffèrent en raison de dates d'arrêt et d'hypothèses différentes. Les projections de la Banque nationale (BNB), arrêtées le 30 novembre et publiées le 18 décembre, <strong>n'intègrent pas</strong> le paquet de 10 milliards resté sans accord.</p>
+</div>
+
+<h2>Le déficit public à politique inchangée</h2>
+{% barres [
+  {label: "2025", values: [5.2, null]},
+  {label: "2026", values: [4.7, 5.2]},
+  {label: "2027", values: [5.1, 5.5]},
+  {label: "2028", values: [5.8, 5.7]},
+  {label: "2029", values: [6.4, null]}
+], { series: ["BNB (décembre 2026)", "Commission (novembre 2026)"], unit: " %", max: 7, title: "Déficit public en % du PIB, projections BNB et Commission européenne", threshold: 3 } %}
+<p class="chart-cap">Déficit en % du PIB (valeurs positives). La ligne pointillée marque la référence européenne de 3 %. 2025 est un réalisé ; la Commission ne publie pas 2029.</p>
+
+<h2>La dette publique</h2>
+{% barres [
+  {label: "2025", values: [108.1, null]},
+  {label: "2026", values: [109.3, 111.2]},
+  {label: "2027", values: [110.5, 113.4]},
+  {label: "2028", values: [113.4, 115.8]},
+  {label: "2029", values: [117.0, null]}
+], { series: ["BNB (décembre 2026)", "Commission (novembre 2026)"], unit: " %", max: 120, title: "Dette publique en % du PIB, projections BNB et Commission européenne" } %}
+
+<h2>Tableau complet</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Indicateur</th>{% for a in economie.bnb.annees %}<th class="n">{{ a }}</th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for l in economie.bnb.lignes %}<tr><td>{{ l.l }}</td>{% for v in l.v %}<td class="n">{{ v | num }}</td>{% endfor %}</tr>{% endfor %}
+  </tbody>
+</table></div>
+<p class="small">Sources : <a href="https://www.nbb.be/en/publications-research/publications/economic-and-financial-publications/macroeconomic-projections-belgium">BNB, projections de décembre 2026</a> · <a href="https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/belgium/economic-forecast-belgium_en">Commission européenne, prévisions d'automne (17/11/2026)</a>. Les charges d'intérêts sont calculées comme l'écart entre solde primaire et solde de financement publiés par la BNB.</p>
+
+<div class="prose">
+<h2>« L'argent est épuisé »</h2>
+<p>Le 18 décembre, le gouverneur de la BNB Pierre Wunsch a estimé que les 10 milliards « auraient suffi à rassurer les marchés », mais qu'il faudrait environ <strong>25 milliards, soit quelque 5 milliards par an</strong>, pour repasser sous 3 % de déficit. Il prévient que les partis qui promettraient pendant la campagne plus de dépenses et moins d'impôts « ne seront pas crédibles », et que l'arbitrage sur les soins de santé relève d'« un choix politique ».</p>
+<p>Un calcul simple confirme l'ordre de grandeur : un déficit de 6,4 % en 2029 représente environ 47 milliards. Les 10 milliards en couvraient environ 1,4 point de PIB et auraient ramené le déficit vers 5 %.</p>
+<span class="src"><a href="https://brusselssignal.eu/2026/12/belgium-is-out-of-money-warns-national-bank-governor/">Brussels Signal, 18/12/2026</a> · <a href="https://www.lalibre.be/economie/conjoncture/2026/12/18/deficit-budgetaire-le-cri-dalarme-de-pierre-wunsch-au-mr-et-a-vooruit-6QJSBBAWYNFONNOTB6D3WE4RI4/">La Libre, 18/12/2026</a></span>
+
+<h2>La surveillance européenne</h2>
+<p>La Belgique est sous <strong>procédure européenne pour déficit excessif depuis juillet 2024</strong>. Elle a manqué l'échéance du 15 octobre 2026 pour son projet de plan budgétaire. Selon l'ancien secrétaire d'État Mathieu Michel (MR), la Commission a maintenu la procédure « en suspens » le 24 novembre ; cette formule n'est confirmée par aucun document de la Commission consulté. Aucune réaction officielle de la Commission ni d'une agence de notation postérieure au 12 décembre n'a été trouvée.</p>
+<p>La Libre relève que l'objectif de déficit était déjà passé de 3 % à 4,2 % du PIB à l'automne 2025, et conteste les quelque 30 milliards d'assainissement que revendiquent Bouchez et Verougstraete.</p>
+<span class="src"><a href="https://www.brusselstimes.com/2410440/european-commission-interest-costs-to-increase-belgiums-budget-deficit-in-2027">Brussels Times, 17/11/2026</a> · <a href="https://www.lalibre.be/belgique/politique-belge/2026/12/19/larizona-ou-lhistoire-dune-promesse-budgetaire-jamais-honoree-ILYPI75AHVGGFGZHFTYF3NXLFE/">La Libre, 19/12/2026</a></span>
+
+<h2>Notes de crédit et taux</h2>
+</div>
+<div class="table-wrap"><table>
+  <thead><tr><th>Agence</th><th>Note</th><th>Perspective</th><th>Dernière action connue</th></tr></thead>
+  <tbody>{% for n in economie.notes %}<tr><td>{{ n.a }}</td><td>{{ n.n }}</td><td>{{ n.p }}</td><td>{{ n.d }}</td></tr>{% endfor %}</tbody>
+</table></div>
+<div class="prose">
+<p class="small">Toutes ces décisions sont <strong>antérieures</strong> à la chute du 12 décembre : elles ne valident pas la situation actuelle. Moody's (avril 2026) mettait aussi en cause les finances des régions et la faible coordination entre niveaux de pouvoir ; la Wallonie a été dégradée de A3 à Baa1. Sources : <a href="https://www.lalibre.be/belgique/politique-belge/2026/04/21/victime-de-la-degradation-de-la-note-federale-par-moodys-la-notation-de-la-wallonie-baisse-egalement-I3ZCN67RUJGP5GUF32AYYYX7OA/">La Libre, 21/04/2026</a> ; Agence fédérale de la Dette (à vérifier pour les dates exactes).</p>
+<p>Le rendement de l'obligation belge à dix ans (OLO) tourne autour de 4 % ; il a gagné environ 15 points de base dans la semaine qui a suivi la chute, pour clôturer vers 4,15 % le 18 décembre selon Investing.com. Ce chiffre de marché, cité par un seul dossier, n'a pas été revérifié.</p>
+
+<h2>Inflation, indexation et pouvoir d'achat</h2>
+<p>La BNB projette une inflation de 3,7 % en 2026 et 3,8 % en 2027, liée aux prix de l'énergie et au conflit au Moyen-Orient, et un recul du revenu disponible réel des ménages de 1,4 % en 2026. Avec une inflation élevée, chaque report d'indexation coûte davantage aux ménages et rapporte davantage au budget, d'où l'intensité du conflit sur l'index. Aucune étude indépendante de l'effet net des mesures de l'Arizona sur le pouvoir d'achat n'a été trouvée.</p>
+
+<h2>Les régions ne sont pas à l'abri</h2>
+<ul>
+  <li><strong>Bruxelles</strong> : budget 2027 voté le 18 décembre, déficit prévu d'environ 719 millions, objectif d'équilibre en 2029. S&P maintient la note A, perspective négative.</li>
+  <li><strong>Wallonie</strong> : dégradée par Moody's en avril 2026 (Baa1).</li>
+  <li><strong>Flandre</strong> : restait à 865 millions de l'équilibre en février 2026 ; vise l'équilibre en 2027.</li>
+</ul>
+<span class="src"><a href="https://www.lalibre.be/economie/conjoncture/2026/09/29/sp-maintient-la-note-de-la-region-bruxelloise-a-a-avec-perspective-negative-24E4HSA5K5G6FPDU2ACUV4JEY4/">La Libre, 29/09/2026</a> · <a href="https://www.vrt.be/vrtnws/nl/2026/02/05/vlaamse-regering-is-nog-865-miljoen-euro-verwijderd-van-een-even/">VRT NWS, 05/02/2026</a></span>
+
+<h2>La défense</h2>
+<p>Les chiffres varient selon la définition : en comptabilité nationale, la Commission fait passer les dépenses de défense de 1,6 % du PIB en 2026 à 1,9 % en 2028 ; selon la définition de l'OTAN, la Belgique vise 2 % jusqu'en 2029. Le PTB qualifie ce budget de « tabou intouché » des négociations.</p>
+<span class="src"><a href="https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/belgium/economic-forecast-belgium_en">Commission européenne</a> · <a href="https://www.vrt.be/vrtnws/fr/2026/07/08/la-belgique-veut-consacrer-2-de-son-pib-a-la-defense-pour-la-2/">VRT NWS, 08/07/2026</a></span>
+</div>

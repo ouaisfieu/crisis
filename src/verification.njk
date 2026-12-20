@@ -1,0 +1,41 @@
+---
+title: Vérification et méthode
+lead: Ce site croise onze dossiers de recherche rédigés entre le 12 et le 20 décembre 2026 avec une vérification sur le web. Voici les contradictions relevées, comment elles ont été tranchées, et ce qui reste incertain.
+---
+<div class="prose">
+<h2>Méthode</h2>
+<ul>
+  <li><strong>Matière de départ</strong> : onze dossiers (synthèses, syllabus universitaires, revue de presse, baromètre des sondages) consacrés à la crise. Ils ont été comparés entre eux, fait par fait.</li>
+  <li><strong>Vérification</strong> : chaque point contradictoire ou absent d'une partie des dossiers a été recherché dans la presse belge (RTBF, La Libre, L'Avenir, DH, Paris Match, BX1, Bruzz), internationale (AP, Al Jazeera, Brussels Times, Brussels Signal) et les sources institutionnelles (BNB, ONEM, INASTI, SPF Justice, Commission européenne, Constitution).</li>
+  <li><strong>Hiérarchie</strong> : une source institutionnelle prime sur la presse ; une déclaration directe et datée prime sur un classement fait par un média ; une information plus récente prime sur une plus ancienne, sauf erreur manifeste.</li>
+  <li><strong>Neutralité</strong> : quand les récits divergent (qui a fait tomber le gouvernement ?), le site expose les versions avec leurs sources, sans trancher.</li>
+  <li><strong>Pas de circularité</strong> : les autres sites de l'auteur apparus dans les résultats de recherche n'ont pas été utilisés comme sources.</li>
+</ul>
+<h2>Les niveaux de fiabilité</h2>
+<p>{{ "confirme" | statut | safe }} plusieurs sources indépendantes ou une source officielle. {{ "probable" | statut | safe }} sources concordantes mais non officielles, ou déduction solide. {{ "attribue" | statut | safe }} une seule source, ou affirmation d'un acteur intéressé. {{ "conteste" | statut | safe }} sources contradictoires non départagées.</p>
+</div>
+
+<h2>Contradictions relevées et angles morts comblés</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Point</th><th>Ce que disent les sources</th><th>Ce que retient le site</th><th>Statut</th></tr></thead>
+  <tbody>
+  {% for v in verification %}<tr><td><strong>{{ v.point }}</strong>{% if v.angle %}<span class="tag-new" title="Angle mort comblé par la recherche web">nouveau</span>{% endif %}</td><td>{{ v.versions }}</td><td>{{ v.verdict }}</td><td>{{ v.statut | statut | safe }}</td></tr>{% endfor %}
+  </tbody>
+</table></div>
+<p class="small">« nouveau » : point absent ou incomplet dans une partie des dossiers de départ, complété par la recherche web du 20 décembre 2026.</p>
+
+<div class="prose">
+<h2>Ce qui reste à vérifier</h2>
+<ul>
+  <li>La date de l'élection et la liste des articles à réviser (Moniteur belge, lachambre.be, senate.be).</li>
+  <li>La composition exacte des groupes parlementaires sur dekamer.be (81 sièges pour la majorité sortante, déduit).</li>
+  <li>Le tableau budgétaire final, jamais publié officiellement.</li>
+  <li>La fiche technique complète du Grand Baromètre (Le Soir, RTL), pour trancher le score du PTB à Bruxelles.</li>
+  <li>Les recours contre la réforme des pensions devant la Cour constitutionnelle (annoncés, dépôt non vérifié).</li>
+  <li>Le statut précis de la procédure européenne de déficit excessif fin 2026.</li>
+  <li>Les suites judiciaires de l'affaire Verlinden, y compris une éventuelle audition comme suspecte.</li>
+  <li>Les heures de clôture des bureaux de vote et la date limite d'inscription des Belges de l'étranger en cas d'élection anticipée.</li>
+</ul>
+<h2>Signaler une erreur</h2>
+<p>Le site est un dépôt public : ouvrez une <a href="{{ site.repo }}/issues">issue</a> ou proposez une correction sur <a href="{{ site.repo }}">GitHub</a>, avec la source.</p>
+</div>

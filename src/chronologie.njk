@@ -1,0 +1,22 @@
+---
+title: Chronologie
+lead: De l'élection du 9 juin 2024 à la crise de décembre 2026. Filtrez par thème ; chaque entrée renvoie à ses sources et indique son degré de confirmation.
+---
+<div class="filters" role="group" aria-label="Filtrer par thème">
+  <button type="button" data-filter="all" aria-pressed="true">Tout</button>
+  {% for key, label in chronologie.categories %}<button type="button" data-filter="{{ key }}" aria-pressed="false">{{ label }}</button>{% endfor %}
+</div>
+{% set evs = chronologie.events | sort(false, false, "iso") %}
+<ol class="timeline">
+{% set lastYear = "" %}
+{% for e in evs %}
+  {% set y = e.iso | truncate(4, true, "") %}
+  {% if y != lastYear %}<li class="tl-year" aria-hidden="true">{{ y }}</li>{% set lastYear = y %}{% endif %}
+  <li class="tl-item" data-cat="{{ e.cat }}">
+    <span class="tl-date">{{ e.date }}</span><span class="tl-cat">{{ chronologie.categories[e.cat] }}</span>
+    <h3>{{ e.titre }}</h3>
+    <p>{{ e.texte }} {{ e.statut | statut | safe }}</p>
+    {{ e.sources | sources | safe }}
+  </li>
+{% endfor %}
+</ol>

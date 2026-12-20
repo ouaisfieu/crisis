@@ -1,0 +1,23 @@
+{
+  "title": "Crise politique belge",
+  "tagline": "Comprendre la chute du gouvernement De Wever et ce qui vient ensuite",
+  "updated": "20 décembre 2026",
+  "updatedIso": "2026-12-20",
+  "repo": "https://github.com/ouaisfieu/crisis",
+  "nav": [
+    { "url": "/", "label": "L'essentiel" },
+    { "url": "/chronologie/", "label": "Chronologie" },
+    { "url": "/chute/", "label": "La chute" },
+    { "url": "/verlinden/", "label": "Affaire Verlinden" },
+    { "url": "/budget/", "label": "Budget & économie" },
+    { "url": "/reformes/", "label": "Réformes" },
+    { "url": "/acteurs/", "label": "Partis" },
+    { "url": "/sondages/", "label": "Sondages" },
+    { "url": "/scenarios/", "label": "Scénarios" },
+    { "url": "/voter/", "label": "Voter en 2027" },
+    { "url": "/histoire/", "label": "Histoire" },
+    { "url": "/verification/", "label": "Vérification" },
+    { "url": "/glossaire/", "label": "Glossaire" },
+    { "url": "/sources/", "label": "Sources" }
+  ]
+}

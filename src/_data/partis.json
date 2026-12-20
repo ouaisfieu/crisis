@@ -1,0 +1,110 @@
+[
+  {
+    "id": "n-va", "nom": "N-VA", "complet": "Nieuw-Vlaamse Alliantie", "communaute": "néerlandophone", "famille": "Nationalistes flamands, droite",
+    "president": "Valerie Van Peel (depuis avril 2025)", "figures": "Bart De Wever (Premier ministre démissionnaire), Jan Jambon, Theo Francken, Axel Ronse (chef de groupe)",
+    "voix2024": 16.71, "sieges2024": 24, "groupe2026": 23, "role": "Majorité sortante",
+    "entites": "Flandre (ministre-président Matthias Diependaele)",
+    "budget": "Pas de nouvel impôt général ; De Wever, comme Premier ministre, a proposé une TVA à 22 % (abandonnée) et une « loi de stabilité » gelant l'indexation. Ces propositions de compromis ne sont pas le programme du parti.",
+    "sortie": "Refuse la dissolution le 13/12 ; le 17/12, De Wever privilégie la déclaration de révision (art. 195), qui ouvrirait une réforme de l'État.",
+    "ipsos": "22,2 % en Flandre (déc. 2026)"
+  },
+  {
+    "id": "vlaams-belang", "nom": "Vlaams Belang", "complet": "Vlaams Belang", "communaute": "néerlandophone", "famille": "Droite radicale à extrême droite, indépendantiste (Patriotes pour l'Europe)",
+    "president": "Tom Van Grieken (depuis 2014)", "figures": "Barbara Pas (cheffe de groupe)",
+    "voix2024": 13.77, "sieges2024": 20, "groupe2026": 20, "role": "Opposition (cordon sanitaire)",
+    "entites": "Aucune",
+    "budget": "Priorités affichées : pouvoir d'achat, impôts, sécurité, immigration ; scission de la fiscalité et de la sécurité sociale.",
+    "sortie": "Élections immédiates (« Het woord is nu aan de kiezer ») ; veut que tous les articles de la Constitution soient révisables.",
+    "ipsos": "30,0 % en Flandre (déc. 2026), record"
+  },
+  {
+    "id": "mr", "nom": "MR", "complet": "Mouvement réformateur", "communaute": "francophone", "famille": "Libéraux (Renew Europe)",
+    "president": "Georges-Louis Bouchez", "figures": "David Clarinval (vice-Premier), Sophie Wilmès (personnalité la plus populaire en Wallonie et à Bruxelles)",
+    "voix2024": 10.26, "sieges2024": 20, "groupe2026": 20, "role": "Majorité sortante",
+    "entites": "Wallonie (Adrien Dolimont), FWB, Bruxelles (Boris Dilliès)",
+    "budget": "Pas de nouvelles recettes au-delà de la règle d'un neuvième de l'effort ; veto sur la hausse de TVA ; nie tout saut d'index.",
+    "sortie": "Seul parti de la majorité opposé à la voie de l'art. 195 ; veut un « BDW II » et ramener Vooruit à la table.",
+    "ipsos": "21,6 % en Wallonie, 16,6 % à Bruxelles (déc. 2026)"
+  },
+  {
+    "id": "ps", "nom": "PS", "complet": "Parti socialiste", "communaute": "francophone", "famille": "Socialistes (S&D)",
+    "president": "Paul Magnette", "figures": "Pierre-Yves Dermagne (député)",
+    "voix2024": 8.04, "sieges2024": 16, "groupe2026": 16, "role": "Opposition",
+    "entites": "Bruxelles (depuis février 2026)",
+    "budget": "« Révolution fiscale » ; impôt sur la fortune, plus-values taxées plus fortement ; contre la limitation du chômage.",
+    "sortie": "Élections : « la seule issue logique » (17/12) ; met en garde contre des « manœuvres dilatoires ». Exclut de gouverner avec le PTB au fédéral.",
+    "ipsos": "28,1 % en Wallonie, 15,9 % à Bruxelles (déc. 2026)"
+  },
+  {
+    "id": "ptb-pvda", "nom": "PTB-PVDA", "complet": "Parti du travail de Belgique / Partij van de Arbeid", "communaute": "national", "famille": "Gauche radicale",
+    "president": "Raoul Hedebouw", "figures": "—",
+    "voix2024": 9.86, "sieges2024": 15, "groupe2026": 15, "role": "Opposition",
+    "entites": "Aucune",
+    "budget": "« Vraie taxe des millionnaires » (2 % au-delà de 5 M€, 3 % au-delà de 10 M€ en 2024) ; budget de la Défense qualifié de « tabou intouché ».",
+    "sortie": "Élections « dans les semaines et mois » ; contre « un nouveau round de querelles communautaires » ; prévient de « 500 à 600 jours de crise ».",
+    "ipsos": "24,5 % en Wallonie, 24,0 % à Bruxelles, 6,9 % en Flandre (déc. 2026)"
+  },
+  {
+    "id": "les-engages", "nom": "Les Engagés", "complet": "Les Engagés (ex-cdH)", "communaute": "francophone", "famille": "Centre (PPE)",
+    "president": "Yvan Verougstraete", "figures": "Maxime Prévot (vice-Premier), Vanessa Matz",
+    "voix2024": 6.77, "sieges2024": 14, "groupe2026": 14, "role": "Majorité sortante",
+    "entites": "Wallonie, FWB (ministre-présidente Elisabeth Degryse), Bruxelles",
+    "budget": "Contribution accrue du capital (1 à 1,5 Md€ des « épaules les plus larges ») ; moins d'économies en santé et en social.",
+    "sortie": "Souhaitait une relance ; « en route vers de nouvelles élections » (16/12) ; « moderniser » l'État plutôt qu'une grande réforme.",
+    "ipsos": "14,8 % en Wallonie, 10,7 % à Bruxelles (déc. 2026)"
+  },
+  {
+    "id": "vooruit", "nom": "Vooruit", "complet": "Vooruit (ex-sp.a)", "communaute": "néerlandophone", "famille": "Socialistes (S&D)",
+    "president": "Conner Rousseau", "figures": "Frank Vandenbroucke (vice-Premier, Santé), Melissa Depraetere (vice-ministre-présidente flamande)",
+    "voix2024": 8.11, "sieges2024": 13, "groupe2026": 13, "role": "Majorité sortante",
+    "entites": "Flandre, Bruxelles",
+    "budget": "Trois lignes rouges : pouvoir d'achat (indexation), soins de santé, contribution visible des plus grandes fortunes (1,5 puis 1,1-1,2 Md€).",
+    "sortie": "A refusé l'offre finale. Le 20/12, écarte un retour de l'Arizona et évoque une majorité N-VA, PS, Vooruit, CD&V, Les Engagés après le scrutin.",
+    "ipsos": "16,3 % en Flandre (déc. 2026), +3,4 points"
+  },
+  {
+    "id": "cdv", "nom": "CD&V", "complet": "Christen-Democratisch en Vlaams", "communaute": "néerlandophone", "famille": "Démocrates-chrétiens (PPE)",
+    "president": "Sammy Mahdi", "figures": "Vincent Van Peteghem (vice-Premier, Budget), Annelies Verlinden (Justice)",
+    "voix2024": 7.98, "sieges2024": 11, "groupe2026": 11, "role": "Majorité sortante",
+    "entites": "Flandre, Bruxelles",
+    "budget": "Défend l'offre finale (1,2 Md€ demandés aux plus riches, norme de croissance santé de 3 %, « pas de saut d'index »).",
+    "sortie": "Le plus hésitant : veut un BDW II, espère un accord « pendant la période de Noël ». Fragilisé par l'affaire Verlinden.",
+    "ipsos": "13,0 % en Flandre (déc. 2026)"
+  },
+  {
+    "id": "anders", "nom": "Anders", "complet": "Anders (ex-Open Vld, renommé le 19/01/2026)", "communaute": "néerlandophone", "famille": "Libéraux (Renew Europe)",
+    "president": "Frédéric De Gucht (depuis octobre 2025)", "figures": "Alexia Bertrand",
+    "voix2024": 5.45, "sieges2024": 7, "groupe2026": 6, "role": "Opposition",
+    "entites": "Bruxelles",
+    "budget": "Pas de hausse d'impôts, « moins de charges ».",
+    "sortie": "Seul parti d'opposition contre les élections (« le choléra ») ; s'offre pour remplacer Vooruit.",
+    "ipsos": "3,8 % en Flandre (déc. 2026)"
+  },
+  {
+    "id": "groen", "nom": "Groen", "complet": "Groen", "communaute": "néerlandophone", "famille": "Écologistes",
+    "president": "Aimen Horch (depuis mars 2026)", "figures": "Matti Vandemaele",
+    "voix2024": 4.65, "sieges2024": 6, "groupe2026": 6, "role": "Opposition (groupe Ecolo-Groen)",
+    "entites": "Bruxelles",
+    "budget": "Positions 2026 peu documentées dans les sources consultées.",
+    "sortie": "Salue la fin de l'expérience « De Wever-Rousseau » ; veut garder l'art. 23 (dignité humaine) hors de la liste de révision.",
+    "ipsos": "6,6 % en Flandre (déc. 2026)"
+  },
+  {
+    "id": "ecolo", "nom": "Ecolo", "complet": "Ecolo", "communaute": "francophone", "famille": "Écologistes",
+    "president": "Marie-Colline Leroy et Gilles Vanden Burre (coprésidence depuis mars 2026)", "figures": "Sarah Schlitz",
+    "voix2024": 2.93, "sieges2024": 3, "groupe2026": 3, "role": "Opposition (groupe Ecolo-Groen)",
+    "entites": "Aucune",
+    "budget": "Impôt sur les fortunes de plus d'1 M€, fin de la voiture de société (programme 2024).",
+    "sortie": "Élections rapides ; propose de limiter toute formation de gouvernement à trois mois.",
+    "ipsos": "7,2 % en Wallonie, 7,7 % à Bruxelles (déc. 2026)"
+  },
+  {
+    "id": "defi", "nom": "DéFI", "complet": "Démocrate fédéraliste indépendant", "communaute": "francophone", "famille": "Libéraux sociaux, défense des francophones",
+    "president": "Sophie Rohonyi", "figures": "François De Smet (seul député fédéral)",
+    "voix2024": 1.20, "sieges2024": 1, "groupe2026": 1, "role": "Opposition",
+    "entites": "Aucune",
+    "budget": "Précompte unique de 25 % sur les revenus du capital ; contre l'impôt sur la fortune (2024).",
+    "sortie": "Appelle les francophones à ne voter aucune déclaration de révision ; « les élections, ce n'est pas pour demain ».",
+    "ipsos": "5,4 % à Bruxelles (déc. 2026)"
+  }
+]

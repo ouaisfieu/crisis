@@ -1,0 +1,36 @@
+---
+title: Sondages
+lead: Le premier sondage réalisé juste après la chute annonce une Chambre plus fragmentée. Les intentions de vote ne se traduisent toutefois pas directement en sièges.
+---
+<div class="note info"><strong>Fiche technique</strong>{{ sondages.fiche }} <span class="src"><a href="https://www.bruzz.be/actua/politiek/peiling-ptb-pvda-grootste-brussel-mr-zakt-naar-plaats-drie-2026-12-19">Bruzz, 19/12/2026</a> · <a href="https://bx1.be/categories/politique/grand-barometre-le-ptb-reste-largement-en-tete-a-bruxelles-le-mr-passe-devant-le-ps/">BX1, 19/12/2026</a> · <a href="https://www.lavenir.net/actu/belgique/politique/2026/12/18/pour-quel-parti-voteraient-les-belges-demain-le-ptb-arrive-en-deuxieme-position-en-wallonie-sondage-OLCMS6PWDJCG7EUURDVYEFC42E/">L'Avenir/Belga, 18/12/2026</a></span></div>
+
+{% for r in sondages.regions %}
+<h2 id="{{ r.id }}">{{ r.nom }}</h2>
+{% set rows = [] %}
+{% for x in r.partis %}{% set rows = (rows.push({label: x.p, values: [x.dec, x.sep]}), rows) %}{% endfor %}
+{% barres rows, { series: ["Décembre 2026", "Septembre 2026"], unit: " %", max: 35, title: "Intentions de vote, " + r.nom + ", Ipsos septembre et décembre 2026", threshold: 5 } %}
+<p class="chart-cap">La ligne pointillée marque le seuil légal de 5 %, qui s'apprécie par circonscription et non par région. {{ r.note }}</p>
+<div class="table-wrap"><table>
+  <caption>{{ r.nom }} : tableau des valeurs</caption>
+  <thead><tr><th>Parti</th><th class="n">Sept. 2026</th><th class="n">Déc. 2026</th><th class="n">Écart</th></tr></thead>
+  <tbody>{% for x in r.partis %}<tr><td>{{ x.p }}</td><td class="n">{{ x.sep | num }}</td><td class="n">{{ x.dec | num }}</td><td class="n">{% set d = x.dec - x.sep %}{% if d > 0 %}+{% endif %}{{ d | num }}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% endfor %}
+
+<h2>Historique 2026</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Institut</th><th>Publication</th><th>Flandre</th><th>Wallonie</th><th>Bruxelles</th></tr></thead>
+  <tbody>{% for h in sondages.historique %}<tr><td><a href="{{ h.u }}">{{ h.s }}</a></td><td>{{ h.pub }}</td><td>{{ h.fl }}</td><td>{{ h.wa }}</td><td>{{ h.bxl }}</td></tr>{% endfor %}</tbody>
+</table></div>
+
+<div class="prose">
+<h2>Comment lire ces chiffres</h2>
+<ul>
+  <li><strong>Trois sondages régionaux, pas un sondage national.</strong> Les partis ne se présentent pas dans tout le pays (sauf le PTB-PVDA).</li>
+  <li><strong>Des voix aux sièges</strong> : les 150 sièges sont attribués dans onze circonscriptions, avec un seuil de 5 % et la méthode D'Hondt. Aucune projection en sièges n'a été vérifiée par ce site. Une projection relayée par 21News ramène l'Arizona de 81 à 72 sièges ; elle n'est pas méthodologiquement documentée.</li>
+  <li><strong>Un sondage « à chaud »</strong> : le terrain a commencé le jour de la chute. Selon des légendes attribuées à Ipsos sur un forum, non vérifiées, la vague combinerait un volet avant et un volet après la démission sans écart significatif.</li>
+  <li><strong>Des méthodes différentes</strong> : l'enquête académique De Stemming (UAntwerpen, mars-avril 2026, 5 354 répondants) ne relevait par rapport à 2024 qu'un gain significatif du PVDA et une perte significative d'Anders, sans évolution significative de la N-VA et du Vlaams Belang.</li>
+  <li><strong>Personnalités</strong> : Sophie Wilmès (MR) est la plus populaire en Wallonie (devant Hedebouw et Magnette) et à Bruxelles (devant De Wever et Magnette) ; en Flandre, De Wever devance Mahdi et Rousseau (cette dernière donnée n'est rapportée que par un agrégateur).</li>
+</ul>
+<span class="src"><a href="https://static-content.rtbf.be/uploader/pdf/f/7/f/beta_08fb18be05b498728ee1ff83293a44a4.pdf">Rapport De Stemming 2026</a> · <a href="https://www.allepeilingen.be/">AllePeilingen</a></span>
+</div>
