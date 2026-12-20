@@ -303,3 +303,16 @@ dl.gloss dd { margin: .2rem 0 0; max-width: 48rem; }
   .page-graph .page-head h1 { font-size: 1.5rem; }
   .page-graph .page-head .lead { font-size: .92rem; }
 }
+
+/* Fiches, citation, journal */
+.person-meta { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+.chip { display: inline-block; padding: .2rem .7rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: .88rem; text-decoration: none; color: var(--ink); }
+a.chip:hover { background: var(--surface-2); }
+.facts { max-width: 52rem; padding-left: 1.2rem; }
+.facts li { margin-bottom: .7rem; }
+.graph-link p { margin: .3rem 0; }
+.cite { color: var(--ink-2); }
+.cite-url { word-break: break-all; }
+.journal { list-style: none; padding: 0; max-width: 52rem; }
+.journal li { padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.journal .tl-date { margin-right: .4rem; }

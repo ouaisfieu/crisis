@@ -85,6 +85,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/.nojekyll": ".nojekyll" });
+  // Fichier de validation Google Search Console : copié tel quel, à la racine du site.
+  eleventyConfig.addPassthroughCopy("src/google*.html");
+  eleventyConfig.ignores.add("src/google*.html");
   // Données ouvertes : les fichiers JSON du site sont publiés tels quels.
   for (const f of ["chronologie", "partis", "sondages", "economie", "verification", "responsabilites", "relations", "agenda"]) {
     eleventyConfig.addPassthroughCopy({ [`src/_data/${f}.json`]: `donnees/${f}.json` });
@@ -142,6 +145,30 @@ export default function (eleventyConfig) {
     const m = String(iso).match(/^(\d{4}-\d{2}-\d{2})/);
     return m ? `${m[1]}T12:00:00Z` : "";
   });
+  // Fiches personnes : relations, déclarations et événements liés à une personne.
+  const mentions = (text, alias) =>
+    alias.some((a) => new RegExp(`(?<![\\p{L}])${a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}])`, "u").test(text || ""));
+  eleventyConfig.addFilter("personRelations", (liens, graphe, p) =>
+    (liens || []).flatMap((l) => {
+      const who = (name) => {
+        const a = graphe.relationsAlias[name];
+        if (a) return a;
+        return graphe.personnes.find((x) => x.nom === name)?.id || name;
+      };
+      const a = who(l.a), b = who(l.b);
+      if (a === p.id) return [{ ...l, autre: l.b }];
+      if (b === p.id) return [{ ...l, autre: l.a }];
+      return [];
+    })
+  );
+  eleventyConfig.addFilter("personQuotes", (citations, p) =>
+    (citations || []).filter((c) => c.qui === p.nom || c.qui.startsWith(p.nom + " ")));
+  eleventyConfig.addFilter("quotesAbout", (citations, p) =>
+    (citations || []).filter((c) => !(c.qui === p.nom || c.qui.startsWith(p.nom + " ")) && mentions(c.cible, p.alias)));
+  eleventyConfig.addFilter("personEvents", (events, p) =>
+    (events || []).filter((e) => mentions(`${e.titre} ${e.texte}`, p.alias)).sort((a, b) => a.iso.localeCompare(b.iso)));
+  eleventyConfig.addFilter("findBy", (arr, key, val) => (arr || []).find((x) => x[key] === val));
+
   eleventyConfig.addFilter("num", (n, d = 1) => fmt(n, d));
   eleventyConfig.addFilter("where", (arr, key, val) => (arr || []).filter((x) => x[key] === val));
   eleventyConfig.addFilter("slug", (s) =>

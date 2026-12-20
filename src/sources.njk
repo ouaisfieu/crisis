@@ -1,7 +1,31 @@
 ---
 title: Sources
-lead: Les sources principales du site, classées par type. Chaque page cite en outre ses sources au fil du texte.
+lead: Tous les documents cités par le site, leur répartition par langue et par média, puis les sources de référence classées par type. Chaque page cite en outre ses sources au fil du texte.
 ---
+{% set S = sourcesIndex %}
+<div class="stats" role="list">
+  <div class="stat" role="listitem"><div class="v">{{ S.total }}</div><div class="k">documents distincts cités sur le site</div></div>
+  <div class="stat" role="listitem"><div class="v">{{ S.medias.length }}</div><div class="k">médias, institutions et organisations</div></div>
+  {% for l in S.pressLang %}<div class="stat" role="listitem"><div class="v">{{ l.n }}</div><div class="k">articles de presse en {{ l.label | lower }}</div></div>{% endfor %}
+</div>
+
+<div class="note">
+  <strong>Un déséquilibre assumé, et à corriger</strong>
+  La presse francophone fournit l'essentiel des articles cités ; la presse flamande est très peu représentée, alors que la crise se joue d'abord entre partis flamands. Le site lit donc la crise surtout avec des yeux francophones. Ce biais est signalé ici plutôt que caché, et les prochaines mises à jour s'attacheront à le réduire.
+</div>
+
+<h2>Répartition par langue</h2>
+{% set rows = [] %}{% for l in S.byLang %}{% set rows = (rows.push({ label: l.label, values: [l.n] }), rows) %}{% endfor %}
+{% barres rows, { series: ["Documents cités"], unit: "", decimals: 0, title: "Documents cités par langue" } %}
+
+<h2>Par média et par institution</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Source</th><th>Langue</th><th>Type</th><th class="n">Documents</th></tr></thead>
+<tbody>
+{% for m in S.medias %}<tr><td><details><summary>{{ m.nom }}</summary><ul class="small">{% for x in m.liens %}<li><a href="{{ x.u }}" rel="noopener">{{ x.t }}</a></li>{% endfor %}</ul></details></td><td>{{ S.langues[m.langue] }}</td><td>{{ S.cats[m.cat] }}</td><td class="n">{{ m.n }}</td></tr>{% endfor %}
+</tbody></table></div>
+<p class="small">Calcul automatique à chaque mise à jour : tous les liens des données et des pages, dédoublonnés par adresse. La liste complète est dépliable sous chaque nom.</p>
+
 <div class="prose">
 <h2>Sources officielles et institutionnelles</h2>
 <ul>

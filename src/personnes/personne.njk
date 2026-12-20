@@ -1,0 +1,76 @@
+---
+pagination:
+  data: graphe.personnes
+  size: 1
+  alias: p
+  addAllPagesToCollections: true
+permalink: "/personnes/{{ p.id }}/"
+eleventyComputed:
+  title: "{{ p.nom }}"
+  lead: "{{ p.role }}"
+  description: "{{ p.nom }} dans la crise politique belge de 2026 : rôle, déclarations datées et sourcées, relations et responsabilités."
+---
+{% set parti = partis | findBy("id", p.parti) %}
+{% set rels = relations.liens | personRelations(graphe, p) %}
+{% set dits = relations.citations | personQuotes(p) %}
+{% set surlui = relations.citations | quotesAbout(p) %}
+{% set evs = chronologie.events | personEvents(p) %}
+{% set resp = responsabilites.acteurs | findBy("id", p.resp) if p.resp else null %}
+
+<p class="person-meta">
+  {% if parti %}<a class="chip" href="/acteurs/#{{ parti.id }}">{{ parti.nom }}</a>{% else %}<span class="chip">Sans parti</span>{% endif %}
+  <a class="chip" href="/graphe/?n=pers:{{ p.id }}">◎ Dans le graphe</a>
+  <a class="chip" href="/personnes/">Toutes les personnes</a>
+</p>
+
+{% if resp %}
+<h2>Responsabilité dans la crise</h2>
+{% if resp.nom != p.nom %}<p class="small">Fiche partagée : <strong>{{ resp.nom }}</strong> ({{ resp.qui }}).</p>{% endif %}
+<div class="prose">
+<p><strong>Pouvoir :</strong> {{ resp.pouvoir }}</p>
+<p><strong>Lecture du site :</strong> {{ resp.lecture }}</p>
+</div>
+{% if resp.nom == p.nom %}
+<h3>Faits établis</h3>
+<ul class="facts">
+{% for f in resp.faits %}<li>{{ f.texte }} {{ f.statut | statut | safe }} {{ f.sources | sources | safe }}</li>{% endfor %}
+</ul>
+{% endif %}
+<p><a href="/responsabilites/#{{ resp.id }}">Reproches, défense et matrice complète →</a></p>
+{% endif %}
+
+{% if rels.length %}
+<h2>Relations documentées</h2>
+<ul class="facts">
+{% for l in rels %}<li><strong>Avec {{ l.autre }}</strong> <span class="rel rel-{{ l.type }}">{{ l.label }}</span><br>{{ l.resume }} <a href="/relations/#{{ l.id }}">Épisodes datés →</a></li>{% endfor %}
+</ul>
+{% endif %}
+
+{% if dits.length %}
+<h2>Déclarations</h2>
+<div class="table-wrap"><table class="quotes">
+<thead><tr><th>Date</th><th>Canal</th><th>À propos de</th><th>Citation</th><th>Statut</th></tr></thead>
+<tbody>
+{% for c in dits %}<tr><td class="nowrap">{{ c.date }}</td><td>{{ c.canal }}</td><td>{{ c.cible }}</td><td>{{ c.citation }} {{ c.sources | sources | safe }}</td><td>{{ c.statut | statut | safe }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endif %}
+
+{% if surlui.length %}
+<h2>Ce que d'autres en ont dit</h2>
+<div class="table-wrap"><table class="quotes">
+<thead><tr><th>Date</th><th>Qui</th><th>Citation</th><th>Statut</th></tr></thead>
+<tbody>
+{% for c in surlui %}<tr><td class="nowrap">{{ c.date }}</td><td>{{ c.qui }}</td><td>{{ c.citation }} {{ c.sources | sources | safe }}</td><td>{{ c.statut | statut | safe }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endif %}
+
+{% if evs.length %}
+<h2>Dans la chronologie ({{ evs.length }})</h2>
+<ol class="timeline">
+{% for e in evs %}<li class="tl-item" data-cat="{{ e.cat }}"><span class="tl-date">{{ e.date }}</span><h3><a href="/chronologie/#{{ e.iso }}">{{ e.titre }}</a></h3><p>{{ e.texte }} {{ e.statut | statut | safe }}</p></li>{% endfor %}
+</ol>
+{% endif %}
+
+{% if not resp and not rels.length and not dits.length and not evs.length %}
+<p>Cette personne est citée dans les pages du site sans y jouer un rôle central. Le <a href="/graphe/?n=pers:{{ p.id }}">graphe</a> montre les pages qui la mentionnent.</p>
+{% endif %}

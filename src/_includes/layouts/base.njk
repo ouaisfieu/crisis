@@ -13,6 +13,18 @@
   <meta property="og:description" content="{{ description or lead or site.tagline }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{{ {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": (title if title and page.url != "/" else site.title),
+    "description": (description or lead or site.tagline),
+    "url": site.url + page.url,
+    "inLanguage": "fr-BE",
+    "dateModified": site.updatedIso,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isPartOf": { "@type": "WebSite", "name": site.title, "url": site.url + "/" },
+    "publisher": { "@type": "Organization", "name": "Collectif « " + site.title + " »" }
+  } | dump | safe }}</script>
   <link rel="alternate" type="application/atom+xml" title="Chronologie de la crise (Atom)" href="/chronologie/feed.xml">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
@@ -44,7 +56,10 @@
     </header>
     {% endif %}
     {{ content | safe }}
-    {% if page.url != "/graphe/" and page.url != "/" and page.url != "/404.html" %}<p class="graph-link small"><a href="/graphe/?n=p:{{ page.url | urlencode }}">◎ Voir cette page et ses liens dans le graphe</a></p>{% endif %}
+    {% if page.url != "/graphe/" and page.url != "/404.html" %}<div class="graph-link small">
+      {% if page.url != "/" and not page.url.startsWith("/personnes/") %}<p><a href="/graphe/?n=p:{{ page.url | urlencode }}">◎ Voir cette page et ses liens dans le graphe</a></p>{% endif %}
+      <p class="cite"><strong>Citer cette page :</strong> Collectif « {{ site.title }} », « {{ title or site.title }} », état au {{ site.updated }}, <span class="cite-url">{{ site.url }}{{ page.url }}</span>. Licence CC BY 4.0. <a href="/a-propos/">Charte et corrections</a></p>
+    </div>{% endif %}
   </main>
   <footer class="site-footer">
     <div class="wrap">

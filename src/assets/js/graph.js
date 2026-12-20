@@ -401,7 +401,7 @@ function renderPanel(n) {
   html += `<h2>${esc(n.title || n.label)}</h2>`;
   if (n.desc) html += `<p class="g-desc">${esc(n.desc)}</p>`;
   html += `<div class="g-actions">`;
-  if (n.url) html += `<a class="g-open" href="${esc(href(n.url))}">${n.type === "page" ? "Ouvrir la page" : n.type === "notion" ? "Voir au glossaire" : "En savoir plus"} →</a>`;
+  if (n.url) html += `<a class="g-open" href="${esc(href(n.url))}">${n.type === "page" ? "Ouvrir la page" : n.type === "notion" ? "Voir au glossaire" : n.type === "personne" ? "Voir la fiche" : "En savoir plus"} →</a>`;
   html += `<div class="g-depth" role="group" aria-label="Voisinage affiché">`;
   for (const [d, lab] of [[1, "Voisins"], [2, "2 niveaux"], [0, "Tout"]]) html += `<button type="button" data-depth="${d}" aria-pressed="${state.depth === d}">${lab}</button>`;
   html += `</div></div>`;

@@ -14,7 +14,8 @@
    "role": "Premier ministre démissionnaire",
    "alias": [
     "De Wever"
-   ]
+   ],
+   "resp": "de-wever"
   },
   {
    "id": "bouchez",
@@ -23,7 +24,8 @@
    "role": "Président du MR, hors gouvernement",
    "alias": [
     "Bouchez"
-   ]
+   ],
+   "resp": "bouchez"
   },
   {
    "id": "rousseau",
@@ -32,7 +34,8 @@
    "role": "Président de Vooruit, hors gouvernement",
    "alias": [
     "Rousseau"
-   ]
+   ],
+   "resp": "rousseau"
   },
   {
    "id": "mahdi",
@@ -41,7 +44,8 @@
    "role": "Président du CD&V",
    "alias": [
     "Mahdi"
-   ]
+   ],
+   "resp": "cdv"
   },
   {
    "id": "verougstraete",
@@ -50,7 +54,8 @@
    "role": "Président des Engagés",
    "alias": [
     "Verougstraete"
-   ]
+   ],
+   "resp": "engages"
   },
   {
    "id": "van-peel",
@@ -68,7 +73,8 @@
    "role": "Ministre de la Justice et de la Mer du Nord",
    "alias": [
     "Verlinden"
-   ]
+   ],
+   "resp": "cdv"
   },
   {
    "id": "vandenbroucke",
@@ -77,7 +83,8 @@
    "role": "Vice-Premier ministre, Affaires sociales et Santé publique",
    "alias": [
     "Vandenbroucke"
-   ]
+   ],
+   "resp": "rousseau"
   },
   {
    "id": "jambon",
@@ -86,7 +93,8 @@
    "role": "Vice-Premier ministre, Finances et Pensions",
    "alias": [
     "Jambon"
-   ]
+   ],
+   "resp": "comptes"
   },
   {
    "id": "van-peteghem",
@@ -95,7 +103,8 @@
    "role": "Vice-Premier ministre, Budget",
    "alias": [
     "Van Peteghem"
-   ]
+   ],
+   "resp": "comptes"
   },
   {
    "id": "clarinval",
@@ -113,7 +122,8 @@
    "role": "Vice-Premier ministre, Affaires étrangères",
    "alias": [
     "Prévot"
-   ]
+   ],
+   "resp": "engages"
   },
   {
    "id": "francken",
@@ -140,7 +150,8 @@
    "role": "Président de la Chambre",
    "alias": [
     "De Roover"
-   ]
+   ],
+   "resp": "chambre"
   },
   {
    "id": "ronse",
