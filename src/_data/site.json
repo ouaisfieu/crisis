@@ -19,6 +19,7 @@
     { "url": "/budget/", "label": "Budget & économie" },
     { "url": "/reformes/", "label": "Réformes" },
     { "url": "/acteurs/", "label": "Partis" },
+    { "url": "/personnes/", "label": "Qui est qui" },
     { "url": "/sondages/", "label": "Sondages" },
     { "url": "/scenarios/", "label": "Scénarios" },
     { "url": "/voter/", "label": "Voter en 2027" },
@@ -26,6 +27,7 @@
     { "url": "/verification/", "label": "Vérification" },
     { "url": "/glossaire/", "label": "Glossaire" },
     { "url": "/sources/", "label": "Sources" },
-    { "url": "/donnees/", "label": "Données" }
+    { "url": "/donnees/", "label": "Données" },
+    { "url": "/a-propos/", "label": "À propos" }
   ]
 }

@@ -45,7 +45,7 @@ function mainHtml(html) {
   return stripSources(m ? m[1] : "")
     .replace(/<script[\s\S]*?<\/script>/g, "")
     .replace(/<style[\s\S]*?<\/style>/g, "")
-    .replace(/<p class="graph-link[\s\S]*?<\/p>/g, "");
+    .replace(/<div class="graph-link[\s\S]*?<\/div>/g, "");
 }
 const textOf = (html) => decode(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
 
@@ -86,7 +86,7 @@ export function buildGraph(results, { pathPrefix = "/crisis/", outDir = "_site" 
   }
   // Personnes
   for (const p of ent.personnes) {
-    add({ id: `pers:${p.id}`, type: "personne", label: p.nom, title: p.nom, desc: p.role, alias: p.alias, parti: p.parti });
+    add({ id: `pers:${p.id}`, type: "personne", label: p.nom, title: p.nom, desc: p.role, url: `/personnes/${p.id}/`, alias: p.alias, parti: p.parti });
   }
   // Institutions
   const instAlias = new Set();

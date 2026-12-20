@@ -1,0 +1,23 @@
+---
+title: Qui est qui
+lead: Les personnes qui comptent dans la crise, avec leur rôle, leur parti, leurs déclarations sourcées et leurs relations. Chaque fiche renvoie aux faits datés de la chronologie.
+---
+{% set groupes = [
+  ["Gouvernement démissionnaire", ["de-wever","jambon","vandenbroucke","van-peteghem","clarinval","prevot","verlinden","francken","quintin"]],
+  ["Présidents de parti de la majorité sortante", ["van-peel","bouchez","rousseau","mahdi","verougstraete"]],
+  ["Chambre", ["de-roover","ronse","piedboeuf","dedecker","lachaert","de-maegd"]],
+  ["Opposition", ["magnette","hedebouw","van-grieken","pas","rohonyi","de-smet","de-gucht"]],
+  ["Régions", ["diependaele","dolimont","dillies"]],
+  ["Autres figures", ["beke","de-crem","wilmes"]]
+] %}
+{% for g in groupes %}
+<h2>{{ g[0] }}</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Personne</th><th>Parti</th><th>Rôle</th><th class="n">Déclarations</th><th class="n">Événements</th></tr></thead>
+<tbody>
+{% for id in g[1] %}{% set p = graphe.personnes | findBy("id", id) %}{% set parti = partis | findBy("id", p.parti) %}
+<tr><td><a href="/personnes/{{ p.id }}/"><strong>{{ p.nom }}</strong></a></td><td>{{ parti.nom if parti else "Indépendant" }}</td><td>{{ p.role }}</td><td class="n">{{ (relations.citations | personQuotes(p)).length }}</td><td class="n">{{ (chronologie.events | personEvents(p)).length }}</td></tr>
+{% endfor %}
+</tbody></table></div>
+{% endfor %}
+<p class="small">« Déclarations » : citations publiques datées recensées dans <a href="/relations/">Relations &amp; médias</a>. « Événements » : entrées de la <a href="/chronologie/">chronologie</a> qui citent la personne.</p>

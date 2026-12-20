@@ -1,0 +1,47 @@
+---
+title: À propos, charte et corrections
+lead: Qui fait ce site, comment il est fabriqué, les règles qu'il s'impose, comment signaler une erreur et comment le citer.
+---
+<div class="prose">
+
+<h2>Qui fait ce site</h2>
+<p>Un collectif citoyen anonyme, sans lien avec un parti, un syndicat, une organisation patronale, un média ou une administration. Le site n'a ni financement, ni publicité, ni outil de mesure d'audience : aucun traceur, aucun cookie, aucun formulaire.</p>
+<p><strong>Pourquoi l'anonymat ?</strong> Pour que le site soit jugé sur ce qu'il affirme et sur ses sources, pas sur ses auteurs. La contrepartie est une transparence complète sur tout le reste : chaque fait renvoie à un document consultable, le code et l'historique de chaque modification sont publics sur <a href="{{ site.repo }}">GitHub</a>, et les corrections sont datées ci-dessous.</p>
+
+<h2>Comment il est fabriqué</h2>
+<ul>
+  <li><strong>Matière de départ</strong> : onze dossiers de synthèse rédigés entre le 12 et le 20 décembre 2026, comparés fait par fait (voir <a href="/verification/">Vérification</a>).</li>
+  <li><strong>Vérification</strong> : chaque point contradictoire ou manquant est recherché dans la presse, les publications institutionnelles et les textes juridiques. {{ sourcesIndex.total }} documents distincts sont cités à ce jour (<a href="/sources/">index des sources</a>).</li>
+  <li><strong>Rédaction</strong> : le site est rédigé avec l'aide d'un assistant d'intelligence artificielle, sous la direction éditoriale du collectif. Cela ne dispense d'aucune vérification : un événement sans source en ligne ne passe pas le contrôle automatique qui précède chaque publication.</li>
+  <li><strong>Données ouvertes</strong> : tout ce qui est affiché provient de fichiers réutilisables (<a href="/donnees/">Données</a>).</li>
+</ul>
+
+<h2>La charte</h2>
+<ol>
+  <li><strong>Un fait, une source.</strong> Chaque fait est daté et relié à au moins un document que le lecteur peut ouvrir.</li>
+  <li><strong>Un niveau de certitude affiché.</strong> Confirmé, probable, attribué à une seule source, contesté, déduit ou hypothèse : le badge accompagne le fait.</li>
+  <li><strong>Les faits d'un côté, les lectures de l'autre.</strong> Les analyses propres au site sont signalées comme telles (« Lecture du site »), et les lectures concurrentes sont exposées avec leurs arguments (<a href="/angles-morts/">Lectures &amp; angles morts</a>).</li>
+  <li><strong>Non partisan, pas indifférent.</strong> Le site ne soutient aucun parti et donne la version de chaque camp. Il n'est pas neutre pour autant sur deux questions : le respect des règles (qui décide, dans quel cadre, devant qui on rend des comptes) et l'égalité devant les décisions publiques. Ces critères sont annoncés pour pouvoir être discutés.</li>
+  <li><strong>Pas de sources circulaires.</strong> Le site ne se cite pas lui-même et n'utilise pas les sites liés au projet comme sources.</li>
+  <li><strong>Pas de confidences invérifiables.</strong> Les propos privés ne sont repris que lorsqu'un média les rapporte nommément, et sont alors marqués « attribué ».</li>
+  <li><strong>Pas de correction silencieuse.</strong> Toute erreur de fait corrigée est inscrite au journal ci-dessous, avec sa date.</li>
+</ol>
+
+<h2>Limites connues</h2>
+<ul>
+  <li>La presse flamande est sous-représentée dans les sources (voir la <a href="/sources/">répartition par langue</a>) : la crise est lue surtout depuis la presse francophone.</li>
+  <li>La composition des groupes parlementaires est déduite de la presse ; le site de la Chambre n'a pas pu être consulté directement pour cette vérification.</li>
+  <li>Le site décrit une crise en cours : l'état des connaissances est daté (« État au … » en haut de chaque page).</li>
+</ul>
+
+<h2>Signaler une erreur, exercer un droit de réponse</h2>
+<p>Ouvrez un ticket sur <a href="{{ site.repo }}/issues">GitHub</a> en indiquant la page, le passage et, si possible, une source. Un compte GitHub suffit, il n'a pas besoin d'être nominatif. Une personne citée qui conteste un passage peut demander l'ajout de sa version, publiée avec sa source.</p>
+
+<h2>Comment citer ce site</h2>
+<p>Collectif « Crise politique belge », <em>titre de la page</em>, état au {{ site.updated }}, {{ site.url }}/… (consulté le …). Le contenu est sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a> : vous pouvez le reprendre, y compris commercialement, en citant la source. Chaque page propose en bas une référence prête à copier.</p>
+
+<h2>Journal des mises à jour et corrections</h2>
+</div>
+<ul class="journal">
+{% for j in journal | reverse %}<li><span class="tl-date">{{ j.date }}</span> {% if j.type == "correction" %}<span class="badge badge-conteste">Correction</span>{% else %}<span class="badge badge-probable">Ajout</span>{% endif %} {{ j.texte }}</li>{% endfor %}
+</ul>
