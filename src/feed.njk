@@ -1,0 +1,25 @@
+---
+permalink: /chronologie/feed.xml
+eleventyExcludeFromCollections: true
+layout: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
+  <title>{{ site.title }} · Chronologie</title>
+  <subtitle>{{ site.tagline }}</subtitle>
+  <link href="{{ site.url }}/chronologie/feed.xml" rel="self"/>
+  <link href="{{ site.url }}/chronologie/"/>
+  <id>{{ site.url }}/chronologie/</id>
+  <updated>{{ site.updatedIso | isoDate }}</updated>
+  <author><name>{{ site.title }}</name></author>
+{%- for e in chronologie.events | sort(true, false, "iso") %}
+  <entry>
+    <title>{{ e.date }} · {{ e.titre }}</title>
+    <link href="{{ site.url }}/chronologie/#{{ e.iso }}"/>
+    <id>{{ site.url }}/chronologie/#{{ e.iso }}</id>
+    <updated>{{ e.iso | isoDate }}</updated>
+    <category term="{{ e.cat }}" label="{{ chronologie.categories[e.cat] }}"/>
+    <content type="html">{{ ("<p>" + e.texte + "</p><p>Sources : " + (e.sources | sources) + "</p>") }}</content>
+  </entry>
+{%- endfor %}
+</feed>

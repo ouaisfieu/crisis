@@ -1,0 +1,34 @@
+---
+title: Données ouvertes
+lead: Toutes les données du site sont publiques et réutilisables sous licence CC BY 4.0, avec leurs sources et leur degré de confirmation. Signalez une erreur ou proposez une correction sur GitHub.
+---
+<div class="prose">
+<h2>Fichiers</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Fichier</th><th>Contenu</th><th class="n">Entrées</th></tr></thead>
+<tbody>
+<tr><td><a href="/donnees/chronologie.json">chronologie.json</a> · <a href="/donnees/chronologie.csv">CSV</a></td><td>Événements datés depuis juin 2024, avec catégorie, statut et sources</td><td class="n">{{ chronologie.events | length }}</td></tr>
+<tr><td><a href="/donnees/agenda.json">agenda.json</a></td><td>Calendrier des prochaines étapes (fixées, probables, déduites ou hypothétiques)</td><td class="n">{{ agenda | length }}</td></tr>
+<tr><td><a href="/donnees/partis.json">partis.json</a></td><td>Partis, sièges élus en 2024 et composition actuelle des groupes</td><td class="n">{{ partis | length }}</td></tr>
+<tr><td><a href="/donnees/sondages.json">sondages.json</a></td><td>Intentions de vote par région</td><td class="n">—</td></tr>
+<tr><td><a href="/donnees/economie.json">economie.json</a></td><td>Indicateurs budgétaires et macroéconomiques</td><td class="n">—</td></tr>
+<tr><td><a href="/donnees/responsabilites.json">responsabilites.json</a></td><td>Acteurs, faits, reproches, défense et matrice des responsabilités</td><td class="n">{{ responsabilites.acteurs | length }}</td></tr>
+<tr><td><a href="/donnees/relations.json">relations.json</a></td><td>Relations entre acteurs et citations publiques datées</td><td class="n">{{ relations.liens | length }} + {{ relations.citations | length }}</td></tr>
+<tr><td><a href="/donnees/verification.json">verification.json</a></td><td>Points contradictoires entre sources et arbitrages retenus</td><td class="n">{{ verification | length }}</td></tr>
+</tbody></table></div>
+
+<h2>Suivre les mises à jour</h2>
+<p>Le <a href="/chronologie/feed.xml">flux Atom de la chronologie</a> s'abonne dans n'importe quel lecteur de flux. Chaque événement de la <a href="/chronologie/">chronologie</a> a sa propre ancre, réutilisable comme lien direct.</p>
+
+<h2>Statuts</h2>
+<ul>
+  <li><code>confirme</code> : établi par plusieurs sources ou par un document officiel ;</li>
+  <li><code>probable</code> : très vraisemblable mais pas formellement établi ;</li>
+  <li><code>attribue</code> : citation ou fait rapporté par une seule source ;</li>
+  <li><code>conteste</code> : les sources divergent ;</li>
+  <li><code>deduit</code> : calcul ou déduction du site à partir de faits sourcés ;</li>
+  <li><code>hypothese</code> : lecture ou scénario, présenté comme tel ;</li>
+  <li><code>inconnu</code> : information non disponible.</li>
+</ul>
+<p>Méthode détaillée : <a href="/verification/">Vérification</a>. Code et historique des modifications : <a href="{{ site.repo }}">dépôt GitHub</a>.</p>
+</div>
