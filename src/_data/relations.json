@@ -569,6 +569,36 @@
    ]
   },
   {
+   "iso": "2026-12-01",
+   "date": "1er décembre 2026",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "X",
+   "cible": "Vooruit",
+   "citation": "« Vooruit liegt » (« Vooruit ment »), après le refus de Conner Rousseau de revenir à la table.",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "P-Magazine, 01/12/2026",
+     "u": "https://p-magazine.com/nl/articles/vooruit-liegt-de-wetstraat-is-uitgepraat-en-begint-te-schelden"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-01b",
+   "date": "1er décembre 2026",
+   "qui": "Yvan Verougstraete",
+   "canal": "X",
+   "cible": "Vooruit",
+   "citation": "L'attitude de Vooruit est « onbegrijpelijk en onverantwoord » (« incompréhensible et irresponsable »).",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "P-Magazine, 01/12/2026",
+     "u": "https://p-magazine.com/nl/articles/vooruit-liegt-de-wetstraat-is-uitgepraat-en-begint-te-schelden"
+    }
+   ]
+  },
+  {
    "iso": "2026-12-04",
    "date": "4 décembre 2026",
    "qui": "Georges-Louis Bouchez",
@@ -719,6 +749,81 @@
    ]
   },
   {
+   "iso": "2026-12-12m",
+   "date": "12 décembre 2026",
+   "qui": "Conner Rousseau",
+   "canal": "Presse",
+   "cible": "Électeurs",
+   "citation": "« Ik besef dat jullie teleurgesteld zijn. Dat ben ik ook. » (« Je sais que vous êtes déçus. Moi aussi. »)",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "Bruzz/Belga, 12/12/2026",
+     "u": "https://www.bruzz.be/actua/politiek/de-wever-dient-om-13-uur-ontslag-regering-2026-12-12"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12n",
+   "date": "12 décembre 2026",
+   "qui": "Tom Van Grieken (VB)",
+   "canal": "Média de parti",
+   "cible": "Électeurs",
+   "citation": "« Het woord is nu aan de kiezer. » (« La parole est maintenant à l'électeur. »)",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "V-Nieuws (média du Vlaams Belang), 12/12/2026",
+     "u": "https://www.v-nieuws.be/de-wever-kan-het-niet-vlaams-belang-wil-verkiezingen-na-ontslag-premier/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12p",
+   "date": "12 décembre 2026",
+   "qui": "Barbara Pas (VB)",
+   "canal": "Média de parti",
+   "cible": "Le Roi",
+   "citation": "« De koning had beter het eerste ontslag van deze regering al aanvaard. » (« Le Roi aurait mieux fait d'accepter la première démission de ce gouvernement. »)",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "V-Nieuws (média du Vlaams Belang), 12/12/2026",
+     "u": "https://www.v-nieuws.be/de-wever-kan-het-niet-vlaams-belang-wil-verkiezingen-na-ontslag-premier/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12q",
+   "date": "12 décembre 2026",
+   "qui": "Frédéric De Gucht (Anders)",
+   "canal": "Presse",
+   "cible": "Arizona",
+   "citation": "« Dit is geen pech. Dit is een gebrek aan visie en moed. » (« Ce n'est pas de la malchance. C'est un manque de vision et de courage. »)",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "Bruzz/Belga, 12/12/2026",
+     "u": "https://www.bruzz.be/actua/politiek/de-wever-dient-om-13-uur-ontslag-regering-2026-12-12"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-13b",
+   "date": "13 décembre 2026",
+   "qui": "Axel Ronse (N-VA)",
+   "canal": "Télévision",
+   "cible": "Arizona",
+   "citation": "« Nu zitten we in een fase met heel dikke mist. » (« Nous sommes dans un brouillard très épais. ») Il invoque la volonté de son parti de « stopper le pourrissement ».",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "Bruzz, 13/12/2026",
+     "u": "https://www.bruzz.be/actua/politiek/na-val-regering-de-wever-n-va-wil-kamer-voorlopig-niet-ontbinden-2026-12-13"
+    }
+   ]
+  },
+  {
    "iso": "2026-12-14",
    "date": "14 décembre 2026",
    "qui": "Conner Rousseau",
@@ -760,6 +865,25 @@
     {
      "t": "DH/Belga, 14/12/2026",
      "u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-apres-bart-de-wever-georges-louis-bouchez-sexplique-dans-une-video-OBQJVEUUQZE6HPVPQGU4SHCQ24/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-14d",
+   "date": "14 décembre 2026",
+   "qui": "Conner Rousseau",
+   "canal": "Presse",
+   "cible": "Partenaires",
+   "citation": "Une relance exige « heel duidelijke garanties » : « dat ze ons niet opnieuw aan tafel lokken, om ons daar dan dag en nacht vast te houden » (« qu'on ne nous attire pas de nouveau à la table pour nous y retenir jour et nuit »).",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Bruzz, 14/12/2026",
+     "u": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14"
+    },
+    {
+     "t": "DH/Belga, 14/12/2026",
+     "u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-pour-vooruit-une-relance-nest-possible-quavec-des-garanties-tres-claires-JQ3SLF3XZJA3VLLJU77GUTGONU/"
     }
    ]
   },
