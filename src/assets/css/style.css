@@ -164,6 +164,32 @@ caption { text-align: left; padding: .6rem .7rem; font-weight: 600; caption-side
 dl.gloss dt { font-weight: 700; margin-top: 1rem; }
 dl.gloss dd { margin: .2rem 0 0; max-width: 48rem; }
 
+/* Responsabilités et critique */
+.matrix th, .matrix td { text-align: center; vertical-align: middle; }
+.matrix thead th { font-size: .82rem; line-height: 1.25; }
+.matrix th[scope="row"] { text-align: left; font-weight: 600; white-space: nowrap; }
+.matrix abbr { text-decoration: none; border-bottom: 1px dotted var(--ink-2); cursor: help; }
+.lvl { font-size: .85rem; color: var(--ink); }
+.lvl-3 { background: color-mix(in srgb, var(--bad) 26%, var(--surface)); font-weight: 700; }
+.lvl-2 { background: color-mix(in srgb, var(--bad) 13%, var(--surface)); font-weight: 600; }
+.lvl-1 { background: color-mix(in srgb, var(--bad) 5%, var(--surface)); }
+.lvl-0 { color: var(--ink-2); }
+.dims { display: grid; grid-template-columns: max-content 1fr; gap: .2rem 1rem; max-width: 48rem; }
+.dims dt { font-weight: 600; }
+.dims dd { margin: 0; }
+.resp { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 1rem 1.25rem; margin: 1.5rem 0; scroll-margin-top: 7rem; }
+.resp header h3 { margin: 0; font-size: 1.3rem; }
+.resp header p { margin: .1rem 0 .8rem; }
+.resp h4 { margin: 1rem 0 .3rem; font-size: .95rem; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); }
+.resp ul { margin: 0; padding-left: 1.2rem; }
+.resp li { margin: .25rem 0; }
+.resp .faits .src { display: inline; }
+.resp .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; }
+.verdict { background: var(--surface-2); border-radius: 8px; padding: .7rem .9rem; margin: 1rem 0 0; }
+.card-accent { border-top: 4px solid var(--bad); }
+.stat sup { font-size: .5em; }
+@media (max-width: 760px) { .resp .two { grid-template-columns: 1fr; } }
+
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .updated { display: none; }

@@ -1,0 +1,857 @@
+{
+ "dimensions": [
+  {
+   "id": "budget",
+   "label": "Blocage budgétaire",
+   "def": "A fermé des options ou refusé des compromis sur les 10 milliards."
+  },
+  {
+   "id": "confiance",
+   "label": "Rupture de confiance",
+   "def": "A rendu la collaboration impossible par ses actes ou ses mots."
+  },
+  {
+   "id": "parlement",
+   "label": "Contournement du Parlement",
+   "def": "A soustrait des décisions ou des responsables au contrôle de la Chambre."
+  },
+  {
+   "id": "opacite",
+   "label": "Opacité",
+   "def": "A empêché le public de savoir qui a décidé quoi."
+  },
+  {
+   "id": "social",
+   "label": "Coût social",
+   "def": "A porté ou voté des mesures jugées discriminatoires ou régressives par un juge ou un organe public."
+  }
+ ],
+ "echelle": {
+  "3": "majeure",
+  "2": "partagée",
+  "1": "secondaire",
+  "0": "—"
+ },
+ "acteurs": [
+  {
+   "id": "de-wever",
+   "nom": "Bart De Wever",
+   "qui": "Premier ministre (N-VA), démissionnaire",
+   "pouvoir": "Seul responsable du gouvernement devant la Chambre (art. 96 et 101 de la Constitution). Fixe l'ordre du jour, préside le kern et le Conseil des ministres, choisit le moment de la démission.",
+   "faits": [
+    {
+     "texte": "Fait fixer en juillet un effort de 10 milliards d'ici 2029 sans aucune ventilation entre économies et recettes : un chiffre sans mode d'emploi, renvoyé à l'automne.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "La Libre, 10/07/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/07/10/larizona-sengage-a-realiser-10-milliards-deuros-deffort-budgetaire-pour-2029-G6Y4IT4PDVHCDKARKEUC4233W4/"
+      },
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      }
+     ]
+    },
+    {
+     "texte": "Renonce deux années de suite au discours de rentrée devant la Chambre (report en octobre 2025, abandon le 13 octobre 2026).",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      }
+     ]
+    },
+    {
+     "texte": "Présente une première démission le 2 novembre, que le Roi refuse le 6. C'est lui, et non le Palais, qui fixe ensuite la date butoir du 31 décembre.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      },
+      {
+       "t": "Paris Match, 06/11/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/11/06/le-roi-a-refuse-la-demission-de-bart-de-wever-IPPE6LHZGFCVHI44PQL3YGXC6E/"
+      }
+     ]
+    },
+    {
+     "texte": "La nuit du 11 décembre, prévient Conner Rousseau : « Ne sois pas surpris, je vais mettre sur la table quelque chose auquel tu diras probablement non. »",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "La Libre, 14/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/14/direct-le-comportement-de-bart-de-wever-pointe-du-doigt-par-conner-rousseau-tu-vas-refuser-ce-que-je-vais-mettre-sur-la-table-QFGPXY7GRFDAPBWDFWXJLJFWIM/"
+      }
+     ]
+    },
+    {
+     "texte": "Annonce la démission par SMS, sans concertation selon son propre vice-Premier Frank Vandenbroucke.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Le Vif, 14/12/2026",
+       "u": "https://www.levif.be/belgique/politique/live/budget-federal/bart-de-wever-na-concerte-personne-avant-sa-demission-devant-le-roi-selon-frank-vandenbroucke-1472017/"
+      }
+     ]
+    },
+    {
+     "texte": "Pendant cinq jours après la démission, ne répond à aucune question de journaliste ni de député ; communique par vidéo et réseaux sociaux.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, B. Henne, 16/12/2026",
+       "u": "https://www.rtbf.be/article/le-royaume-fantome-11830859"
+      }
+     ]
+    },
+    {
+     "texte": "Avait supprimé la conférence de presse hebdomadaire qui suivait le Conseil des ministres.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "La Libre, 26/08/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/08/26/le-conseil-des-ministres-une-coquille-vide-les-grandes-decisions-se-prennent-en-kern-ou-les-ministres-de-ligue-2-sont-rarement-convies-OHCVWGRJDNBIPFA5FIHYRJRJWQ/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Une « séquence de dramatisation qui n'avait dupé personne » : démission-pression en novembre, ultimatum auto-imposé, offre finale présentée comme vouée au refus (L'Avenir).",
+    "La démission fait tomber les motions visant Annelies Verlinden et met le gouvernement hors d'atteinte d'une motion de méfiance. Elle renvoie aux partenaires la charge d'éviter des élections qui leur font peur.",
+    "A gouverné par le kern et par le conclave des présidents, deux cénacles sans existence juridique, plutôt que par le Conseil des ministres.",
+    "En 2018, comme président de la N-VA, il avait déjà fait tomber le gouvernement Michel."
+   ],
+   "defense": [
+    "« J'étais sincèrement convaincu qu'un compromis raisonnable et équilibré était possible, mais la volonté politique d'y parvenir a fait défaut. »",
+    "Sa dernière offre renonçait au saut d'index et à la suppression d'un jour de congé, et demandait 1,2 milliard aux ménages les plus aisés (version révélée par Sammy Mahdi).",
+    "A refusé un « budget d'urgence » qui aurait seulement reporté le problème."
+   ],
+   "lecture": "Responsable principal de la méthode et du calendrier : c'est lui qui a choisi de négocier hors des institutions, de dramatiser et de partir au moment où le contrôle parlementaire devenait gênant. Sa responsabilité dans le blocage de fond est partagée, puisque deux partenaires ont posé des vetos opposés.",
+   "matrice": {
+    "budget": 2,
+    "confiance": 2,
+    "parlement": 3,
+    "opacite": 3,
+    "social": 3
+   }
+  },
+  {
+   "id": "bouchez",
+   "nom": "Georges-Louis Bouchez",
+   "qui": "Président du MR, député, hors gouvernement",
+   "pouvoir": "Aucun mandat ministériel, donc aucune responsabilité devant la Chambre au sens de l'article 101. Mais un veto de fait sur chaque décision du gouvernement, par le biais du conclave des présidents et de ses vice-Premiers.",
+   "faits": [
+    {
+     "texte": "Fait abandonner la hausse de TVA (21 à 22 %) voulue par De Wever en septembre-octobre 2026. La presse y voit « une victoire de Georges-Louis Bouchez ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "21News",
+       "u": "https://www.21news.be/bouchez-ne-cede-pas-de-wever-non-plus-jusquou-peut-aller-le-bras-de-fer-sur-la-tva/"
+      },
+      {
+       "t": "L'Avenir, 12/12/2026",
+       "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/tva-epaules-les-plus-larges-retour-sur-le-sac-de-noeuds-budgetaire-qui-a-fini-par-etrangler-larizona-SSXDFESYLZETLIJCAJOGJZWSPU/"
+      }
+     ]
+    },
+    {
+     "texte": "En avril 2026, le MR bloque les travaux du gouvernement jusqu'à obtenir 80 millions d'aides énergétiques.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      }
+     ]
+    },
+    {
+     "texte": "Le 4 décembre, attaque publiquement la ministre de la Justice d'un gouvernement que son parti soutient : « La solidarité gouvernementale n'implique pas l'aveuglement. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM, 10/12/2026",
+       "u": "https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer/"
+      }
+     ]
+    },
+    {
+     "texte": "Le 10 décembre, ne prend pas part au vote de la motion de soutien à Verlinden, que le MR avait signée : 74 voix, quorum de 76 manqué.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM, 10/12/2026",
+       "u": "https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer/"
+      },
+      {
+       "t": "BX1, 10/12/2026",
+       "u": "https://bx1.be/categories/news/enquete-pour-corruption-au-spf-justice-faute-de-quorum-la-chambre-ne-peut-voter-la-motion-de-la-majorite/"
+      }
+     ]
+    },
+    {
+     "texte": "Son propre chef de groupe, Benoît Piedboeuf, estime qu'il a « joué avec les allumettes ». L'ex-président du CD&V Wouter Beke parle d'un « doigt d'honneur » à la majorité.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "L'Avenir, 14/12/2026",
+       "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/14/benoit-piedboeuf-chef-de-groupe-mr-pointe-la-responsabilite-de-georges-louis-bouchez-il-a-joue-avec-les-allumettes-WZ4VCMT7RREOXIZTCH5JHDHC5Q/"
+      },
+      {
+       "t": "Brussels Times, 12/12/2026",
+       "u": "https://www.brusselstimes.com/2446809/mr-leader-gave-de-wevers-coalition-the-middle-finger-says-cdv-legislator"
+      }
+     ]
+    },
+    {
+     "texte": "Affirme qu'il manquait « moins d'un milliard » et refuse de « tout jeter à la poubelle pour un milliard ». Le dernier tableau budgétaire n'a jamais été publié : l'affirmation est invérifiable.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "21News",
+       "u": "https://www.21news.be/georges-louis-bouchez-veut-sauver-larizona-ne-jetons-pas-tout-a-la-poubelle-pour-un-milliard/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Exerce un pouvoir de veto sans porter aucune responsabilité ministérielle : c'est la définition même de la particratie.",
+    "Le veto sur la TVA a fermé la principale piste de recettes et reporté la charge sur l'index et la sécurité sociale, donc sur les salariés et les allocataires.",
+    "Le refus de vote du 10 décembre a montré qu'une majorité de remplacement à une voix (avec Anders) était ingouvernable, ce qui a ruiné sa propre stratégie (analyse de Dave Sinardet).",
+    "Refuse des élections au moment où les sondages lui prédisent jusqu'à 7 sièges de moins."
+   ],
+   "defense": [
+    "Le MR n'a pas pu s'exprimer sur l'ultime proposition, Rousseau ayant quitté la table à 1 h 45 (version du siège du MR).",
+    "Refuse d'alourdir l'impôt sur l'épargne et les patrimoines, conformément à son programme.",
+    "La situation de Verlinden méritait « plus d'explication et de contrition »."
+   ],
+   "lecture": "Coresponsable majeur du blocage et principal auteur de la rupture de confiance des derniers jours. Il illustre le cœur du problème institutionnel : l'homme qui a pesé le plus sur la chute n'a de comptes à rendre à personne dans les institutions.",
+   "matrice": {
+    "budget": 3,
+    "confiance": 3,
+    "parlement": 1,
+    "opacite": 2,
+    "social": 2
+   }
+  },
+  {
+   "id": "rousseau",
+   "nom": "Conner Rousseau et Vooruit",
+   "qui": "Président de Vooruit, hors gouvernement ; Frank Vandenbroucke, vice-Premier ministre",
+   "pouvoir": "Seul parti de gauche de la coalition, indispensable à la majorité (13 sièges) et à la majorité flamande. Veto de fait sur le budget.",
+   "faits": [
+    {
+     "texte": "Seul « non » au kern du 15 novembre (« quatre oui, un non »).",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      }
+     ]
+    },
+    {
+     "texte": "Pose le 25 novembre deux lignes rouges : une contribution des millionnaires et la protection de l'index.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      }
+     ]
+    },
+    {
+     "texte": "Quitte le conclave le premier, vers 1 h 45 le 12 décembre. « Prendre ses responsabilités, c'est aussi oser dire non. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "La Libre, 12/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/conner-rousseau-sexprime-apres-la-chute-du-gouvernement-prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-D5FXIUF3UZCQ5PXSBIEUHWOG2E/"
+      }
+     ]
+    },
+    {
+     "texte": "« Il y a des personnes autour de la table en qui je n'aurai jamais confiance. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Le Vif, 14/12/2026",
+       "u": "https://www.levif.be/belgique/politique/live/budget-federal/conner-rousseau-sexprime-pour-la-premiere-fois-apres-la-demission-de-de-wever-il-y-a-des-personnes-autour-de-la-table-en-qui-je-naurai-jamais-confiance-1472017/"
+      }
+     ]
+    },
+    {
+     "texte": "La semaine suivante, Vooruit vote encore avec la majorité : refus d'entendre De Wever à la Chambre, refus d'une commission d'enquête sur i-Police.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Le Vif, semaine du 14/12/2026",
+       "u": "https://www.levif.be/belgique/etudiants-gazaouis-commission-denquete-sur-i-police-et-repartition-des-demandeurs-dasile-malgre-la-crise-vooruit-reste-fidele-a-larizona-a-la-chambre/"
+      }
+     ]
+    },
+    {
+     "texte": "Frank Vandenbroucke qualifie une relance de l'Arizona d'« OVNI ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Brussels Times, 20/12/2026",
+       "u": "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Double langage : intransigeant devant les caméras, loyal à la majorité quand il s'agit de protéger le Premier ministre ou d'éviter une commission d'enquête.",
+    "Vooruit a voté toutes les réformes qu'il dit combattre aujourd'hui : limitation du chômage, réforme des pensions, index plafonné.",
+    "Intérêt électoral évident : le parti passe de 12,9 % à 16,3 % en Flandre entre septembre et décembre ; il est celui qui a « le moins à perdre » (Audrey Vandeleene, ULB)."
+   ],
+   "defense": [
+    "Les concessions sur l'index étaient reprises d'une autre main par des économies dans la santé et les pensions.",
+    "La contribution des plus riches restait incertaine dans la dernière offre.",
+    "C'est De Wever qui « a débranché la prise »."
+   ],
+   "lecture": "Coresponsable majeur du blocage, au même titre que le MR mais sur l'autre flanc. Sa position est la plus explicite de toutes ; sa loyauté parlementaire après la chute est en revanche difficile à concilier avec le discours de rupture.",
+   "matrice": {
+    "budget": 3,
+    "confiance": 2,
+    "parlement": 2,
+    "opacite": 1,
+    "social": 2
+   }
+  },
+  {
+   "id": "cdv",
+   "nom": "Annelies Verlinden, Sammy Mahdi et le CD&V",
+   "qui": "Ministre de la Justice ; président du CD&V",
+   "pouvoir": "La ministre de la Justice a autorité sur le Collège des procureurs généraux, qui dirige la politique des poursuites. Elle ne siège pas au kern.",
+   "faits": [
+    {
+     "texte": "Le marché i-Police est résilié ; le porte-parole de la ministre est inculpé le 27 octobre, sa cheffe de cabinet adjointe le 3 décembre, le président du SPF Justice Geert De Poorter peu après.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM, 10/12/2026",
+       "u": "https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer/"
+      },
+      {
+       "t": "BX1, 09/12/2026",
+       "u": "https://bx1.be/categories/politique/enquete-pour-corruption-au-spf-justice-verlinden-dit-avoir-reflechi-a-la-demission-et-decide-de-rester-en-poste/"
+      }
+     ]
+    },
+    {
+     "texte": "Des magistrats francophones réclament sa démission le 19 novembre, en invoquant des conflits d'intérêts dans l'enquête.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM, 19/11/2026",
+       "u": "https://fr.businessam.be/les-magistrats-francophones-reclament-la-demission-de-la-ministre-de-la-justice-annelies-verlinden/"
+      }
+     ]
+    },
+    {
+     "texte": "Un billet d'avion de 11 500 euros dépasse le budget de son cabinet ; le ministre du Budget la contraint à le rembourser.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM",
+       "u": "https://fr.businessam.be/la-ministre-verlinden-a-nouveau-sous-le-feu-des-critiques-un-billet-davion-a-11-500-euros-depasse-le-budget-alloue-aux-deplacements/"
+      }
+     ]
+    },
+    {
+     "texte": "Dit avoir réfléchi à démissionner et décide de rester (9 décembre).",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "BX1, 09/12/2026",
+       "u": "https://bx1.be/categories/politique/enquete-pour-corruption-au-spf-justice-verlinden-dit-avoir-reflechi-a-la-demission-et-decide-de-rester-en-poste/"
+      }
+     ]
+    },
+    {
+     "texte": "Sammy Mahdi désigne Vooruit et le MR comme les partis qui ont « dit non à chaque proposition » et révèle le contenu de la dernière offre.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "MSN/Belga, 12/12/2026",
+       "u": "https://www.msn.com/nl-be/nieuws/politiek/regering-gevallen-sammy-mahdi-wijst-naar-vooruit-en-mr-als-verantwoordelijken/ar-AA2jqFgc"
+      },
+      {
+       "t": "21News",
+       "u": "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Une ministre qui supervise les procureurs reste en fonction pendant que la justice enquête sur son propre cabinet : le conflit d'intérêts est structurel, quelles que soient les responsabilités pénales (présomption d'innocence).",
+    "La démission du gouvernement rend ses motions de méfiance sans objet : elle ne sera jamais jugée politiquement par la Chambre.",
+    "Mahdi agite le spectre de la faillite, que ne reprend aucune prévision économique publiée."
+   ],
+   "defense": [
+    "La ministre conteste toute faute dans l'attribution du marché et a demandé à être entendue par la justice.",
+    "Le CD&V a été loyal envers ses partenaires, y compris envers la ministre MR Hadja Lahbib dans le dossier des visas iraniens (Wouter Beke)."
+   ],
+   "lecture": "Responsabilité majeure de Verlinden dans l'opacité et dans la dégradation du climat, sans préjuger du volet pénal. Le CD&V a joué les centristes conciliants sur le budget ; sa responsabilité y est secondaire.",
+   "matrice": {
+    "budget": 1,
+    "confiance": 2,
+    "parlement": 2,
+    "opacite": 3,
+    "social": 2
+   }
+  },
+  {
+   "id": "engages",
+   "nom": "Les Engagés",
+   "qui": "Maxime Prévot (vice-Premier ministre), Yvan Verougstraete (président)",
+   "pouvoir": "Deuxième force francophone de la coalition, alliée du MR en Wallonie et à la Fédération Wallonie-Bruxelles.",
+   "faits": [
+    {
+     "texte": "Maxime Prévot menace d'une « crise majeure » sur Gaza le 25 août 2025, compromis le 2 septembre.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "VRT NWS, 25/08/2025",
+       "u": "https://www.vrt.be/vrtnws/en/2025/08/25/foreign-minister-prevot-threatens-crisis-over-gaza/"
+      }
+     ]
+    },
+    {
+     "texte": "Refusent de remplacer Vooruit par Anders, formule jugée « trop fragile ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "21News",
+       "u": "https://www.21news.be/arizona-les-engages-refusent-de-remplacer-vooruit-par-anders/"
+      }
+     ]
+    },
+    {
+     "texte": "Verougstraete : « Aujourd'hui, j'ai mal à mon pays », puis le 16 décembre : « Nous sommes en route vers de nouvelles élections. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "21News",
+       "u": "https://www.21news.be/aujourdhui-jai-mal-a-mon-pays-yvan-verougstraete-reagit-a-lechec-des-negociations-de-larizona/"
+      },
+      {
+       "t": "21News",
+       "u": "https://www.21news.be/chute-du-gouvernement-nous-sommes-en-route-vers-de-nouvelles-elections-affirme-yvan-verougstraete/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Ont voté toutes les réformes sociales contestées tout en se présentant comme le pôle social du centre.",
+    "Ont accepté sans broncher un kern composé aux deux tiers de néerlandophones, alors que la Constitution impose la parité linguistique au Conseil des ministres."
+   ],
+   "defense": [
+    "Ont proposé une « liste fiscale » sur les épaules les plus larges et jusqu'à 14 milliards d'effort.",
+    "Ont refusé une majorité à une voix plutôt que de jouer la survie à tout prix."
+   ],
+   "lecture": "Responsabilité secondaire dans la chute, partagée dans le bilan social de la législature.",
+   "matrice": {
+    "budget": 1,
+    "confiance": 1,
+    "parlement": 2,
+    "opacite": 1,
+    "social": 2
+   }
+  },
+  {
+   "id": "comptes",
+   "nom": "Les gardiens des comptes",
+   "qui": "Vincent Van Peteghem (Budget, CD&V) et Jan Jambon (Finances, N-VA)",
+   "pouvoir": "Préparent et exécutent le budget, chiffrent les mesures, défendent les trajectoires devant la Commission européenne.",
+   "faits": [
+    {
+     "texte": "Le besoin d'effort est réévalué à chaque rapport : 4,9 milliards en mars 2026, au moins 7,7 en juillet, 8,4 à l'automne ; De Wever parle ensuite de 13 milliards devant la Chambre et le gouverneur de la BNB de 25.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "SPF BOSA, comité de monitoring, juillet 2026",
+       "u": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031"
+      },
+      {
+       "t": "Business AM, 18/12/2026",
+       "u": "https://fr.businessam.be/pas-de-place-pour-les-promesses-electorales-irrealistes-la-belgique-doit-economiser-25-milliards-deuros-met-en-garde-le-gouverneur-de-la-banque-nationale/"
+      }
+     ]
+    },
+    {
+     "texte": "Le budget 2026 n'entre en vigueur que le 1er avril 2026 ; l'année 2027 commencera elle aussi sous douzièmes provisoires.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      }
+     ]
+    },
+    {
+     "texte": "Le gouverneur Wunsch juge la politique budgétaire « pas soutenable » et vise nommément le MR et Vooruit.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "La Libre, 18/12/2026",
+       "u": "https://www.lalibre.be/economie/conjoncture/2026/12/18/deficit-budgetaire-le-cri-dalarme-de-pierre-wunsch-au-mr-et-a-vooruit-6QJSBBAWYNFONNOTB6D3WE4RI4/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Les citoyens n'ont jamais disposé d'un chiffrage stable : 10, 13, 14 ou 25 milliards selon l'interlocuteur et la base de calcul.",
+    "Les nouvelles règles de TVA sur les plats à emporter ont coûté des recettes au point que De Wever a lui-même parlé d'un « chameau qui pue » (février 2026)."
+   ],
+   "defense": [
+    "Les écarts tiennent surtout à la hausse des taux, à l'inflation (3,6 % en 2026) et aux dépenses de défense, que personne ne maîtrisait."
+   ],
+   "lecture": "Responsabilité partagée dans la perte de crédibilité budgétaire, plus technique que politique.",
+   "matrice": {
+    "budget": 2,
+    "confiance": 0,
+    "parlement": 1,
+    "opacite": 2,
+    "social": 2
+   }
+  },
+  {
+   "id": "roi",
+   "nom": "Le Roi et le Palais",
+   "qui": "Philippe, chef de l'État",
+   "pouvoir": "Nomme et révoque les ministres (art. 96), mais aucun de ses actes n'a d'effet sans le contreseing d'un ministre qui en prend la responsabilité (art. 106). Irresponsable politiquement.",
+   "faits": [
+    {
+     "texte": "Refuse la démission le 6 novembre, après avoir reçu les présidents de parti un par un ; le communiqué dit que « chaque président s'est engagé à faire prévaloir le sens du compromis ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Paris Match, 06/11/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/11/06/le-roi-a-refuse-la-demission-de-bart-de-wever-IPPE6LHZGFCVHI44PQL3YGXC6E/"
+      },
+      {
+       "t": "Paris Match, 10/11/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/11/10/le-roi-philippe-a-t-il-vraiment-le-pouvoir-de-mettre-fin-a-la-crise-gouvernementale-en-belgique-UKHSVTTT3VCEBELQLNTDOQH2CY/"
+      }
+     ]
+    },
+    {
+     "texte": "Reçoit De Wever les 16, 23 et 30 novembre, l'encourage à « persévérer », sans fixer d'échéance.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, chronologie de la crise",
+       "u": "https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790"
+      }
+     ]
+    },
+    {
+     "texte": "Accepte la démission le 12 décembre par un communiqué de deux lignes, sans désigner d'informateur ni de médiateur. Bart Maddens parle d'un « Palais en grève ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, B. Henne, 16/12/2026",
+       "u": "https://www.rtbf.be/article/le-royaume-fantome-11830859"
+      }
+     ]
+    },
+    {
+     "texte": "Christian Behrendt avait prévenu qu'un refus de démission expose politiquement le Roi.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "C. Behrendt, « La démission du gouvernement fédéral », 2024",
+       "u": "https://orbi.uliege.be/bitstream/2268/322840/1/La%20de%CC%81mission%20du%20gouvernement%20fe%CC%81de%CC%81ral%20%28Behrendt%2C%202024%29.pdf"
+      },
+      {
+       "t": "BX1",
+       "u": "https://bx1.be/categories/news/crise-de-larizona-le-roi-doit-prendre-la-main-sinon-il-sera-expose-politiquement/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Le refus du 6 novembre est un acte politique qui n'est couvert par personne de façon crédible : le ministre qui le contresigne est le Premier ministre même dont la démission est refusée (analyse déduite de l'art. 106).",
+    "En validant le « maître des horloges » choisi par De Wever (délai de 50 jours en 2025, date butoir de 2026), le Palais a prêté son autorité à une stratégie partisane.",
+    "Après le 12 décembre, l'absence d'initiative laisse le terrain aux seuls présidents de parti."
+   ],
+   "defense": [
+    "La retenue est la règle d'une monarchie parlementaire : le Roi n'a pas à se substituer aux partis.",
+    "Le refus de novembre a permis cinq semaines de négociation supplémentaires."
+   ],
+   "lecture": "Responsabilité secondaire dans la chute, mais la crise montre l'angle mort du système : la seule autorité qui arbitre les démissions n'a de comptes à rendre à personne, et ses règles d'action ne sont écrites nulle part.",
+   "matrice": {
+    "budget": 0,
+    "confiance": 0,
+    "parlement": 1,
+    "opacite": 2,
+    "social": 0
+   }
+  },
+  {
+   "id": "chambre",
+   "nom": "Peter De Roover et la majorité à la Chambre",
+   "qui": "Président de la Chambre (N-VA) et groupes de l'Arizona",
+   "pouvoir": "Contrôler le gouvernement, voter le budget chaque année (art. 174), mettre en cause les ministres (art. 101).",
+   "faits": [
+    {
+     "texte": "En juin 2025, le député MR Mathieu Michel est accusé d'avoir voté à la place d'un collègue absent lors d'un vote de quorum. Le PS demande des sanctions ; aucune sanction n'est rapportée.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "Business AM, 20/06/2025",
+       "u": "https://fr.businessam.be/?p=163679"
+      },
+      {
+       "t": "RTBF, B. Henne, 19/06/2025",
+       "u": "https://www.rtbf.be/article/au-parlement-l-uberisation-de-la-democratie-11564201"
+      }
+     ]
+    },
+    {
+     "texte": "Le 10 décembre 2026, la motion de soutien à Verlinden échoue faute de quorum ; De Roover lève la séance. Bouchez l'en rend responsable.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM, 10/12/2026",
+       "u": "https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer/"
+      }
+     ]
+    },
+    {
+     "texte": "La semaine du 14 décembre, la majorité refuse d'entendre le Premier ministre et rejette une commission d'enquête sur i-Police.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Le Vif, semaine du 14/12/2026",
+       "u": "https://www.levif.be/belgique/etudiants-gazaouis-commission-denquete-sur-i-police-et-repartition-des-demandeurs-dasile-malgre-la-crise-vooruit-reste-fidele-a-larizona-a-la-chambre/"
+      },
+      {
+       "t": "RTBF, B. Henne, 16/12/2026",
+       "u": "https://www.rtbf.be/article/le-royaume-fantome-11830859"
+      }
+     ]
+    },
+    {
+     "texte": "La suppression du Sénat est accélérée en commission « sans auditions », selon l'opposition.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "BX1",
+       "u": "https://bx1.be/categories/politique/suppression-du-senat-la-majorite-federale-accelere-lopposition-denonce-une-reforme-menee-sans-auditions/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Une majorité qui ne parvient plus à réunir 76 députés mais qui reste assez soudée pour bloquer tout contrôle du gouvernement démissionnaire.",
+    "La Chambre vote pour la troisième année de suite des douzièmes provisoires au lieu du budget que lui impose la Constitution."
+   ],
+   "defense": [
+    "Une commission d'enquête et une audition en pleine crise n'auraient fait qu'envenimer les choses ; la justice enquête déjà sur i-Police."
+   ],
+   "lecture": "Responsabilité majeure dans l'effacement du Parlement : ce n'est pas le gouvernement qui a été contourné, c'est la Chambre qui a renoncé à exercer ses pouvoirs.",
+   "matrice": {
+    "budget": 1,
+    "confiance": 1,
+    "parlement": 3,
+    "opacite": 2,
+    "social": 2
+   }
+  },
+  {
+   "id": "opposition",
+   "nom": "L'opposition",
+   "qui": "PS, PTB-PVDA, Vlaams Belang, Ecolo-Groen, Anders, DéFI",
+   "pouvoir": "68 sièges sur 150 (selon le décompte des dossiers) : insuffisant pour dissoudre seule la Chambre ou renverser un gouvernement.",
+   "faits": [
+    {
+     "texte": "Le PS, le PTB, le Vlaams Belang et Ecolo-Groen réclament des élections. Anders est le seul parti d'opposition à les refuser et se propose pour remplacer Vooruit.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Bruzz, 13/12/2026",
+       "u": "https://www.bruzz.be/actua/politiek/na-val-regering-de-wever-n-va-wil-kamer-voorlopig-niet-ontbinden-2026-12-13"
+      },
+      {
+       "t": "La Libre, 17/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/17/bart-de-wever-ouvre-la-voie-vers-des-elections-anticipees-mais-garde-un-tout-petit-espoir-de-relancer-larizona-GEJMYWNGUVFS5B5473KA55DRZQ/"
+      }
+     ]
+    },
+    {
+     "texte": "Paul Magnette se dit ouvert, avant le dernier conclave, à discuter avec la N-VA, mais exclut toute coalition avec le PTB.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM",
+       "u": "https://fr.businessam.be/paul-magnette-aspire-a-un-gouvernement-progressiste-en-cas-delections-anticipees/"
+      }
+     ]
+    },
+    {
+     "texte": "Le PTB appelle Les Engagés, Vooruit et le CD&V à une majorité alternative pour un impôt sur la fortune.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "PTB",
+       "u": "https://www.ptb.be/actualites/nous-appelons-les-engages-vooruit-et-le-cdv-former-une-majorite-alternative-pour-des"
+      }
+     ]
+    },
+    {
+     "texte": "Le Vlaams Belang est le seul parti à voter contre la motion Verlinden et dénonce des négociations « secrètes ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "V-Nieuws (Vlaams Belang)",
+       "u": "https://www.v-nieuws.be/van-grieken-uit-nul-vertrouwen-in-geheime-onderhandelingen-de-wever-belgie-is-op/"
+      },
+      {
+       "t": "Business AM, 10/12/2026",
+       "u": "https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer/"
+      }
+     ]
+    },
+    {
+     "texte": "Ecolo-Groen accuse le gouvernement d'avoir creusé le déficit de 8 milliards (chiffre de parti, non vérifié).",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "Sarah Schlitz (Ecolo), blog",
+       "u": "https://sarahschlitz.be/la-crise-gouvernementale-et-la-date-limite-du-31-12/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Les exclusives croisées (cordon sanitaire autour du Vlaams Belang, refus de gouverner avec le PTB) neutralisent un tiers de la Chambre et réduisent l'opposition au commentaire.",
+    "Anders, qui se présente en recours, ne compte plus que 6 députés après le départ d'Egbert Lachaert et plonge à 3,8 % dans les sondages."
+   ],
+   "defense": [
+    "Elle n'a aucun levier institutionnel tant qu'un parti de la majorité ne la rejoint pas ; ses demandes d'audition et d'enquête ont été rejetées."
+   ],
+   "lecture": "Pas de responsabilité dans la chute. Une responsabilité réelle, mais partagée avec la majorité, dans l'étroitesse des coalitions possibles demain.",
+   "matrice": {
+    "budget": 0,
+    "confiance": 0,
+    "parlement": 0,
+    "opacite": 0,
+    "social": 0
+   }
+  },
+  {
+   "id": "entites",
+   "nom": "Les gouvernements fédérés",
+   "qui": "Flandre (Diependaele), Wallonie (Dolimont), Bruxelles (Dilliès), FWB (Degryse)",
+   "pouvoir": "Gouvernements de plein exercice, qui touchent l'essentiel des politiques d'emploi et dépendent des dotations fédérales.",
+   "faits": [
+    {
+     "texte": "Bruxelles est restée 613 jours sans gouvernement de plein exercice, jusqu'au 14 février 2026.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "CRISP, « Un gouvernement bruxellois après 613 jours »",
+       "u": "https://www.crisp.be/fr/catalogue/2830-un-gouvernement-bruxellois-apres-613-jours-non-peutetre.html"
+      }
+     ]
+    },
+    {
+     "texte": "En Flandre, la vice-ministre-présidente Vooruit Melissa Depraetere juge qu'il n'y a « qu'une issue » : les élections. Les trois partis flamands de l'Arizona gouvernent aussi ensemble la Région flamande, ce qui crée un canal de pression permanent sur Vooruit.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Mancho, 17/12/2026",
+       "u": "https://mancho.be/2026/12/17/vlaams-viceminister-president-melissa-depraetere-vindt-dat-er-maar-een-uitweg-is-na-regeringsval-dat-moet-gebeuren/"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Bruxelles refuse un effort régional de solidarité envers le fédéral, alors que la réforme du chômage reporte une partie de la charge sur ses CPAS."
+   ],
+   "defense": [
+    "Les entités fédérées ont toutes voté ou préparé leur budget 2027, ce que le fédéral n'a pas su faire."
+   ],
+   "lecture": "Responsabilité secondaire. Le contraste est cruel pour le fédéral : les mêmes partis savent conclure ailleurs.",
+   "matrice": {
+    "budget": 1,
+    "confiance": 0,
+    "parlement": 0,
+    "opacite": 0,
+    "social": 1
+   }
+  },
+  {
+   "id": "sociaux",
+   "nom": "Partenaires sociaux",
+   "qui": "Front commun syndical (FGTB, CSC, CGSLB) ; FEB, Voka, UCM",
+   "pouvoir": "Pas de pouvoir de décision, mais une capacité de mobilisation et de recours en justice.",
+   "faits": [
+    {
+     "texte": "Le front commun obtient l'annulation partielle du régime transitoire du chômage par la Cour constitutionnelle (10 septembre 2026).",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "FGTB, arrêt du 10/09/2026",
+       "u": "https://fgtb.be/actualite/mesures-transitoires-en-matiere-de-chomage-partiellement-annulees-la-fgtb-suit-la"
+      },
+      {
+       "t": "CAPAC, conséquences de l'arrêt du 10/09/2026",
+       "u": "https://hvw-capac.fgov.be/fr/actualites/consequences-de-larret-de-la-cour-constitutionnelle-du-10-septembre-2026"
+      }
+     ]
+    },
+    {
+     "texte": "Une coalition d'une vingtaine d'organisations et 75 citoyens attaque la réforme des pensions pour discrimination et rétroactivité (27 novembre).",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "CSC, 25/11/2026",
+       "u": "https://www.lacsc.be/page-dactualites/2026/11/25/la-coalition-pension-saisit-la-cour-constitutionnelle-contre-les-mesures-discriminatoires-et-retroactives-de-la-reforme-pension"
+      }
+     ]
+    },
+    {
+     "texte": "La FGTB voit dans la chute « l'occasion de changer de cap ». L'UCM parle d'une « folie », Voka exige un budget malgré tout.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "FGTB, communiqué du 12/12/2026",
+       "u": "https://fgtb.be/presse/demission-gouvernement-arizona-loccasion-de-changer-de-cap-et-de-mener-une-politique-qui"
+      },
+      {
+       "t": "UCM",
+       "u": "https://www.ucm.be/actualites/notre-economie-ne-peut-pas-se-payer-le-luxe-dune-crise-politique"
+      },
+      {
+       "t": "nnieuws, Voka",
+       "u": "https://nnieuws.be/artikel/voka-na-definitief-ontslag-de-wever-zet-alles-op-alles-om-begroting-alsnog-goed-te-keuren"
+      }
+     ]
+    }
+   ],
+   "reproches": [
+    "Côté patronal, le refus de toute fiscalité nouvelle sur le capital a pesé du même côté que le MR.",
+    "Côté syndical, la pression de la rue a durci les lignes rouges de Vooruit."
+   ],
+   "defense": [
+    "Les syndicats ont gagné une partie de leurs recours : la loi qu'ils contestaient était bien en partie inconstitutionnelle."
+   ],
+   "lecture": "Pas de responsabilité dans la chute. Ils ont pesé sur les contraintes et, côté syndical, ont fait constater par un juge des atteintes à l'égalité.",
+   "matrice": {
+    "budget": 1,
+    "confiance": 0,
+    "parlement": 0,
+    "opacite": 0,
+    "social": 0
+   }
+  }
+ ]
+}
