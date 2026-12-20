@@ -1,0 +1,812 @@
+{
+ "types": {
+  "hostilite": "Hostilité",
+  "rupture": "Rupture",
+  "mefiance": "Méfiance"
+ },
+ "liens": [
+  {
+   "id": "dewever-bouchez",
+   "a": "Bart De Wever",
+   "b": "Georges-Louis Bouchez",
+   "type": "mefiance",
+   "label": "Méfiance ancienne, alliance de raison",
+   "resume": "Deux tempéraments dominants qui ne se font pas confiance depuis 2020, et qui ont besoin l'un de l'autre : sans le MR, pas de majorité francophone ; sans De Wever, pas d'Arizona.",
+   "episodes": [
+    {
+     "date": "Juillet 2020",
+     "texte": "Lors d'une réunion au siège du MR, De Wever reproche longuement à Bouchez sa conduite publique. Réponse de Bouchez : « Bart, tu te fous de moi ? » Un témoin parle d'une tension « presque physique ». Le 31 juillet, De Wever déclare sur VTM : « Plus personne ne veut du MR dans le gouvernement. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "La Libre, 26/08/2020",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2020/08/26/bart-tu-te-fous-de-moi-retour-sur-le-clash-entre-de-wever-et-bouchez-qui-a-acte-le-divorce-entre-leurs-partis-A5XJQUF7KFFLRJULZFMXCZYF7Q/"
+      }
+     ]
+    },
+    {
+     "date": "Mai 2023",
+     "texte": "La presse décrit un « froid glacial » entre les deux hommes, susceptible de peser sur la formation de 2024.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "La Libre, 15/05/2023 (titre)",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2023/05/15/le-froid-glacial-entre-bart-de-wever-et-georges-louis-bouchez-pourrait-influencer-le-choix-du-futur-gouvernement-federal-6CZI7OVNKNCJBG37PWEUJYXLAQ/"
+      }
+     ]
+    },
+    {
+     "date": "Septembre-octobre 2026",
+     "texte": "Bras de fer sur la TVA : De Wever veut 22 %, Bouchez refuse « catégoriquement ». De Wever cède ; la presse y lit « une victoire de Bouchez ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "21News",
+       "u": "https://www.21news.be/bouchez-ne-cede-pas-de-wever-non-plus-jusquou-peut-aller-le-bras-de-fer-sur-la-tva/"
+      }
+     ]
+    },
+    {
+     "date": "12-14 décembre 2026",
+     "texte": "Bouchez se désolidarise de la démission mais réclame un « BDW II » avec De Wever en « chef d'orchestre ». Il impute le vote raté du 10 décembre au président de la Chambre, Peter De Roover (N-VA).",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "DH/Belga, 14/12/2026",
+       "u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-pour-le-mr-la-solution-demeure-la-relance-de-larizona-744ZZNC6IZGQRG7EVIKDLZRHQI/"
+      },
+      {
+       "t": "DH/Belga, 14/12/2026",
+       "u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-apres-bart-de-wever-georges-louis-bouchez-sexplique-dans-une-video-OBQJVEUUQZE6HPVPQGU4SHCQ24/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dewever-rousseau",
+   "a": "Bart De Wever",
+   "b": "Conner Rousseau",
+   "type": "rupture",
+   "label": "De la complicité à la rupture",
+   "resume": "La « bromance » de la formation, saluée en 2024-2025, s'est défaite en 2026. Selon le politologue Bart Maddens, l'axe privilégié de De Wever est passé de Vooruit au CD&V de Sammy Mahdi.",
+   "episodes": [
+    {
+     "date": "15-20 novembre 2026",
+     "texte": "Après le kern raté, ni Rousseau ni Vandenbroucke n'ont de contact avec De Wever, qui consulte les autres partenaires sans Vooruit. Rousseau : « Si le Premier ministre veut encore un gouvernement, il devra nous inviter. » Il passe par la présidente de la N-VA, Valerie Van Peel.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Brussels Times, 20/11/2026",
+       "u": "https://www.brusselstimes.com/2415501/if-the-pm-wants-a-government-he-will-have-to-call-vooruit-leader-waiting-for-de-wever-invite"
+      }
+     ]
+    },
+    {
+     "date": "20 novembre 2026",
+     "texte": "Tête-à-tête de trois heures entre les deux hommes, trois jours avant un nouveau rapport au Roi. Rien ne filtre.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Paris Match/Belga, 21/11/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/11/21/crise-gouvernementale-conner-rousseau-et-bart-de-wever-se-sont-entretenus-pendant-trois-heures-vendredi-a-trois-jours-dun-nouveau-rapport-au-roi-ZAQGANXY3ZFOVHT7ICAKYPYG54/"
+      }
+     ]
+    },
+    {
+     "date": "11 décembre 2026",
+     "texte": "Selon Rousseau, De Wever le prévient avant l'offre finale : « Ne sois pas surpris, Conner, je vais mettre sur la table quelque chose auquel tu diras probablement non. »",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "Paris Match/Belga, 14/12/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/12/14/conner-rousseau-brise-le-silence-apres-la-chute-du-gouvernement-quattend-on-maintenant-DQR3SX6R4RHVJFWDUDO56B6APM/"
+      },
+      {
+       "t": "La Libre, 14/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/14/direct-le-comportement-de-bart-de-wever-pointe-du-doigt-par-conner-rousseau-tu-vas-refuser-ce-que-je-vais-mettre-sur-la-table-QFGPXY7GRFDAPBWDFWXJLJFWIM/"
+      }
+     ]
+    },
+    {
+     "date": "14 décembre 2026",
+     "texte": "Rousseau, dans quatre quotidiens flamands : « Il y a des personnes autour de la table en qui je n'aurai jamais confiance. Mais je suis suffisamment professionnel pour faire mon travail même avec peu de confiance. » Il ajoute que c'est De Wever qui a « débranché la prise ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Paris Match/Belga, 14/12/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/12/14/conner-rousseau-brise-le-silence-apres-la-chute-du-gouvernement-quattend-on-maintenant-DQR3SX6R4RHVJFWDUDO56B6APM/"
+      },
+      {
+       "t": "Le Vif, 14/12/2026",
+       "u": "https://www.levif.be/belgique/politique/live/budget-federal/conner-rousseau-sexprime-pour-la-premiere-fois-apres-la-demission-de-de-wever-il-y-a-des-personnes-autour-de-la-table-en-qui-je-naurai-jamais-confiance-1472017/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bouchez-rousseau",
+   "a": "Georges-Louis Bouchez",
+   "b": "Conner Rousseau",
+   "type": "hostilite",
+   "label": "Hostilité ouverte",
+   "resume": "Les deux pôles idéologiques de la coalition, et deux présidents qui se répondent par médias interposés depuis la formation. Au sein de la N-VA, leur attitude conjointe a été qualifiée en privé de « puérile ».",
+   "episodes": [
+    {
+     "date": "Novembre 2024",
+     "texte": "Pendant la formation, Bouchez juge l'attitude de Rousseau « totalement irresponsable ». Les deux camps s'opposent : Vooruit se dit « poussé hors d'Arizona », le MR le traite de « déserteur ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "BX1, 2024",
+       "u": "https://bx1.be/categories/news/formation-federale-bouchez-traite-lattitude-de-conner-rousseau-de-totalement-irresponsable/"
+      },
+      {
+       "t": "Business AM, 05/11/2024",
+       "u": "https://fr.businessam.be/?p=125295"
+      }
+     ]
+    },
+    {
+     "date": "Juin 2025",
+     "texte": "À Bruxelles, la tête de liste Vooruit Ans Persoons reproche à Bouchez « une sorte de haine pour le PS ». Bouchez : « Ce n'est pas à Vooruit de choisir le président du MR. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "L'Avenir, 17/06/2025",
+       "u": "https://www.lavenir.net/regions/bruxelles/2025/06/17/haine-pour-bruxelles-arrogant-agressif-plusieurs-negociateurs-revent-que-georges-louis-bouchez-se-retire-des-negociations-bruxelloises-56HAY55WXNBV7PZV3ATQWZK3SQ/"
+      }
+     ]
+    },
+    {
+     "date": "12 décembre 2026",
+     "texte": "Sammy Mahdi désigne les deux partis comme ceux qui ont « dit non à chaque proposition ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "DH/Belga, 12/12/2026",
+       "u": "https://www.dhnet.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-sammy-mahdi-cite-vooruit-et-le-mr-comme-responsables-RQKTSN455ZDCDHTGRMPOGZTNXY/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bouchez-cdv",
+   "a": "Georges-Louis Bouchez",
+   "b": "Annelies Verlinden et le CD&V",
+   "type": "hostilite",
+   "label": "Attaque frontale d'un partenaire",
+   "resume": "Le président du MR a pris pour cible publique la ministre de la Justice d'un gouvernement dont il fait partie, jusqu'à faire échouer la motion de soutien.",
+   "episodes": [
+    {
+     "date": "Mars 2026",
+     "texte": "Le MR bloque des mesures de Verlinden contre la surpopulation carcérale ; elle reproche à Quintin (MR) et Francken (N-VA) de « marcher sur ses plates-bandes » en déployant des militaires. De Wever : « Nous allons masser pour la faire disparaître », à propos de l'irritation.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "La Libre, 20/03/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/03/20/bart-de-wever-se-fait-remonter-les-bretelles-un-massage-pour-regler-les-tensions-au-sein-de-larizona-voici-les-immanquables-politiques-ALLAHTWNPVHF5JXBTADNYWUW2E/"
+      }
+     ]
+    },
+    {
+     "date": "4 décembre 2026",
+     "texte": "Bouchez sur X : « La solidarité gouvernementale n'implique pas l'aveuglement. » Les Jeunes MR titrent : « Verlinden, trop c'est trop. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Business AM, 10/12/2026",
+       "u": "https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer/"
+      },
+      {
+       "t": "Jeunes MR, décembre 2026",
+       "u": "https://jeunesmr.be/2026/12/verlinden-trop-cest-trop/"
+      }
+     ]
+    },
+    {
+     "date": "10-11 décembre 2026",
+     "texte": "Bouchez ne vote pas la motion de soutien. L'ex-président du CD&V Wouter Beke, à la télévision flamande, le traite de « boxeur politique brutal » qui a fait « un gros doigt d'honneur » à la majorité, et rappelle la loyauté du CD&V envers la ministre MR Hadja Lahbib.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Brussels Times, 12/12/2026",
+       "u": "https://www.brusselstimes.com/2446809/mr-leader-gave-de-wevers-coalition-the-middle-finger-says-cdv-legislator"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bouchez-engages",
+   "a": "Georges-Louis Bouchez",
+   "b": "Les Engagés",
+   "type": "rupture",
+   "label": "Alliés en Wallonie, rivaux à Bruxelles",
+   "resume": "Partenaires dans trois gouvernements, le MR et Les Engagés se sont déchirés sur Bruxelles en décembre 2025 ; un député MR frondeur a ensuite rejoint Les Engagés.",
+   "episodes": [
+    {
+     "date": "Septembre 2025",
+     "texte": "Le député MR Michel De Maegd dénonce sur Facebook une « dérive autocratique inquiétante » et une « mainmise présidentielle sur la démocratie interne ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "DH, 05/09/2025",
+       "u": "https://www.dhnet.be/regions/brabant/2025/09/05/derive-autocratique-la-fronde-contre-georges-louis-bouchez-trouve-du-soutien-en-brabant-wallon-TQE5QTOM5BCVRI6HYDXMFD6KC4/"
+      }
+     ]
+    },
+    {
+     "date": "11 décembre 2025",
+     "texte": "Yvan Verougstraete tente de former un gouvernement bruxellois sans le MR. Bouchez : « Ça va laisser des traces », « Je ne me sens plus lié » envers Les Engagés en Wallonie et au fédéral.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, 11/12/2025",
+       "u": "https://www.rtbf.be/article/les-engages-lachent-le-mr-a-bruxelles-11646337"
+      }
+     ]
+    },
+    {
+     "date": "6 janvier 2026",
+     "texte": "Michel De Maegd quitte le MR pour Les Engagés.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "VRT NWS, 06/01/2026",
+       "u": "https://www.vrt.be/vrtnws/nl/2026/01/06/kamerlid-michel-de-maegd-ruilt-de-mr-in-voor-les-engages/"
+      }
+     ]
+    },
+    {
+     "date": "Mars 2026",
+     "texte": "La cheffe de groupe des Engagés, Mathilde Vandorpe, démissionne en désaccord avec la manière dont le MR travaille dans la coalition.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "La Libre, 20/03/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/03/20/bart-de-wever-se-fait-remonter-les-bretelles-un-massage-pour-regler-les-tensions-au-sein-de-larizona-voici-les-immanquables-politiques-ALLAHTWNPVHF5JXBTADNYWUW2E/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdv-vooruit",
+   "a": "Sammy Mahdi",
+   "b": "Conner Rousseau",
+   "type": "hostilite",
+   "label": "Le centre contre la gauche flamande",
+   "resume": "Partenaires aussi au gouvernement flamand, le CD&V et Vooruit se sont durcis l'un contre l'autre à mesure que Mahdi se rapprochait de De Wever.",
+   "episodes": [
+    {
+     "date": "30 novembre 2026",
+     "texte": "Rousseau boycotte la réunion des présidents. Mahdi, sur Instagram, juge son absence « plutôt impolie » et « la réaction si virulente de Vooruit deux minutes plus tard » « incompréhensible ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "DH/Belga, 30/11/2026",
+       "u": "https://www.dhnet.be/dernieres-depeches/2026/11/30/crise-gouvernementale-le-president-du-cdv-choque-par-les-declarations-de-conner-rousseau-NNHSDTN22REB3BLQCFS3MOP2FM/"
+      }
+     ]
+    },
+    {
+     "date": "12 décembre 2026",
+     "texte": "Mahdi impute la chute à Vooruit et au MR.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "DH/Belga, 12/12/2026",
+       "u": "https://www.dhnet.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-sammy-mahdi-cite-vooruit-et-le-mr-comme-responsables-RQKTSN455ZDCDHTGRMPOGZTNXY/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dewever-vandenbroucke",
+   "a": "Bart De Wever",
+   "b": "Frank Vandenbroucke",
+   "type": "rupture",
+   "label": "Le Premier ministre et son vice-Premier socialiste",
+   "resume": "Le vice-Premier ministre Vooruit est le seul membre du gouvernement à avoir publiquement reproché au Premier ministre sa méthode de sortie.",
+   "episodes": [
+    {
+     "date": "12-14 décembre 2026",
+     "texte": "Vandenbroucke affirme que De Wever « n'a concerté personne » avant d'aller au Palais. De Wever juge à son tour « regrettables » des déclarations publiques visant implicitement Vooruit.",
+     "statut": "probable",
+     "sources": [
+      {
+       "t": "Le Vif, 14/12/2026",
+       "u": "https://www.levif.be/belgique/politique/live/budget-federal/bart-de-wever-na-concerte-personne-avant-sa-demission-devant-le-roi-selon-frank-vandenbroucke-1472017/"
+      }
+     ]
+    },
+    {
+     "date": "20 décembre 2026",
+     "texte": "Vandenbroucke qualifie une relance de l'Arizona d'« OVNI ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Brussels Times, 20/12/2026",
+       "u": "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dedecker-rousseau",
+   "a": "Jean-Marie Dedecker",
+   "b": "Conner Rousseau",
+   "type": "hostilite",
+   "label": "Le franc-tireur contre le pivot",
+   "resume": "L'indépendant ex-N-VA, dont la voix serait nécessaire à une majorité sans Vooruit, s'en prend au président socialiste.",
+   "episodes": [
+    {
+     "date": "17 décembre 2026",
+     "texte": "Dedecker traite Rousseau d'« enfant gâté » (verwend kind) et l'accuse de sabotage et de chantage, selon HLN.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "Mancho, d'après HLN, 17/12/2026",
+       "u": "https://mancho.be/2026/12/17/regeringscrisis-leidt-tot-harde-woorden-jean-marie-dedecker-haalt-bijzonder-scherp-uit-naar-conner-rousseau/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dewever-presse",
+   "a": "Bart De Wever",
+   "b": "La presse et le Parlement",
+   "type": "mefiance",
+   "label": "Un Premier ministre qui fuit les questions",
+   "resume": "Le Premier ministre a réduit ses contacts avec la presse et la Chambre, et choisi des canaux sans contradiction.",
+   "episodes": [
+    {
+     "date": "27 novembre 2025",
+     "texte": "Silencieux pendant tout le débat sur sa déclaration de politique générale, il ne sort de sa réserve que pour répondre au député Groen Matti Vandemaele : « L'indécence a des limites. »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Paris Match, 28/11/2025",
+       "u": "https://www.parismatch.be/actualites/politique/2025/11/28/budget-federal-le-premier-ministre-bart-de-wever-sort-de-son-silence-il-y-a-des-limites-a-lindecence-EZOF5MO22FG2BNIZJV3URYWUAA/"
+      }
+     ]
+    },
+    {
+     "date": "19 décembre 2025",
+     "texte": "À un journaliste de Politico, après un article sur les avoirs russes : « Quel est votre problème ? Quel sera votre titre ? »",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Paris Match, 19/12/2025",
+       "u": "https://www.parismatch.be/actualites/politique/2025/12/19/bart-de-wever-sagace-contre-un-journaliste-en-conference-de-presse-quel-est-votre-probleme-OCEEZZGWWRGADA6VBSTGQX2M7M/"
+      }
+     ]
+    },
+    {
+     "date": "2026",
+     "texte": "Il supprime la conférence de presse hebdomadaire qui suivait le Conseil des ministres.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "La Libre, 26/08/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/08/26/le-conseil-des-ministres-une-coquille-vide-les-grandes-decisions-se-prennent-en-kern-ou-les-ministres-de-ligue-2-sont-rarement-convies-OHCVWGRJDNBIPFA5FIHYRJRJWQ/"
+      }
+     ]
+    },
+    {
+     "date": "12-17 décembre 2026",
+     "texte": "Il annonce sa démission par une vidéo, puis ne répond à aucune question de journaliste ni de député pendant cinq jours. Bertrand Henne (RTBF) : il « se comporte comme s'il était le Roi ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Paris Match/Belga, 13/12/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/12/13/chute-du-gouvernement-bart-de-wever-sadresse-aux-belges-ma-deception-est-particulierement-grande-Y2VNZMPNIFCQBMLQHLCNTJHNM4/"
+      },
+      {
+       "t": "RTBF, 16/12/2026",
+       "u": "https://www.rtbf.be/article/le-royaume-fantome-11830859"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "iso": "2020-07-18",
+   "date": "18 juillet 2020",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "Réunion (récit)",
+   "cible": "De Wever",
+   "citation": "« Bart, tu te fous de moi ? »",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "La Libre, 26/08/2020",
+     "u": "https://www.lalibre.be/belgique/politique-belge/2020/08/26/bart-tu-te-fous-de-moi-retour-sur-le-clash-entre-de-wever-et-bouchez-qui-a-acte-le-divorce-entre-leurs-partis-A5XJQUF7KFFLRJULZFMXCZYF7Q/"
+    }
+   ]
+  },
+  {
+   "iso": "2025-06-17",
+   "date": "17 juin 2025",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "Presse",
+   "cible": "Ses critiques",
+   "citation": "« Le Bouchez bashing est usé. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "L'Avenir, 17/06/2025",
+     "u": "https://www.lavenir.net/regions/bruxelles/2025/06/17/haine-pour-bruxelles-arrogant-agressif-plusieurs-negociateurs-revent-que-georges-louis-bouchez-se-retire-des-negociations-bruxelloises-56HAY55WXNBV7PZV3ATQWZK3SQ/"
+    }
+   ]
+  },
+  {
+   "iso": "2025-06-17b",
+   "date": "17 juin 2025",
+   "qui": "Sophie Rohonyi (DéFI)",
+   "canal": "Presse",
+   "cible": "Bouchez",
+   "citation": "« Georges-Louis Bouchez ne vient pas à table en négociateur, mais en conquérant. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "L'Avenir, 17/06/2025",
+     "u": "https://www.lavenir.net/regions/bruxelles/2025/06/17/haine-pour-bruxelles-arrogant-agressif-plusieurs-negociateurs-revent-que-georges-louis-bouchez-se-retire-des-negociations-bruxelloises-56HAY55WXNBV7PZV3ATQWZK3SQ/"
+    }
+   ]
+  },
+  {
+   "iso": "2025-09-03",
+   "date": "3 septembre 2025",
+   "qui": "Michel De Maegd (MR)",
+   "canal": "Facebook",
+   "cible": "Bouchez",
+   "citation": "« Dérive autocratique inquiétante » et « mainmise présidentielle sur la démocratie interne ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "DH, 05/09/2025",
+     "u": "https://www.dhnet.be/regions/brabant/2025/09/05/derive-autocratique-la-fronde-contre-georges-louis-bouchez-trouve-du-soutien-en-brabant-wallon-TQE5QTOM5BCVRI6HYDXMFD6KC4/"
+    }
+   ]
+  },
+  {
+   "iso": "2025-11-27",
+   "date": "27 novembre 2025",
+   "qui": "Bart De Wever",
+   "canal": "Chambre",
+   "cible": "Groen",
+   "citation": "« L'indécence a des limites. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Paris Match, 28/11/2025",
+     "u": "https://www.parismatch.be/actualites/politique/2025/11/28/budget-federal-le-premier-ministre-bart-de-wever-sort-de-son-silence-il-y-a-des-limites-a-lindecence-EZOF5MO22FG2BNIZJV3URYWUAA/"
+    }
+   ]
+  },
+  {
+   "iso": "2025-12-11",
+   "date": "11 décembre 2025",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "Presse",
+   "cible": "Les Engagés",
+   "citation": "« Ça va laisser des traces. » « Je ne me sens plus lié. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "RTBF, 11/12/2025",
+     "u": "https://www.rtbf.be/article/les-engages-lachent-le-mr-a-bruxelles-11646337"
+    }
+   ]
+  },
+  {
+   "iso": "2025-12-19",
+   "date": "19 décembre 2025",
+   "qui": "Bart De Wever",
+   "canal": "Conférence de presse",
+   "cible": "Politico",
+   "citation": "« Quel est votre problème ? Quel sera votre titre ? »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Paris Match, 19/12/2025",
+     "u": "https://www.parismatch.be/actualites/politique/2025/12/19/bart-de-wever-sagace-contre-un-journaliste-en-conference-de-presse-quel-est-votre-probleme-OCEEZZGWWRGADA6VBSTGQX2M7M/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-03-20",
+   "date": "Mars 2026",
+   "qui": "Bart De Wever",
+   "canal": "Presse",
+   "cible": "Verlinden",
+   "citation": "« Nous allons masser pour la faire disparaître », à propos de l'irritation de sa ministre de la Justice.",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "La Libre, 20/03/2026",
+     "u": "https://www.lalibre.be/belgique/politique-belge/2026/03/20/bart-de-wever-se-fait-remonter-les-bretelles-un-massage-pour-regler-les-tensions-au-sein-de-larizona-voici-les-immanquables-politiques-ALLAHTWNPVHF5JXBTADNYWUW2E/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-11-20",
+   "date": "20 novembre 2026",
+   "qui": "Conner Rousseau",
+   "canal": "Presse",
+   "cible": "De Wever",
+   "citation": "« Si le Premier ministre veut encore un gouvernement, il devra nous inviter. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Brussels Times, 20/11/2026",
+     "u": "https://www.brusselstimes.com/2415501/if-the-pm-wants-a-government-he-will-have-to-call-vooruit-leader-waiting-for-de-wever-invite"
+    }
+   ]
+  },
+  {
+   "iso": "2026-11-30",
+   "date": "30 novembre 2026",
+   "qui": "Sammy Mahdi",
+   "canal": "Instagram",
+   "cible": "Rousseau",
+   "citation": "Absence « plutôt impolie » ; réaction « incompréhensible ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "DH/Belga, 30/11/2026",
+     "u": "https://www.dhnet.be/dernieres-depeches/2026/11/30/crise-gouvernementale-le-president-du-cdv-choque-par-les-declarations-de-conner-rousseau-NNHSDTN22REB3BLQCFS3MOP2FM/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-04",
+   "date": "4 décembre 2026",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "X",
+   "cible": "Verlinden",
+   "citation": "« La solidarité gouvernementale n'implique pas l'aveuglement. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Business AM, 10/12/2026",
+     "u": "https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-11",
+   "date": "11 décembre 2026",
+   "qui": "Wouter Beke (CD&V)",
+   "canal": "Télévision (VRT)",
+   "cible": "Bouchez",
+   "citation": "« Boxeur politique brutal », « un gros doigt d'honneur » à la majorité.",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Brussels Times, 12/12/2026",
+     "u": "https://www.brusselstimes.com/2446809/mr-leader-gave-de-wevers-coalition-the-middle-finger-says-cdv-legislator"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12",
+   "date": "12 décembre 2026",
+   "qui": "Bart De Wever",
+   "canal": "Vidéo",
+   "cible": "Ses partenaires",
+   "citation": "« La volonté politique d'y parvenir a fait défaut. » Chacun doit avoir « la maturité politique nécessaire et la volonté de dépasser ses propres tabous ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Paris Match/Belga, 13/12/2026",
+     "u": "https://www.parismatch.be/actualites/politique/2026/12/13/chute-du-gouvernement-bart-de-wever-sadresse-aux-belges-ma-deception-est-particulierement-grande-Y2VNZMPNIFCQBMLQHLCNTJHNM4/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12b",
+   "date": "12 décembre 2026",
+   "qui": "Conner Rousseau",
+   "canal": "Réseaux sociaux",
+   "cible": "Ses critiques",
+   "citation": "« Prendre ses responsabilités, c'est aussi oser dire non. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "La Libre, 12/12/2026",
+     "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/conner-rousseau-sexprime-apres-la-chute-du-gouvernement-prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-D5FXIUF3UZCQ5PXSBIEUHWOG2E/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12c",
+   "date": "12 décembre 2026",
+   "qui": "Sammy Mahdi",
+   "canal": "Presse",
+   "cible": "Vooruit et MR",
+   "citation": "Deux partis qui ont « dit non à chaque proposition ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "DH/Belga, 12/12/2026",
+     "u": "https://www.dhnet.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-sammy-mahdi-cite-vooruit-et-le-mr-comme-responsables-RQKTSN455ZDCDHTGRMPOGZTNXY/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12d",
+   "date": "12 décembre 2026",
+   "qui": "Yvan Verougstraete",
+   "canal": "Presse",
+   "cible": "—",
+   "citation": "« Aujourd'hui, j'ai mal à mon pays. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "21News",
+     "u": "https://www.21news.be/aujourdhui-jai-mal-a-mon-pays-yvan-verougstraete-reagit-a-lechec-des-negociations-de-larizona/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12e",
+   "date": "12 décembre 2026",
+   "qui": "Jan Jambon (N-VA)",
+   "canal": "Presse et réseaux sociaux",
+   "cible": "—",
+   "citation": "De Wever peut encore mener à bien cette « immense mission ». Il poste aussi « I'm Still Standing ».",
+   "statut": "probable",
+   "sources": [
+    {
+     "t": "DH/Belga, 12/12/2026",
+     "u": "https://www.dhnet.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-b-de-wever-peut-encore-mener-a-bien-cette-immense-mission-jan-jambon-BE66OYDT55HBHKUU7HZGTNRTLE/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12f",
+   "date": "12 décembre 2026",
+   "qui": "Theo Francken (N-VA)",
+   "canal": "Presse",
+   "cible": "—",
+   "citation": "La N-VA est « combative ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "La Libre/Belga, 12/12/2026",
+     "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-francken-la-n-va-est-combative-53AJKQNWBVF3TNLEJT4CTMSUGU/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12g",
+   "date": "12 décembre 2026",
+   "qui": "Tom Van Grieken (VB)",
+   "canal": "Média de parti",
+   "cible": "De Wever",
+   "citation": "« België is op » (la Belgique est à bout) ; « zéro confiance » dans des négociations « secrètes ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "V-Nieuws (Vlaams Belang)",
+     "u": "https://www.v-nieuws.be/van-grieken-uit-nul-vertrouwen-in-geheime-onderhandelingen-de-wever-belgie-is-op/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-12h",
+   "date": "12 décembre 2026",
+   "qui": "Paul Magnette (PS)",
+   "canal": "X",
+   "cible": "Le gouvernement",
+   "citation": "« Quelle perte de temps, quelle perte d'argent. »",
+   "statut": "probable",
+   "sources": [
+    {
+     "t": "Brussels Times, 12/12/2026",
+     "u": "https://www.brusselstimes.com/belgium/2447480/elections-alone-will-not-be-enough-belgian-political-parties-react-to-pm-de-wevers-resignation/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-14",
+   "date": "14 décembre 2026",
+   "qui": "Conner Rousseau",
+   "canal": "Quatre quotidiens flamands",
+   "cible": "Ses partenaires",
+   "citation": "« Il y a des personnes autour de la table en qui je n'aurai jamais confiance. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Paris Match/Belga, 14/12/2026",
+     "u": "https://www.parismatch.be/actualites/politique/2026/12/14/conner-rousseau-brise-le-silence-apres-la-chute-du-gouvernement-quattend-on-maintenant-DQR3SX6R4RHVJFWDUDO56B6APM/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-14b",
+   "date": "14 décembre 2026",
+   "qui": "Benoît Piedboeuf (MR)",
+   "canal": "Presse",
+   "cible": "Bouchez",
+   "citation": "Il a « joué avec les allumettes ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "L'Avenir, 14/12/2026",
+     "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/14/benoit-piedboeuf-chef-de-groupe-mr-pointe-la-responsabilite-de-georges-louis-bouchez-il-a-joue-avec-les-allumettes-WZ4VCMT7RREOXIZTCH5JHDHC5Q/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-14c",
+   "date": "14 décembre 2026",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "Vidéo",
+   "cible": "Opposition",
+   "citation": "Des élections « n'apporteraient aucune solution ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "DH/Belga, 14/12/2026",
+     "u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-apres-bart-de-wever-georges-louis-bouchez-sexplique-dans-une-video-OBQJVEUUQZE6HPVPQGU4SHCQ24/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-17",
+   "date": "17 décembre 2026",
+   "qui": "Jean-Marie Dedecker",
+   "canal": "Presse (HLN)",
+   "cible": "Rousseau",
+   "citation": "« Verwend kind » (enfant gâté).",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "Mancho, d'après HLN, 17/12/2026",
+     "u": "https://mancho.be/2026/12/17/regeringscrisis-leidt-tot-harde-woorden-jean-marie-dedecker-haalt-bijzonder-scherp-uit-naar-conner-rousseau/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-17b",
+   "date": "17 décembre 2026",
+   "qui": "Paul Magnette (PS)",
+   "canal": "Presse",
+   "cible": "Majorité",
+   "citation": "Les élections, « la seule issue logique » ; « le peuple tranchera ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "L'Avenir/Belga, 17/12/2026",
+     "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/17/chute-du-gouvernement-le-ps-voit-dans-les-elections-la-seule-issue-logique-le-mr-veut-former-un-budget-le-plus-rapidement-QXI4KDDMJFHH7C5KAKL73LWIBE/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-20",
+   "date": "20 décembre 2026",
+   "qui": "Frank Vandenbroucke",
+   "canal": "Presse",
+   "cible": "Arizona",
+   "citation": "Une relance de l'Arizona serait un « OVNI ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Brussels Times, 20/12/2026",
+     "u": "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
+    }
+   ]
+  }
+ ]
+}
