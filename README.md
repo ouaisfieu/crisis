@@ -1,6 +1,6 @@
 # Crise politique belge
 
-Site statique (JAMstack) qui explique la crise politique fédérale belge de 2026 : chute du gouvernement De Wever (« Arizona ») le 12 décembre 2026, budget, affaire Verlinden, réformes en vigueur, partis, sondages, scénarios de sortie et guide pour voter en 2027.
+Site statique (JAMstack) qui explique la crise politique fédérale belge de 2026 : chute du gouvernement De Wever (« Arizona ») le 12 décembre 2026, budget, affaire Verlinden, réformes en vigueur, partis, sondages, scénarios de sortie, guide pour voter en 2027, et une analyse critique : responsabilités acteur par acteur (`responsabilites.json`), entorses à la légalité et à l'égalité, lectures concurrentes et angles morts.
 
 Chaque fait est daté et sourcé, avec un niveau de fiabilité (confirmé, probable, attribué, contesté). La page **Vérification** liste les contradictions entre sources et la façon dont elles ont été tranchées.
 

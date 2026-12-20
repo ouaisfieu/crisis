@@ -1,6 +1,6 @@
 {
   "title": "Crise politique belge",
-  "tagline": "Comprendre la chute du gouvernement De Wever et ce qui vient ensuite",
+  "tagline": "Comprendre la chute du gouvernement De Wever, qui en porte la responsabilité, et ce qu'elle révèle de l'État belge",
   "updated": "20 décembre 2026",
   "updatedIso": "2026-12-20",
   "repo": "https://github.com/ouaisfieu/crisis",
@@ -8,6 +8,9 @@
     { "url": "/", "label": "L'essentiel" },
     { "url": "/chronologie/", "label": "Chronologie" },
     { "url": "/chute/", "label": "La chute" },
+    { "url": "/responsabilites/", "label": "Responsabilités" },
+    { "url": "/critique/", "label": "Critique institutionnelle" },
+    { "url": "/angles-morts/", "label": "Lectures & angles morts" },
     { "url": "/verlinden/", "label": "Affaire Verlinden" },
     { "url": "/budget/", "label": "Budget & économie" },
     { "url": "/reformes/", "label": "Réformes" },
