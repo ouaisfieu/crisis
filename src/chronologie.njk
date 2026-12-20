@@ -12,7 +12,7 @@ lead: De l'élection du 9 juin 2024 à la crise de décembre 2026. Filtrez par t
 {% for e in evs %}
   {% set y = e.iso | truncate(4, true, "") %}
   {% if y != lastYear %}<li class="tl-year" aria-hidden="true">{{ y }}</li>{% set lastYear = y %}{% endif %}
-  <li class="tl-item" data-cat="{{ e.cat }}">
+  <li class="tl-item" id="{{ e.iso }}" data-cat="{{ e.cat }}">
     <span class="tl-date">{{ e.date }}</span><span class="tl-cat">{{ chronologie.categories[e.cat] }}</span>
     <h3>{{ e.titre }}</h3>
     <p>{{ e.texte }} {{ e.statut | statut | safe }}</p>

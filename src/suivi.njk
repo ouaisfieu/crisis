@@ -1,0 +1,50 @@
+---
+title: Et maintenant ? Calendrier et points de vigilance
+lead: Ce qui est fixé, ce qui est probable et ce qui n'est qu'un scénario, du 21 décembre 2026 aux prochaines élections. Et ce qu'il faudra regarder de près, parce que personne n'est obligé d'en rendre compte.
+---
+<div class="note info">
+  <strong>Où en est-on au {{ site.updated }} ?</strong>
+  Le gouvernement De Wever est en affaires courantes depuis le 12 décembre. Bart De Wever a choisi le 17 décembre la voie de l'article 195 pour aller aux urnes ; le MR refuse, Vooruit écarte un retour de l'Arizona, et aucune date d'élection n'est officielle. L'État vit sur des douzièmes provisoires jusqu'au 31 mars.
+</div>
+
+<h2>Calendrier</h2>
+<p class="small">Les étapes passées sont grisées. Le badge indique si une date est fixée (« Confirmé »), annoncée par des analystes (« Probable »), déduite des délais constitutionnels (« Déduit ») ou seulement envisagée (« Hypothèse »).</p>
+{% set items = agenda | sort(false, false, "iso") %}
+<ol class="timeline agenda">
+{% for e in items %}
+  <li class="tl-item{% if e.iso <= site.updatedIso %} is-past{% endif %}">
+    <span class="tl-date">{{ e.date }}</span>
+    <h3>{{ e.titre }}</h3>
+    <p>{{ e.texte }} {{ e.statut | statut | safe }}</p>
+    {{ e.sources | sources | safe }}
+  </li>
+{% endfor %}
+</ol>
+
+<div class="prose">
+
+<h2>Ce qu'il faut surveiller</h2>
+
+<h3>1. La liste des articles, rédigée hors de tout débat public</h3>
+<p>La déclaration de révision fixe ce que la Chambre élue en 2027 pourra modifier dans la Constitution. Elle est préparée par un groupe de collaborateurs de cabinet, sans publicité, avant d'être votée en quelques semaines. Trois enjeux : la suppression du Sénat, voulue par plusieurs partis flamands ; l'inscription de l'article 195 lui-même, qui ferait de la liste un « passe-partout » selon Jean Faniel ; et l'ouverture d'articles qui permettraient le « confédéralisme » défendu par la N-VA. Le Vlaams Belang réclame que tous les articles soient ouverts, DéFI que les francophones n'en votent aucun. {{ [{t:"L'Avenir / J. Faniel, 18/12/2026", u:"https://www.lavenir.net/actu/belgique/politique/2026/12/18/delais-reforme-de-letat-et-passe-partout-tout-comprendre-sur-larticle-195-qui-peut-mener-aux-elections-A76SJFEV6VEMFKDML2V32VLFHU/"}, {t:"BX1, 17/12/2026", u:"https://bx1.be/categories/politique/article-195-de-la-constitution-le-systeme-est-un-peu-contourne-parce-que-systematiquement-on-termine-les-legislatures-par-cette-declaration-de-revision-de-la-constitution/"}, {t:"RTBF, F. De Smet", u:"https://www.rtbf.be/article/francois-de-smet-defi-je-souhaite-que-les-partis-francophones-refusent-de-voter-la-moindre-declaration-de-revision-11832083"}] | sources | safe }}</p>
+<p>Le constitutionnaliste Mathias El Berhoumi (UCLouvain Saint-Louis) résume le problème : terminer systématiquement les législatures par une déclaration de révision, c'est un système « un peu contourné ». Une procédure pensée pour réviser la Constitution sert d'abord à dissoudre le Parlement.</p>
+
+<h3>2. Le verrou du MR</h3>
+<p>L'usage veut que la liste soit adoptée par consensus en Conseil des ministres. Le MR refuse pour l'instant toute déclaration. S'il maintient ce refus, De Wever devra choisir entre renoncer, passer outre (la Constitution n'exige pas formellement le consensus, selon Bart Maddens) ou revenir à l'article 46, qui demande 76 voix à la Chambre. Chacune de ces voies aurait un coût politique, et aucune n'est encadrée par un texte qui dise qui tranche.</p>
+
+<h3>3. Le budget provisoire, ou l'austérité qui ne dit pas son nom</h3>
+<p>Les douzièmes provisoires reconduisent chaque mois un douzième des crédits de l'année précédente, en montants nominaux. Ils ne s'ajustent pas à l'inflation : à mesure que les prix montent, les services publics fédéraux disposent de moins de moyens réels, sans qu'aucun vote ne l'ait décidé. 2027 est le troisième premier trimestre d'affilée sous ce régime. Entre la chute du gouvernement Michel en décembre 2018 et le budget 2021 voté en décembre 2020, la Belgique a vécu deux ans sans budget fédéral en bonne et due forme. {{ [{t:"L'Avenir, 01/06/2019", u:"https://www.lavenir.net/actu/belgique/2019/06/01/quelles-consequences-si-la-crise-devait-durer-JFTR53IJMJH7NHMXHD6HZTJ2QM/"}, {t:"BX1, 17/12/2026", u:"https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/"}, {t:"BX1, 18/12/2020", u:"https://bx1.be/?p=483092"}] | sources | safe }}</p>
+
+<h3>4. Le contrôle parlementaire</h3>
+<p>La Chambre n'est pas dissoute et pourrait, en théorie, jouer pleinement son rôle : en 2019, le constitutionnaliste Christian Behrendt décrivait un « Parlement extrêmement fort » face à un gouvernement en affaires courantes. En décembre 2026, la majorité sortante a fait l'inverse : elle a refusé d'entendre le Premier ministre et rejeté une commission d'enquête. À surveiller : les questions écrites et orales, les commissions de janvier, et la capacité de l'opposition à imposer un débat sur les arbitrages faits pendant les affaires courantes. Voir <a href="/critique/">Critique institutionnelle</a>.</p>
+
+<h3>5. Les marchés, les agences et l'Europe</h3>
+<p>La Banque nationale estime qu'« il faudrait environ 25 milliards » pour stabiliser le déficit, et la Belgique est sous procédure de déficit excessif depuis juillet 2024. En 2011, c'est la dégradation de la note par Standard &amp; Poor's, le 25 novembre, qui a précipité l'accord budgétaire du lendemain. Une nouvelle alerte des agences pourrait jouer le même rôle de contrainte extérieure. Voir <a href="/budget/">Budget &amp; économie</a> et <a href="/histoire/">Histoire</a>.</p>
+
+<h3>6. L'affaire Verlinden et les suites judiciaires</h3>
+<p>La motion de soutien à la ministre de la Justice a échoué le 10 décembre faute de quorum. Les suites judiciaires et parlementaires restent ouvertes et pèseront sur la campagne. Voir <a href="/verlinden/">Affaire Verlinden</a>.</p>
+
+<h2>Ce que personne n'a à expliquer</h2>
+<p>Pendant cette période, plusieurs décisions lourdes se prennent sans que leurs auteurs aient à en répondre devant un Parlement qui les contrôle vraiment : le contenu de la liste d'articles, le choix de la date, les arbitrages budgétaires faits sous douzièmes, la poursuite du dossier Engie. Ce site suivra chacun de ces points et mettra cette page à jour à chaque étape du calendrier.</p>
+
+</div>

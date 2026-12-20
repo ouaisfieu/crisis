@@ -84,6 +84,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/.nojekyll": ".nojekyll" });
+  // Données ouvertes : les fichiers JSON du site sont publiés tels quels.
+  for (const f of ["chronologie", "partis", "sondages", "economie", "verification", "responsabilites", "relations", "agenda"]) {
+    eleventyConfig.addPassthroughCopy({ [`src/_data/${f}.json`]: `donnees/${f}.json` });
+  }
 
   eleventyConfig.addShortcode("barres", barChart);
 
@@ -129,6 +133,13 @@ export default function (eleventyConfig) {
       })
     );
     return out;
+  });
+  // Cellule CSV (RFC 4180).
+  eleventyConfig.addFilter("csv", (v) => `"${String(v ?? "").replace(/"/g, '""')}"`);
+  eleventyConfig.addFilter("urls", (list) => (list || []).map((x) => x.u).filter(Boolean).join(" "));
+  eleventyConfig.addFilter("isoDate", (iso) => {
+    const m = String(iso).match(/^(\d{4}-\d{2}-\d{2})/);
+    return m ? `${m[1]}T12:00:00Z` : "";
   });
   eleventyConfig.addFilter("num", (n, d = 1) => fmt(n, d));
   eleventyConfig.addFilter("where", (arr, key, val) => (arr || []).filter((x) => x[key] === val));

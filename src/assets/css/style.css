@@ -207,3 +207,9 @@ dl.gloss dd { margin: .2rem 0 0; max-width: 48rem; }
   body { background: #fff; color: #000; }
   a::after { content: " (" attr(href) ")"; font-size: .75em; }
 }
+
+/* Calendrier « Et maintenant ? » */
+.agenda .tl-item.is-past { opacity: .62; }
+.agenda .tl-item.is-past::before { background: var(--line); border-color: var(--ink-2); }
+.tl-item { scroll-margin-top: 1rem; }
+.tl-item:target { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 4px; }

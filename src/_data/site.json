@@ -4,8 +4,10 @@
   "updated": "20 décembre 2026",
   "updatedIso": "2026-12-20",
   "repo": "https://github.com/ouaisfieu/crisis",
+  "url": "https://ouaisfieu.github.io/crisis",
   "nav": [
     { "url": "/", "label": "L'essentiel" },
+    { "url": "/suivi/", "label": "Et maintenant ?" },
     { "url": "/chronologie/", "label": "Chronologie" },
     { "url": "/chute/", "label": "La chute" },
     { "url": "/responsabilites/", "label": "Responsabilités" },
@@ -22,6 +24,7 @@
     { "url": "/histoire/", "label": "Histoire" },
     { "url": "/verification/", "label": "Vérification" },
     { "url": "/glossaire/", "label": "Glossaire" },
-    { "url": "/sources/", "label": "Sources" }
+    { "url": "/sources/", "label": "Sources" },
+    { "url": "/donnees/", "label": "Données" }
   ]
 }
