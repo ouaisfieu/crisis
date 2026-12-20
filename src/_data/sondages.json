@@ -1,0 +1,49 @@
+{
+  "fiche": "Grand Baromètre Ipsos pour Le Soir, RTL, Het Laatste Nieuws et VTM. Terrain en ligne du 12 au 16 décembre 2026 (juste après la chute), 2 563 répondants : 1 000 en Flandre, 1 002 en Wallonie, 561 à Bruxelles. Marge d'erreur annoncée : ±3,1 points pour ~1 000 répondants ; environ ±4,1 points pour Bruxelles (calcul standard, non publié par la source). Publié le 18 décembre 2026 au soir.",
+  "regions": [
+    {
+      "nom": "Flandre", "id": "flandre",
+      "partis": [
+        { "p": "Vlaams Belang", "sep": 27.8, "dec": 30.0 },
+        { "p": "N-VA", "sep": 23.0, "dec": 22.2 },
+        { "p": "Vooruit", "sep": 12.9, "dec": 16.3 },
+        { "p": "CD&V", "sep": 13.3, "dec": 13.0 },
+        { "p": "PVDA", "sep": 10.0, "dec": 6.9 },
+        { "p": "Groen", "sep": 6.2, "dec": 6.6 },
+        { "p": "Anders", "sep": 6.1, "dec": 3.8 }
+      ],
+      "note": "Le PVDA à 6,9 % est confirmé par trois médias, mais marque un recul de 3 points en trois mois, au-delà de la marge d'erreur, alors que le PTB progresse fortement en Wallonie."
+    },
+    {
+      "nom": "Wallonie", "id": "wallonie",
+      "partis": [
+        { "p": "PS", "sep": 29.0, "dec": 28.1 },
+        { "p": "PTB", "sep": 18.9, "dec": 24.5 },
+        { "p": "MR", "sep": 20.3, "dec": 21.6 },
+        { "p": "Les Engagés", "sep": 17.6, "dec": 14.8 },
+        { "p": "Ecolo", "sep": 8.9, "dec": 7.2 }
+      ],
+      "note": "Le MR avait obtenu 28,2 % en Wallonie en juin 2024 ; Les Engagés environ 20 %."
+    },
+    {
+      "nom": "Bruxelles", "id": "bruxelles",
+      "partis": [
+        { "p": "PTB-PVDA", "sep": 21.4, "dec": 24.0 },
+        { "p": "MR", "sep": 15.5, "dec": 16.6 },
+        { "p": "PS", "sep": 20.3, "dec": 15.9 },
+        { "p": "Les Engagés", "sep": 9.5, "dec": 10.7 },
+        { "p": "Ecolo", "sep": 9.9, "dec": 7.7 },
+        { "p": "DéFI", "sep": 5.2, "dec": 5.4 }
+      ],
+      "note": "Divergence non résolue : Belga et BX1 donnent le PTB à 24,0 %, Bruzz (qui regroupe les familles linguistiques) à 19,6 %. Les chiffres de septembre attribués à Ipsos par la RTBF sont en partie incohérents avec les variations annoncées par BX1."
+    }
+  ],
+  "historique": [
+    { "s": "Ipsos, Grand Baromètre", "pub": "13/03/2026", "fl": "n.d.", "wa": "PS 27,9 · MR 21,0 · LE 19,4 · PTB 17,0 · Ecolo 7,9", "bxl": "PTB 25,5 · PS 18,4 · MR 16,4 · LE 11,7", "u": "https://www.dhnet.be/actu/belgique/2026/03/13/grand-barometre-le-ps-premier-parti-en-wallonie-le-ptb-continue-a-monter-a-bruxelles-le-mr-degringole-XGUTFWKN4VG23PFJEF6DLLUXDE/" },
+    { "s": "Ipsos, Grand Baromètre", "pub": "12/06/2026", "fl": "VB 26,6 · N-VA 22,3 · Vooruit 12,9 · CD&V 12,6 · Groen 7,0 · Anders 6,9", "wa": "PS 29,0 · LE 20,2 · MR 20,1 · PTB 16,8", "bxl": "n.d.", "u": "https://www.21news.be/nl/vlaams-belang-opnieuw-grootste-partij-in-vlaanderen-n-va-krijgt-eerste-echte-waarschuwing/" },
+    { "s": "Ipsos", "pub": "18/09/2026", "fl": "VB 27,8 · N-VA 23,0 · CD&V 13,3 · Vooruit 12,9 · PVDA 10,0", "wa": "PS 29,0 · MR 20,3 · PTB 18,9 · LE 17,6 · Ecolo 8,9", "bxl": "PTB 21,4 · PS 20,3 · MR 15,5", "u": "https://www.allepeilingen.be/" },
+    { "s": "Dedicated pour LN24", "pub": "23/11/2026", "fl": "n.d.", "wa": "PS 27,1 · MR 19,1 · PTB 18,2 · LE 16,1 · Ecolo 8,2", "bxl": "PTB 22,4 · PS+Vooruit 21,1 · MR+Anders 16,6", "u": "https://www.lalibre.be/belgique/politique-belge/2026/11/23/sondage-ln24dedicated-des-elections-anticipees-feraient-souffrir-le-mr-OIVLWG2S4NCSXJTXKXOA5DMZTY/" },
+    { "s": "Flash HLN/VTM (attribué à Ipsos)", "pub": "27-29/11/2026", "fl": "VB 28,5 · N-VA 21,9 · Vooruit 13,2 · CD&V 12,4 · PVDA 10,9 · Groen 5,8", "wa": "—", "bxl": "—", "u": "https://www.allepeilingen.be/" },
+    { "s": "Ipsos, Grand Baromètre", "pub": "18/12/2026", "fl": "VB 30,0 · N-VA 22,2 · Vooruit 16,3 · CD&V 13,0 · PVDA 6,9 · Groen 6,6 · Anders 3,8", "wa": "PS 28,1 · PTB 24,5 · MR 21,6 · LE 14,8 · Ecolo 7,2", "bxl": "PTB 24,0 · MR 16,6 · PS 15,9 · LE 10,7 · Ecolo 7,7 · DéFI 5,4", "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/18/pour-quel-parti-voteraient-les-belges-demain-le-ptb-arrive-en-deuxieme-position-en-wallonie-sondage-OLCMS6PWDJCG7EUURDVYEFC42E/" }
+  ]
+}

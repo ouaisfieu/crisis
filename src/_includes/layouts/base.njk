@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description or site.tagline }}">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">◧</span> {{ site.title }}</a>
+      <div class="header-tools">
+        <span class="updated">État au {{ site.updated }}</span>
+        <button class="theme-toggle" type="button" aria-label="Basculer le thème clair/sombre">◐</button>
+      </div>
+    </div>
+    <nav class="wrap site-nav" aria-label="Navigation principale">
+      <ul>
+      {% for item in site.nav %}
+        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+      {% endfor %}
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu" class="wrap" data-pagefind-body>
+    {% if title and page.url != "/" %}
+    <header class="page-head">
+      <h1>{{ title }}</h1>
+      {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
+    </header>
+    {% endif %}
+    {{ content | safe }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div id="search" class="search" role="search"></div>
+      <p>Site d'information indépendant et non partisan. Chaque fait est daté et sourcé ; les points incertains sont signalés (<a href="/verification/">méthode et vérification</a>). Dernière mise à jour : {{ site.updated }}.</p>
+      <p>Contenu sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a> · <a href="{{ site.repo }}">Code source et corrections</a></p>
+    </div>
+  </footer>
+  <script src="/pagefind/pagefind-ui.js"></script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>

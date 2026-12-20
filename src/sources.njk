@@ -1,0 +1,41 @@
+---
+title: Sources
+lead: Les sources principales du site, classées par type. Chaque page cite en outre ses sources au fil du texte.
+---
+<div class="prose">
+<h2>Sources officielles et institutionnelles</h2>
+<ul>
+  <li><a href="https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/grondwetFR.pdf">Constitution coordonnée (Chambre)</a> · <a href="https://senate.be/doc/20250625_CONSTITUTION.pdf">version Sénat</a></li>
+  <li><a href="https://www.nbb.be/en/publications-research/publications/economic-and-financial-publications/macroeconomic-projections-belgium">Banque nationale de Belgique, projections macroéconomiques (décembre 2026)</a></li>
+  <li><a href="https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/belgium/economic-forecast-belgium_en">Commission européenne, prévisions pour la Belgique</a></li>
+  <li><a href="https://www.onem.be/actualites/2026/09/11/consequences-de-larret-de-la-cour-constitutionnelle-du-10-septembre-2026">ONEM, arrêt de la Cour constitutionnelle du 10/09/2026</a></li>
+  <li><a href="https://www.inasti.be/fr/faq/reformes-des-pensions-2025-2029">INASTI, réformes des pensions 2025-2029</a></li>
+  <li><a href="https://justice.belgium.be/fr/nouvelles/autres_communiques/geert_de_poorter_entre_en_fonction_ce_15_juin">SPF Justice, nomination de Geert De Poorter</a></li>
+  <li><a href="https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/Brochure%20Officielle_CK_2024.pdf">SPF Intérieur, brochure officielle Chambre 2024</a> · <a href="https://elections.fgov.be">elections.fgov.be</a></li>
+  <li><a href="https://www.lachambre.be/FLWB/pdf/56/1280/56K1280005.pdf">Chambre, DOC 56 1280/005 (code électoral)</a></li>
+</ul>
+
+<h2>Explicateurs de référence</h2>
+<ul>
+  <li><a href="https://www.lavenir.net/actu/belgique/politique/2026/12/18/delais-reforme-de-letat-et-passe-partout-tout-comprendre-sur-larticle-195-qui-peut-mener-aux-elections-A76SJFEV6VEMFKDML2V32VLFHU/">Jean Faniel (CRISP) sur l'article 195, L'Avenir, 18/12/2026</a></li>
+  <li><a href="https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790">RTBF, chronologie de la crise</a></li>
+  <li><a href="https://www.rtbf.be/article/crise-gouvernementale-pourquoi-le-dernier-tableau-budgetaire-de-bart-de-wever-etait-imbuvable-pour-vooruit-11830490">RTBF, le dernier tableau budgétaire</a></li>
+  <li><a href="https://brusselstimes.com/belgium/2443796/the-road-to-no-confidence-verlindens-timeline-of-controversies-tbtb">Brussels Times, chronologie de l'affaire Verlinden</a></li>
+  <li><a href="https://www.lalibre.be/belgique/politique-belge/2026/12/19/pourquoi-des-elections-anticipees-pourraient-aggraver-le-chaos-politique-647SZZZ4QNBVTFVDFHYQDUUOTI/">La Libre, « Pourquoi des élections anticipées pourraient aggraver le chaos », 19/12/2026</a></li>
+  <li><a href="https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections">Brussels Times, 20/12/2026</a></li>
+</ul>
+
+<h2>Presse internationale</h2>
+<ul>
+  <li><a href="https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king">Al Jazeera, 12/12/2026</a> · <a href="https://www.cnbc.com/2026/12/12/belgium-prime-minister-resigns-budget.html">CNBC/AP, 12/12/2026</a> · <a href="https://www.usnews.com/news/world/articles/2026-12-12/belgian-government-collapses-premier-de-wever-resigns">US News/Reuters</a> · <a href="https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428">ABC</a></li>
+  <li><a href="https://world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses">World Nuclear News, dossier Engie</a></li>
+</ul>
+
+<h2>Toutes les sources de la chronologie</h2>
+<ul>
+{% for s in chronologie.events | allSources %}<li><a href="{{ s.u }}">{{ s.t }}</a> <small>({{ s.date }})</small></li>{% endfor %}
+</ul>
+
+<h2>Dossiers de recherche de départ</h2>
+<p>Onze documents de synthèse rédigés entre le 12 et le 20 décembre 2026 ont servi de matière première : « Décoder la crise belge avant de voter », « La crise politique belge au 20 décembre 2026 : bilan et perspectives », « La crise politique fédérale : état des lieux au 19 décembre », « Chute du gouvernement De Wever : chronologie et scénarios », « La crise de la coalition Arizona (2024-2026) » (deux versions), « Chute du gouvernement Arizona : revue de presse du 12 décembre », « Crise du gouvernement belge », deux syllabus universitaires (droit politique, science politique 1970-2026) et un « Grand Baromètre électoral 2024-2026 ». Leurs contradictions sont détaillées dans la page <a href="/verification/">Vérification</a>.</p>
+</div>

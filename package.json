@@ -1,0 +1,17 @@
+{
+  "name": "crisis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tout sur la crise politique belge : site statique (Eleventy) sourcé et vérifié",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy && pagefind --site _site",
+    "start": "eleventy --serve",
+    "check": "node scripts/check-data.js"
+  },
+  "license": "CC-BY-4.0",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "pagefind": "^1.6.0"
+  }
+}

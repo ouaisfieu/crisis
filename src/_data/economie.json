@@ -1,0 +1,22 @@
+{
+  "bnb": {
+    "annees": [2025, 2026, 2027, 2028, 2029],
+    "lignes": [
+      { "l": "Solde public, BNB (déc. 2026), % PIB", "v": [-5.2, -4.7, -5.1, -5.8, -6.4] },
+      { "l": "Solde public, Commission (17/11/2026), % PIB", "v": [null, -5.2, -5.5, -5.7, null] },
+      { "l": "Dette publique, BNB, % PIB", "v": [108.1, 109.3, 110.5, 113.4, 117.0] },
+      { "l": "Dette publique, Commission, % PIB", "v": [null, 111.2, 113.4, 115.8, null] },
+      { "l": "Charges d'intérêts nettes (calculées), % PIB", "v": [2.2, 2.5, 2.9, 3.2, 3.6] },
+      { "l": "Inflation IPCH, BNB, %", "v": [3.0, 3.7, 3.8, 1.6, 1.3] },
+      { "l": "Croissance réelle, BNB, %", "v": [0.9, 0.8, 0.9, 1.1, 1.2] },
+      { "l": "Revenu disponible réel des ménages, BNB, %", "v": [0.3, -1.4, 0.2, 2.2, 2.1] }
+    ]
+  },
+  "notes": [
+    { "a": "Fitch", "n": "A+", "p": "Stable", "d": "Confirmée vers le 20/11/2026" },
+    { "a": "S&P", "n": "AA-", "p": "Stable", "d": "23/10/2026" },
+    { "a": "Moody's", "n": "A1", "p": "Stable", "d": "Abaissée de Aa3 mi-avril 2026 ; revue le 09/10/2026" },
+    { "a": "DBRS", "n": "AA", "p": "Négative", "d": "24/07/2026" },
+    { "a": "Scope", "n": "A+", "p": "Stable", "d": "2026" }
+  ]
+}

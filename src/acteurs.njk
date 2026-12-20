@@ -1,0 +1,77 @@
+---
+title: Les partis et les acteurs
+lead: Douze partis siègent à la Chambre. Les alliances au fédéral ne recoupent pas celles des régions, et les positions ne se rangent pas sur un seul axe gauche-droite.
+---
+<h2>La Chambre (150 sièges)</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Parti</th><th>Communauté</th><th class="n">Voix 2024 (national)</th><th class="n">Élus 2024</th><th class="n">Groupe déc. 2026</th><th>Statut fédéral</th></tr></thead>
+  <tbody>
+  {% for p in partis %}<tr><td><a href="#{{ p.id }}">{{ p.nom }}</a></td><td>{{ p.communaute }}</td><td class="n">{{ p.voix2024 | num(2) }} %</td><td class="n">{{ p.sieges2024 }}</td><td class="n">{{ p.groupe2026 }}</td><td>{{ p.role }}</td></tr>{% endfor %}
+  <tr><td>Indépendants</td><td>néerlandophone</td><td class="n">—</td><td class="n">0</td><td class="n">2</td><td>Jean-Marie Dedecker (ex-N-VA, février 2025), Egbert Lachaert (ex-Anders, septembre 2026)</td></tr>
+  </tbody>
+</table></div>
+<p class="small">La majorité sortante compte <strong>81 sièges</strong> (groupes parlementaires), et non 82 (élus sur les listes de 2024), en raison du départ de Dedecker ; 81 est aussi le score du vote de confiance de février 2025. La composition des groupes est déduite de la presse et non lue sur dekamer.be. Sources : <a href="https://en.wikipedia.org/wiki/2024_Belgian_federal_election">Wikipedia</a> · <a href="https://www.rtbf.be/article/la-saga-politique-va-t-elle-se-diriger-vers-un-de-wever-ii-le-retour-ou-vers-des-elections-anticipees-qui-a-interet-a-retourner-aux-urnes-11829532">RTBF, 13/12/2026</a>.</p>
+
+<h2>Fiches des partis</h2>
+<div class="cards party-grid">
+{% for p in partis %}
+  <article class="party" id="{{ p.id }}">
+    <header><h3>{{ p.nom }}</h3><span class="role{% if p.role == 'Majorité sortante' %} maj{% endif %}">{{ p.role }}</span></header>
+    <p class="small">{{ p.complet }} · {{ p.famille }}</p>
+    <dl>
+      <dt>Présidence</dt><dd>{{ p.president }}</dd>
+      {% if p.figures and p.figures != "—" %}<dt>Figures</dt><dd>{{ p.figures }}</dd>{% endif %}
+      <dt>Gouverne dans</dt><dd>{{ p.entites }}</dd>
+      <dt>Budget</dt><dd>{{ p.budget }}</dd>
+      <dt>Sortie de crise</dt><dd>{{ p.sortie }}</dd>
+      <dt>Sondage</dt><dd>{{ p.ipsos }}</dd>
+    </dl>
+  </article>
+{% endfor %}
+</div>
+<p class="small">Positions datées du 12 au 20 décembre 2026, sauf mention. Les propositions faites par De Wever comme Premier ministre sont des compromis et ne doivent pas être confondues avec le programme de la N-VA. Aucun parti n'avait publié de programme 2027 au 20 décembre. Sources principales : <a href="https://www.lavenir.net/actu/belgique/politique/2026/12/17/chute-du-gouvernement-le-ps-voit-dans-les-elections-la-seule-issue-logique-le-mr-veut-former-un-budget-le-plus-rapidement-QXI4KDDMJFHH7C5KAKL73LWIBE/">L'Avenir/Belga, 17/12/2026</a> · <a href="https://www.bruzz.be/actua/politiek/de-wever-gelooft-niet-doorstart-van-zijn-regering-weinig-maturiteit-gezien-2026-12-17">Bruzz, 17/12/2026</a> · <a href="https://www.lalibre.be/belgique/politique-belge/2026/12/12/honte-a-vous-une-crise-sans-precedent-les-reactions-politiques-se-multiplient-apres-lannonce-de-demission-du-gouvernement-de-wever-OYLEXNZQ7ZH7RDVG5NGNHSSMYU/">La Libre, 12/12/2026</a> · <a href="https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections">Brussels Times, 20/12/2026</a>.</p>
+
+<h3>Hors Chambre</h3>
+<div class="prose">
+<ul>
+  <li><strong>Les Conservateurs</strong> : parti de droite lancé le 13 décembre 2026 par l'ancien ministre CD&V Pieter De Crem, qui refuse le cordon sanitaire. Implantation électorale inconnue. <span class="src"><a href="https://brusselstimes.com/belgium/2448673/former-minister-launches-new-right-wing-party">Brussels Times</a></span></li>
+  <li><strong>Team Fouad Ahidar</strong> : 4,78 % à Bruxelles en 2024, la seule petite liste proche du seuil de 5 %. Aucune donnée de 2026 trouvée, comme pour Chez Nous, le Collectif Citoyen ou Volt.</li>
+</ul>
+</div>
+
+<h2>Le gouvernement démissionnaire</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Ministre</th><th>Parti</th><th>Attributions</th></tr></thead>
+  <tbody>
+    <tr><td>Bart De Wever</td><td>N-VA</td><td>Premier ministre</td></tr>
+    <tr><td>Jan Jambon</td><td>N-VA</td><td>Vice-Premier ; Finances, Pensions</td></tr>
+    <tr><td>David Clarinval</td><td>MR</td><td>Vice-Premier ; Emploi, Économie, Agriculture</td></tr>
+    <tr><td>Maxime Prévot</td><td>Les Engagés</td><td>Vice-Premier ; Affaires étrangères et européennes, Coopération</td></tr>
+    <tr><td>Frank Vandenbroucke</td><td>Vooruit</td><td>Vice-Premier ; Affaires sociales, Santé publique</td></tr>
+    <tr><td>Vincent Van Peteghem</td><td>CD&V</td><td>Vice-Premier ; Budget, Simplification administrative</td></tr>
+    <tr><td>Theo Francken</td><td>N-VA</td><td>Défense, Commerce extérieur</td></tr>
+    <tr><td>Anneleen Van Bossuyt</td><td>N-VA</td><td>Asile et Migration, Intégration</td></tr>
+    <tr><td>Bernard Quintin</td><td>MR</td><td>Intérieur, Beliris</td></tr>
+    <tr><td>Eléonore Simonet</td><td>MR</td><td>Classes moyennes, Indépendants, PME</td></tr>
+    <tr><td>Mathieu Bihet</td><td>MR</td><td>Énergie</td></tr>
+    <tr><td>Jean-Luc Crucke</td><td>Les Engagés</td><td>Mobilité, Climat, Transition écologique</td></tr>
+    <tr><td>Vanessa Matz</td><td>Les Engagés</td><td>Modernisation de l'action publique, Entreprises publiques, Numérique</td></tr>
+    <tr><td>Rob Beenders</td><td>Vooruit</td><td>Protection des consommateurs, Fraude sociale, Égalité des chances</td></tr>
+    <tr><td>Annelies Verlinden</td><td>CD&V</td><td>Justice, Mer du Nord</td></tr>
+  </tbody>
+</table></div>
+<p class="small">Composition à la formation (février 2025) ; aucun remaniement n'a été relevé dans les sources consultées. Source : <a href="https://en.wikipedia.org/wiki/De_Wever_government">Wikipedia, De Wever government</a>.</p>
+
+<h2>Les entités fédérées : elles, gouvernent</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Entité</th><th>Ministre-président(e)</th><th>Coalition</th><th>Depuis</th></tr></thead>
+  <tbody>
+    <tr><td>Flandre</td><td>Matthias Diependaele (N-VA)</td><td>N-VA, Vooruit, CD&V</td><td>30 septembre 2024</td></tr>
+    <tr><td>Wallonie</td><td>Adrien Dolimont (MR)</td><td>MR, Les Engagés</td><td>Juillet 2024</td></tr>
+    <tr><td>Fédération Wallonie-Bruxelles</td><td>Elisabeth Degryse (Les Engagés)</td><td>Les Engagés, MR</td><td>Juillet 2024</td></tr>
+    <tr><td>Région bruxelloise</td><td>Boris Dilliès (MR)</td><td>MR, PS, Les Engagés / Groen, Vooruit, Anders, CD&V</td><td>14 février 2026, après 613 jours de crise</td></tr>
+    <tr><td>Communauté germanophone</td><td>Oliver Paasch (ProDG)</td><td>ProDG, CSP, PFF</td><td>Juin 2024</td></tr>
+  </tbody>
+</table></div>
+<div class="prose"><p>Les mêmes partis s'affrontent au fédéral tout en restant partenaires ailleurs : la N-VA gouverne avec Vooruit en Flandre, le MR avec le PS à Bruxelles. Le blocage fédéral tient donc moins à une incompatibilité absolue entre familles politiques qu'à l'impasse budgétaire et aux rivalités stratégiques. Une élection anticipée ne concernerait que la Chambre ; selon Jean-Benoît Pilet (ULB), les gouvernements fédérés risqueraient toutefois d'être paralysés pendant la campagne.</p>
+<span class="src"><a href="https://en.wikipedia.org/wiki/Diependaele_Government">Wikipedia, gouvernement Diependaele</a> · <a href="https://en.wikipedia.org/wiki/Dolimont_Government">Wikipedia, gouvernement Dolimont</a> · <a href="https://en.wikipedia.org/wiki/Dilli%C3%A8s_government">Wikipedia, gouvernement Dilliès</a> · <a href="https://belganewsagency.eu/belgiums-german-speaking-community-is-the-first-to-form-government">Belga</a> · <a href="https://www.lavenir.net/actu/belgique/politique/2026/12/15/elections-federales-anticipees-lombre-plane-sur-larizona-habituellement-on-observe-deux-strategies-OU4DPW5TDVB6LHEVSXJA4A72MQ/">L'Avenir, 15/12/2026</a></span></div>
