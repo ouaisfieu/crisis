@@ -188,6 +188,13 @@ dl.gloss dd { margin: .2rem 0 0; max-width: 48rem; }
 .verdict { background: var(--surface-2); border-radius: 8px; padding: .7rem .9rem; margin: 1rem 0 0; }
 .card-accent { border-top: 4px solid var(--bad); }
 .stat sup { font-size: .5em; }
+.rel { display: inline-block; font-size: .78rem; font-weight: 600; padding: .05rem .5rem; border-radius: 999px; border: 1px solid currentColor; margin-right: .3rem; }
+.rel-hostilite { color: var(--bad); }
+.rel-rupture { color: var(--warn); }
+.rel-mefiance { color: var(--accent); }
+.rel-card { border-left-color: var(--warn); }
+.quotes td { vertical-align: top; }
+.nowrap { white-space: nowrap; }
 @media (max-width: 760px) { .resp .two { grid-template-columns: 1fr; } }
 
 @media (max-width: 640px) {
