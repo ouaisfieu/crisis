@@ -1,0 +1,9 @@
+---
+permalink: /donnees/chronologie.csv
+eleventyExcludeFromCollections: true
+layout: false
+---
+iso,date,categorie,titre,texte,statut,sources
+{% for e in chronologie.events | sort(false, false, "iso") -%}
+{{ e.iso | csv | safe }},{{ e.date | csv | safe }},{{ chronologie.categories[e.cat] | csv | safe }},{{ e.titre | csv | safe }},{{ e.texte | csv | safe }},{{ e.statut | csv | safe }},{{ e.sources | urls | csv | safe }}
+{%- endfor %}

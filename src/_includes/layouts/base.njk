@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ description or site.tagline }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_BE">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{% if title and page.url != "/" %}{{ title }}{% else %}{{ site.title }}{% endif %}">
+  <meta property="og:description" content="{{ description or lead or site.tagline }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="alternate" type="application/atom+xml" title="Chronologie de la crise (Atom)" href="/chronologie/feed.xml">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -40,7 +49,7 @@
     <div class="wrap">
       <div id="search" class="search" role="search"></div>
       <p>Site d'information indépendant, critique et non partisan. Chaque fait est daté et sourcé ; les points incertains sont signalés (<a href="/verification/">méthode et vérification</a>). Dernière mise à jour : {{ site.updated }}.</p>
-      <p>Contenu sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a> · <a href="{{ site.repo }}">Code source et corrections</a></p>
+      <p>Contenu sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a> · <a href="{{ site.repo }}">Code source et corrections</a> · <a href="/donnees/">Données ouvertes</a> · <a href="/chronologie/feed.xml">Flux Atom</a></p>
     </div>
   </footer>
   <script src="/pagefind/pagefind-ui.js"></script>

@@ -25,6 +25,10 @@ if (majorite !== 81) fail(`majorité sortante à ${majorite} sièges au lieu de 
 const elus = partis.reduce((n, p) => n + p.sieges2024, 0);
 if (elus !== 150) fail(`les élus 2024 totalisent ${elus} au lieu de 150`);
 
+for (const a of load("agenda.json")) {
+  if (!STATUTS.includes(a.statut)) fail(`statut inconnu dans l'agenda : ${a.iso}`);
+  if (!a.sources?.some((s) => s.u)) fail(`aucune source pour l'étape ${a.iso}`);
+}
 load("sondages.json");
 load("economie.json");
 
