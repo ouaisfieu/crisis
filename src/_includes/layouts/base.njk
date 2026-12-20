@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body>
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <div class="wrap header-row">
@@ -44,6 +44,7 @@
     </header>
     {% endif %}
     {{ content | safe }}
+    {% if page.url != "/graphe/" and page.url != "/" and page.url != "/404.html" %}<p class="graph-link small"><a href="/graphe/?n=p:{{ page.url | urlencode }}">◎ Voir cette page et ses liens dans le graphe</a></p>{% endif %}
   </main>
   <footer class="site-footer">
     <div class="wrap">

@@ -1,0 +1,461 @@
+{
+ "note": "Entités du graphe des relations : personnes et institutions. Les partis viennent de partis.json, les notions de glossaire.njk.",
+ "relationsAlias": {
+  "Annelies Verlinden et le CD&V": "verlinden",
+  "Les Engagés": "parti:les-engages",
+  "La presse et le Parlement": "inst:medias",
+  "Sammy Mahdi": "mahdi"
+ },
+ "personnes": [
+  {
+   "id": "de-wever",
+   "nom": "Bart De Wever",
+   "parti": "n-va",
+   "role": "Premier ministre démissionnaire",
+   "alias": [
+    "De Wever"
+   ]
+  },
+  {
+   "id": "bouchez",
+   "nom": "Georges-Louis Bouchez",
+   "parti": "mr",
+   "role": "Président du MR, hors gouvernement",
+   "alias": [
+    "Bouchez"
+   ]
+  },
+  {
+   "id": "rousseau",
+   "nom": "Conner Rousseau",
+   "parti": "vooruit",
+   "role": "Président de Vooruit, hors gouvernement",
+   "alias": [
+    "Rousseau"
+   ]
+  },
+  {
+   "id": "mahdi",
+   "nom": "Sammy Mahdi",
+   "parti": "cdv",
+   "role": "Président du CD&V",
+   "alias": [
+    "Mahdi"
+   ]
+  },
+  {
+   "id": "verougstraete",
+   "nom": "Yvan Verougstraete",
+   "parti": "les-engages",
+   "role": "Président des Engagés",
+   "alias": [
+    "Verougstraete"
+   ]
+  },
+  {
+   "id": "van-peel",
+   "nom": "Valerie Van Peel",
+   "parti": "n-va",
+   "role": "Présidente de la N-VA",
+   "alias": [
+    "Van Peel"
+   ]
+  },
+  {
+   "id": "verlinden",
+   "nom": "Annelies Verlinden",
+   "parti": "cdv",
+   "role": "Ministre de la Justice et de la Mer du Nord",
+   "alias": [
+    "Verlinden"
+   ]
+  },
+  {
+   "id": "vandenbroucke",
+   "nom": "Frank Vandenbroucke",
+   "parti": "vooruit",
+   "role": "Vice-Premier ministre, Affaires sociales et Santé publique",
+   "alias": [
+    "Vandenbroucke"
+   ]
+  },
+  {
+   "id": "jambon",
+   "nom": "Jan Jambon",
+   "parti": "n-va",
+   "role": "Vice-Premier ministre, Finances et Pensions",
+   "alias": [
+    "Jambon"
+   ]
+  },
+  {
+   "id": "van-peteghem",
+   "nom": "Vincent Van Peteghem",
+   "parti": "cdv",
+   "role": "Vice-Premier ministre, Budget",
+   "alias": [
+    "Van Peteghem"
+   ]
+  },
+  {
+   "id": "clarinval",
+   "nom": "David Clarinval",
+   "parti": "mr",
+   "role": "Vice-Premier ministre, Emploi, Économie, Agriculture",
+   "alias": [
+    "Clarinval"
+   ]
+  },
+  {
+   "id": "prevot",
+   "nom": "Maxime Prévot",
+   "parti": "les-engages",
+   "role": "Vice-Premier ministre, Affaires étrangères",
+   "alias": [
+    "Prévot"
+   ]
+  },
+  {
+   "id": "francken",
+   "nom": "Theo Francken",
+   "parti": "n-va",
+   "role": "Ministre de la Défense et du Commerce extérieur",
+   "alias": [
+    "Francken"
+   ]
+  },
+  {
+   "id": "quintin",
+   "nom": "Bernard Quintin",
+   "parti": "mr",
+   "role": "Ministre de l'Intérieur",
+   "alias": [
+    "Quintin"
+   ]
+  },
+  {
+   "id": "de-roover",
+   "nom": "Peter De Roover",
+   "parti": "n-va",
+   "role": "Président de la Chambre",
+   "alias": [
+    "De Roover"
+   ]
+  },
+  {
+   "id": "ronse",
+   "nom": "Axel Ronse",
+   "parti": "n-va",
+   "role": "Chef de groupe N-VA à la Chambre",
+   "alias": [
+    "Ronse"
+   ]
+  },
+  {
+   "id": "piedboeuf",
+   "nom": "Benoît Piedboeuf",
+   "parti": "mr",
+   "role": "Chef de groupe MR à la Chambre",
+   "alias": [
+    "Piedboeuf"
+   ]
+  },
+  {
+   "id": "magnette",
+   "nom": "Paul Magnette",
+   "parti": "ps",
+   "role": "Président du PS",
+   "alias": [
+    "Magnette"
+   ]
+  },
+  {
+   "id": "hedebouw",
+   "nom": "Raoul Hedebouw",
+   "parti": "ptb-pvda",
+   "role": "Président du PTB-PVDA",
+   "alias": [
+    "Hedebouw"
+   ]
+  },
+  {
+   "id": "van-grieken",
+   "nom": "Tom Van Grieken",
+   "parti": "vlaams-belang",
+   "role": "Président du Vlaams Belang",
+   "alias": [
+    "Van Grieken"
+   ]
+  },
+  {
+   "id": "pas",
+   "nom": "Barbara Pas",
+   "parti": "vlaams-belang",
+   "role": "Cheffe de groupe Vlaams Belang à la Chambre",
+   "alias": [
+    "Barbara Pas"
+   ]
+  },
+  {
+   "id": "rohonyi",
+   "nom": "Sophie Rohonyi",
+   "parti": "defi",
+   "role": "Présidente de DéFI",
+   "alias": [
+    "Rohonyi"
+   ]
+  },
+  {
+   "id": "de-smet",
+   "nom": "François De Smet",
+   "parti": "defi",
+   "role": "Seul député fédéral de DéFI",
+   "alias": [
+    "De Smet"
+   ]
+  },
+  {
+   "id": "de-gucht",
+   "nom": "Frédéric De Gucht",
+   "parti": "anders",
+   "role": "Président d'Anders",
+   "alias": [
+    "De Gucht"
+   ]
+  },
+  {
+   "id": "dedecker",
+   "nom": "Jean-Marie Dedecker",
+   "parti": null,
+   "role": "Député indépendant, ex-N-VA (février 2025)",
+   "alias": [
+    "Dedecker"
+   ]
+  },
+  {
+   "id": "lachaert",
+   "nom": "Egbert Lachaert",
+   "parti": null,
+   "role": "Député indépendant, ex-Anders (septembre 2026)",
+   "alias": [
+    "Lachaert"
+   ]
+  },
+  {
+   "id": "de-maegd",
+   "nom": "Michel De Maegd",
+   "parti": "les-engages",
+   "role": "Député, passé du MR aux Engagés le 6 janvier 2026",
+   "alias": [
+    "De Maegd"
+   ]
+  },
+  {
+   "id": "beke",
+   "nom": "Wouter Beke",
+   "parti": "cdv",
+   "role": "Ancien président du CD&V",
+   "alias": [
+    "Beke"
+   ]
+  },
+  {
+   "id": "de-crem",
+   "nom": "Pieter De Crem",
+   "parti": null,
+   "role": "Ancien ministre CD&V, fondateur des « Conservateurs » (décembre 2026)",
+   "alias": [
+    "De Crem"
+   ]
+  },
+  {
+   "id": "wilmes",
+   "nom": "Sophie Wilmès",
+   "parti": "mr",
+   "role": "Ancienne Première ministre (2019-2020)",
+   "alias": [
+    "Wilmès"
+   ]
+  },
+  {
+   "id": "diependaele",
+   "nom": "Matthias Diependaele",
+   "parti": "n-va",
+   "role": "Ministre-président flamand",
+   "alias": [
+    "Diependaele"
+   ]
+  },
+  {
+   "id": "dolimont",
+   "nom": "Adrien Dolimont",
+   "parti": "mr",
+   "role": "Ministre-président wallon",
+   "alias": [
+    "Dolimont"
+   ]
+  },
+  {
+   "id": "dillies",
+   "nom": "Boris Dilliès",
+   "parti": "mr",
+   "role": "Ministre-président bruxellois",
+   "alias": [
+    "Dilliès"
+   ]
+  }
+ ],
+ "institutions": [
+  {
+   "id": "roi",
+   "nom": "Le Roi",
+   "desc": "Philippe, chef de l'État. Reçoit et accepte la démission, nomme les ministres.",
+   "alias": [
+    "Roi",
+    "Palais"
+   ],
+   "url": "/responsabilites/"
+  },
+  {
+   "id": "chambre",
+   "nom": "Chambre des représentants",
+   "desc": "150 députés. Accorde ou retire la confiance, vote le budget et les douzièmes.",
+   "alias": [
+    "Chambre"
+   ],
+   "url": "/acteurs/"
+  },
+  {
+   "id": "senat",
+   "nom": "Sénat",
+   "desc": "60 sénateurs non élus directement. Doit voter la déclaration de révision.",
+   "alias": [
+    "Sénat"
+   ],
+   "url": "/scenarios/"
+  },
+  {
+   "id": "kern",
+   "nom": "Kern",
+   "desc": "Comité restreint du Premier ministre et des vice-Premiers, sans existence juridique.",
+   "alias": [
+    "kern",
+    "Kern"
+   ],
+   "url": "/glossaire/#kern"
+  },
+  {
+   "id": "conseil",
+   "nom": "Conseil des ministres",
+   "desc": "Organe collégial du gouvernement fédéral, soumis à la parité linguistique.",
+   "alias": [
+    "Conseil des ministres"
+   ],
+   "url": "/critique/"
+  },
+  {
+   "id": "cour",
+   "nom": "Cour constitutionnelle",
+   "desc": "A annulé en partie la réforme du chômage le 10 septembre 2026.",
+   "alias": [
+    "Cour constitutionnelle"
+   ],
+   "url": "/critique/"
+  },
+  {
+   "id": "bnb",
+   "nom": "Banque nationale (BNB)",
+   "desc": "Publie les projections budgétaires : « l'argent est épuisé ».",
+   "alias": [
+    "BNB",
+    "Banque nationale"
+   ],
+   "url": "/budget/"
+  },
+  {
+   "id": "ue",
+   "nom": "Commission européenne",
+   "desc": "Surveille la trajectoire budgétaire (procédure de déficit excessif).",
+   "alias": [
+    "Commission européenne",
+    "procédure de déficit excessif"
+   ],
+   "url": "/budget/"
+  },
+  {
+   "id": "agences",
+   "nom": "Agences de notation",
+   "desc": "Moody's, S&P et Fitch notent la dette belge.",
+   "alias": [
+    "Moody's",
+    "Standard & Poor's",
+    "S&P",
+    "Fitch"
+   ],
+   "url": "/budget/"
+  },
+  {
+   "id": "onem",
+   "nom": "ONEM",
+   "desc": "Office national de l'emploi : exclusions du chômage.",
+   "alias": [
+    "ONEM"
+   ],
+   "url": "/critique/"
+  },
+  {
+   "id": "iefh",
+   "nom": "IEFH",
+   "desc": "Institut pour l'égalité des femmes et des hommes.",
+   "alias": [
+    "IEFH"
+   ],
+   "url": "/glossaire/#iefh"
+  },
+  {
+   "id": "syndicats",
+   "nom": "Syndicats",
+   "desc": "Front commun FGTB, CSC, CGSLB.",
+   "alias": [
+    "FGTB",
+    "CSC",
+    "CGSLB",
+    "syndicats",
+    "syndicale",
+    "syndical"
+   ],
+   "url": "/responsabilites/"
+  },
+  {
+   "id": "patronat",
+   "nom": "Patronat",
+   "desc": "FEB, Voka, UCM.",
+   "alias": [
+    "FEB",
+    "Voka",
+    "UCM"
+   ],
+   "url": "/responsabilites/"
+  },
+  {
+   "id": "medias",
+   "nom": "Presse et médias",
+   "desc": "Journalistes, conférences de presse, réseaux sociaux.",
+   "alias": [
+    "presse",
+    "journalistes",
+    "journaliste"
+   ],
+   "url": "/relations/"
+  },
+  {
+   "id": "engie",
+   "nom": "Engie",
+   "desc": "Exploitant du parc nucléaire, en négociation de rachat.",
+   "alias": [
+    "Engie"
+   ],
+   "url": "/suivi/"
+  }
+ ]
+}
