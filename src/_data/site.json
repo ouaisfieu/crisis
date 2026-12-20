@@ -15,6 +15,7 @@
     { "url": "/critique/", "label": "Critique institutionnelle" },
     { "url": "/angles-morts/", "label": "Lectures & angles morts" },
     { "url": "/relations/", "label": "Relations & médias" },
+    { "url": "/vu-de-flandre/", "label": "Vu de Flandre" },
     { "url": "/verlinden/", "label": "Affaire Verlinden" },
     { "url": "/budget/", "label": "Budget & économie" },
     { "url": "/reformes/", "label": "Réformes" },
