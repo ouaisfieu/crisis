@@ -1,0 +1,67 @@
+---
+title: Qui est responsable de quoi
+lead: La chute n'a pas un coupable, elle en a plusieurs, et ils ne répondent pas tous de leurs actes. Acteur par acteur, voici ce que chacun détenait comme pouvoir, ce qu'il en a fait, ce qu'on lui reproche et ce qu'il répond.
+---
+{% set R = responsabilites %}
+<div class="prose">
+<h2>Le paradoxe de départ : le pouvoir sans la responsabilité</h2>
+<p>En droit belge, une seule catégorie de personnes répond politiquement de la conduite du pays : <strong>les ministres, devant la Chambre</strong> (article 101 de la Constitution). Or, pendant cette crise :</p>
+<ul>
+  <li>les décisions qui comptaient ont été prises au <strong>kern</strong> et au <strong>conclave des présidents de parti</strong>, deux cénacles qui n'existent dans aucun texte (<a href="/critique/">voir la critique institutionnelle</a>) ;</li>
+  <li>les cinq présidents de parti qui ont arbitré le sort du gouvernement (Bouchez, Rousseau, Mahdi, Verougstraete, Van Peel) <strong>n'étaient pas ministres</strong> et ne répondent donc de rien devant la Chambre ;</li>
+  <li>le Roi, qui a refusé puis accepté la démission, est <strong>irresponsable par définition</strong> (article 88) ;</li>
+  <li>depuis le 12 décembre, le gouvernement démissionnaire <strong>ne peut plus être renversé</strong>, et les motions qui visaient la ministre de la Justice sont tombées avec lui.</li>
+</ul>
+<p class="note">Résultat : au 20 décembre 2026, plus personne n'est formellement comptable de l'échec. C'est la première chose à retenir de cette page.</p>
+{{ [{t:"Constitution coordonnée (Chambre)", u:"https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/grondwetFR.pdf"}, {t:"B. Colmant, 14/12/2026", u:"https://blog.forumforthefuture.be/fr/article/la-belgique-en-affaires-courantes-quand-les-presidents-de-partis-confisquent-le-pouvoir/33292"}, {t:"RTBF, 16/12/2026", u:"https://www.rtbf.be/article/le-royaume-fantome-11830859"}] | sources | safe }}
+</div>
+
+<h2>Matrice des responsabilités</h2>
+<p class="small">Lecture éditoriale, argumentée acteur par acteur plus bas. Chaque case dit si la responsabilité de l'acteur dans ce domaine est <strong>majeure</strong>, <strong>partagée</strong>, <strong>secondaire</strong> ou nulle (—). Ce n'est pas un jugement pénal : la présomption d'innocence vaut pour toutes les personnes citées dans des enquêtes.</p>
+<div class="table-wrap"><table class="matrix">
+  <thead><tr><th>Acteur</th>{% for d in R.dimensions %}<th><abbr title="{{ d.def }}">{{ d.label }}</abbr></th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for a in R.acteurs %}<tr><th scope="row"><a href="#{{ a.id }}">{{ a.nom }}</a></th>{% for d in R.dimensions %}{% set v = a.matrice[d.id] %}<td class="lvl lvl-{{ v }}">{{ R.echelle[v] }}</td>{% endfor %}</tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+<dl class="small dims">{% for d in R.dimensions %}<dt>{{ d.label }}</dt><dd>{{ d.def }}</dd>{% endfor %}</dl>
+
+<h2>Acteur par acteur</h2>
+{% for a in R.acteurs %}
+<article class="resp" id="{{ a.id }}">
+  <header>
+    <h3>{{ a.nom }}</h3>
+    <p class="small">{{ a.qui }}</p>
+  </header>
+  <p><strong>Ce qu'il détenait.</strong> {{ a.pouvoir }}</p>
+  <h4>Les faits</h4>
+  <ul class="faits">
+  {% for x in a.faits %}<li>{{ x.statut | statut | safe }} {{ x.texte }} {{ x.sources | sources | safe }}</li>
+  {% endfor %}
+  </ul>
+  <div class="two">
+    <div>
+      <h4>Ce qu'on lui reproche</h4>
+      <ul>{% for x in a.reproches %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h4>Sa défense</h4>
+      <ul>{% for x in a.defense %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+  <p class="verdict"><strong>Notre lecture.</strong> {{ a.lecture }}</p>
+</article>
+{% endfor %}
+
+<div class="prose">
+<h2>Et les contraintes extérieures ?</h2>
+<p>La Commission européenne, la Banque nationale et les agences de notation ne sont pas responsables de la chute : elles ont fixé le cadre (procédure pour déficit excessif, effort jugé « minimum » de 10 milliards, notes dégradées). Ce cadre est réel, mais il ne dicte pas la répartition de l'effort. C'est précisément sur la répartition, et non sur le montant, que la coalition s'est brisée. Invoquer « Bruxelles » ou « les marchés » pour expliquer l'échec revient à masquer un conflit de choix politiques : qui paie, les salariés et les allocataires via l'index et la sécurité sociale, ou les patrimoines via la fiscalité du capital ?</p>
+{{ [{t:"La Libre, 18/12/2026", u:"https://www.lalibre.be/economie/conjoncture/2026/12/18/deficit-budgetaire-le-cri-dalarme-de-pierre-wunsch-au-mr-et-a-vooruit-6QJSBBAWYNFONNOTB6D3WE4RI4/"}, {t:"L'Avenir, 12/12/2026", u:"https://www.lavenir.net/actu/belgique/politique/2026/12/12/tva-epaules-les-plus-larges-retour-sur-le-sac-de-noeuds-budgetaire-qui-a-fini-par-etrangler-larizona-SSXDFESYLZETLIJCAJOGJZWSPU/"}] | sources | safe }}
+<h2>Comment lire cette page</h2>
+<ul>
+  <li>Les <strong>faits</strong> portent un niveau de fiabilité et au moins une source. Une affirmation d'un acteur sur lui-même ou sur un adversaire est marquée « attribué ».</li>
+  <li>Les <strong>reproches</strong> et la <strong>défense</strong> reprennent des arguments publics, formulés par des acteurs, des politologues ou la presse ; ils ne sont pas tous fondés.</li>
+  <li><strong>Notre lecture</strong> est une analyse. Elle peut être contestée, et les corrections sont bienvenues sur <a href="{{ site.repo }}">le dépôt du site</a>.</li>
+</ul>
+</div>
