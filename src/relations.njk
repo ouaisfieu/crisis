@@ -1,0 +1,76 @@
+---
+title: Relations et sorties médiatiques
+lead: Les chiffres n'expliquent pas tout. Entre De Wever et Bouchez, Bouchez et Rousseau, Mahdi et Vooruit, la coalition s'est aussi défaite sur des rancunes anciennes, des humiliations publiques et une négociation menée sur les plateaux et les réseaux sociaux.
+---
+{% set R = relations %}
+<div class="prose">
+<h2>Pourquoi cela compte</h2>
+<p>À la fin, l'écart budgétaire était de un à deux milliards sur dix, selon les deux camps. Une coalition qui se fait confiance comble ce genre d'écart. Celle-ci ne se faisait plus confiance : le président d'un parti de la majorité a refusé de soutenir la ministre d'un autre, le Premier ministre a annoncé à un partenaire une offre qu'il savait vouée au refus, et chacun a livré sa version de la dernière nuit sur son propre canal. Cette page rassemble ce qui est documenté. Elle ne prétend pas lire dans les têtes : les relations sont décrites par des faits datés et des paroles publiques, pas par des confidences invérifiables.</p>
+</div>
+
+<h2>Carte des relations</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Entre</th><th>Et</th><th>Nature</th><th>En une phrase</th></tr></thead>
+  <tbody>
+  {% for l in R.liens %}<tr><td>{{ l.a }}</td><td>{{ l.b }}</td><td><span class="rel rel-{{ l.type }}">{{ R.types[l.type] }}</span></td><td><a href="#{{ l.id }}">{{ l.label }}</a></td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+<p class="small">Aucune relation n'est classée « alliance » : pendant la crise, même les partenaires les plus proches (N-VA et CD&V, MR et Engagés en Wallonie) ne se sont pas affichés ensemble de façon durable. La nature retenue est une lecture éditoriale des épisodes cités.</p>
+
+{% for l in R.liens %}
+<article class="resp rel-card" id="{{ l.id }}">
+  <header>
+    <h3>{{ l.a }} · {{ l.b }}</h3>
+    <p class="small"><span class="rel rel-{{ l.type }}">{{ R.types[l.type] }}</span> {{ l.label }}</p>
+  </header>
+  <p>{{ l.resume }}</p>
+  <ul class="faits">
+  {% for e in l.episodes %}<li><strong>{{ e.date }}.</strong> {{ e.statut | statut | safe }} {{ e.texte }} {{ e.sources | sources | safe }}</li>
+  {% endfor %}
+  </ul>
+</article>
+{% endfor %}
+
+<h2>Journal des petites phrases</h2>
+<p class="small">Déclarations publiques, de la plus ancienne à la plus récente. La colonne « canal » dit par où la phrase est passée : c'est une information en soi.</p>
+<div class="table-wrap"><table class="quotes">
+  <thead><tr><th>Date</th><th>Qui</th><th>Canal</th><th>Visé</th><th>Ce qui a été dit</th></tr></thead>
+  <tbody>
+  {% for c in R.citations %}<tr><td class="nowrap">{{ c.date }}</td><td>{{ c.qui }}</td><td>{{ c.canal }}</td><td>{{ c.cible }}</td><td>{{ c.citation }} {{ c.statut | statut | safe }} {{ c.sources | sources | safe }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+
+<div class="prose">
+<h2>Les stratégies de communication</h2>
+
+<h3>Bart De Wever : le silence, puis la vidéo</h3>
+<p>Le Premier ministre a fait du silence une méthode : pas de discours de rentrée en 2025 ni en 2026, plus de conférence de presse après le Conseil des ministres, des sorties rares et cinglantes (« L'indécence a des limites », « Quel est votre problème ? »). Le jour de la chute, il s'adresse aux citoyens par une vidéo, sans question possible, puis se tait cinq jours. Son seul discours à la Chambre vient le 17 décembre, quand il a déjà choisi la voie de l'article 195. C'est une communication de chef d'État, qui évite tout ce qui ressemble à une reddition de comptes.</p>
+{{ [{t:"RTBF, 16/12/2026", u:"https://www.rtbf.be/article/le-royaume-fantome-11830859"}, {t:"Paris Match, 13/12/2026", u:"https://www.parismatch.be/actualites/politique/2026/12/13/chute-du-gouvernement-bart-de-wever-sadresse-aux-belges-ma-deception-est-particulierement-grande-Y2VNZMPNIFCQBMLQHLCNTJHNM4/"}] | sources | safe }}
+
+<h3>Georges-Louis Bouchez : la confrontation permanente</h3>
+<p>Le président du MR négocie en public : tweets contre une ministre de sa propre majorité, plateaux de RTL-TVI le soir de la chute, vidéo à son bureau le surlendemain. Il impose ses récits (« 90 % du travail est fait », « un milliard ») avant que les autres ne parlent. Ses alliés eux-mêmes s'en plaignent, du CD&V (« doigt d'honneur ») à son propre chef de groupe (« joué avec les allumettes »), en passant par un député parti chez Les Engagés après avoir dénoncé une « dérive autocratique ». Dès 2025 à Bruxelles, le CD&V lui rappelait que les divergences « doivent être discutées entre partenaires, pas dans les médias ».</p>
+{{ [{t:"L'Avenir, 17/06/2025", u:"https://www.lavenir.net/regions/bruxelles/2025/06/17/haine-pour-bruxelles-arrogant-agressif-plusieurs-negociateurs-revent-que-georges-louis-bouchez-se-retire-des-negociations-bruxelloises-56HAY55WXNBV7PZV3ATQWZK3SQ/"}, {t:"DH/Belga, 14/12/2026", u:"https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-apres-bart-de-wever-georges-louis-bouchez-sexplique-dans-une-video-OBQJVEUUQZE6HPVPQGU4SHCQ24/"}] | sources | safe }}
+
+<h3>Conner Rousseau : l'ultimatum en conférence de presse</h3>
+<p>Le président de Vooruit fixe ses lignes rouges en conférence de presse (25 novembre), boycotte une réunion des présidents (30 novembre), justifie son « non » sur Instagram le jour de la chute, puis donne le même jour des entretiens à quatre quotidiens flamands (14 décembre). Il reproche aux autres partis un double discours « entre les plateaux de télévision et la table de négociation », et met en garde contre une démission utilisée comme « thérapie de choc » pour le faire céder. Sa communication vise d'abord la base de Vooruit et les syndicats ; elle a payé dans les sondages (16,3 % en Flandre).</p>
+{{ [{t:"Paris Match/Belga, 14/12/2026", u:"https://www.parismatch.be/actualites/politique/2026/12/14/conner-rousseau-brise-le-silence-apres-la-chute-du-gouvernement-quattend-on-maintenant-DQR3SX6R4RHVJFWDUDO56B6APM/"}, {t:"Le Vif, 14/12/2026", u:"https://www.levif.be/belgique/politique/live/budget-federal/conner-rousseau-sexprime-pour-la-premiere-fois-apres-la-demission-de-de-wever-il-y-a-des-personnes-autour-de-la-table-en-qui-je-naurai-jamais-confiance-1472017/"}] | sources | safe }}
+
+<h3>Les autres : désigner les coupables, ou dramatiser</h3>
+<ul>
+  <li><strong>Sammy Mahdi</strong> communique sur Instagram et désigne nommément Vooruit et le MR. Il révèle aussi le contenu de la dernière offre, ce qui sert le récit d'un De Wever conciliant.</li>
+  <li><strong>Yvan Verougstraete</strong> choisit le registre émotionnel (« j'ai mal à mon pays ») et la prudence (« minimum huit mois » d'incertitude en cas d'élections).</li>
+  <li><strong>La N-VA</strong> se met en scène en parti uni et « combatif » ; Jan Jambon répond à la chute par un titre d'Elton John.</li>
+  <li><strong>Le Vlaams Belang</strong> passe par ses propres médias (V-Nieuws) et martèle « België is op ».</li>
+  <li><strong>Le PS</strong> réagit sur X dans l'heure, puis campe sur les élections comme « seule issue logique ».</li>
+</ul>
+
+<h2>Ce que cela dit de la crise</h2>
+<ul>
+  <li><strong>On négocie en public et on décide en privé.</strong> Les positions se durcissent à la télévision, les compromis se cherchent au kern et au Lambermont, et le contenu réel des offres n'est jamais publié. Le citoyen ne voit que les postures.</li>
+  <li><strong>Les canaux sans contradiction l'emportent.</strong> Vidéos, Instagram, X, médias de parti : les principaux acteurs ont évité les formats où on peut leur poser des questions, à commencer par la Chambre.</li>
+  <li><strong>Les blessures personnelles pèsent sur les arithmétiques.</strong> Une majorité de rechange avec Anders suppose la voix de Dedecker, qui traite Rousseau d'enfant gâté ; une relance de l'Arizona suppose que Rousseau travaille avec des gens en qui il n'aura « jamais confiance ». Les scénarios ne sont pas qu'une affaire de sièges.</li>
+</ul>
+<p class="small">Les épisodes rapportés par une seule source ou par un acteur intéressé sont marqués « attribué ». Les propos tenus en privé ne sont repris que lorsqu'un média les rapporte nommément.</p>
+</div>
