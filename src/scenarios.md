@@ -49,7 +49,7 @@ Pour Jean Faniel (CRISP), seule cette voie permet à la prochaine législature d
 
 <div class="prose">
 
-<p class="small">Calculs déduits de la composition des groupes (N-VA 23, MR 20, LE 14, Vooruit 13, CD&V 11, PS 16, Anders 6, Groen 6, Ecolo 3, deux indépendants). Les dossiers du projet divergent d'un siège selon qu'ils comptent les élus de 2024 ou les groupes actuels. Sources : <a href="https://www.lavenir.net/actu/2026/11/25/une-majorite-alternative-pour-larizona-theoriquement-possible-mais-extremement-precaire-A44SUOYPQRBBNIDEUI73SJC4XM/">L'Avenir, 25/11/2026</a> · <a href="https://www.parismatch.be/actualites/politique/2026/12/12/demission-du-gouvernement-belge-et-fin-de-larizona-se-dirige-t-on-vers-de-nouvelles-elections-FSI2NPVBGJGKJLWRII44X3RYKY/">Paris Match, 12/12/2026</a>.</p>
+<p class="small">Calculs déduits de la composition des groupes (N-VA 23, MR 19, LE 15, Vooruit 13, CD&V 11, PS 16, Anders 6, Groen 6, Ecolo 3, deux indépendants). Les dossiers du projet divergent d'un siège selon qu'ils comptent les élus de 2024 ou les groupes actuels. Sources : <a href="https://www.lavenir.net/actu/2026/11/25/une-majorite-alternative-pour-larizona-theoriquement-possible-mais-extremement-precaire-A44SUOYPQRBBNIDEUI73SJC4XM/">L'Avenir, 25/11/2026</a> · <a href="https://www.parismatch.be/actualites/politique/2026/12/12/demission-du-gouvernement-belge-et-fin-de-larizona-se-dirige-t-on-vers-de-nouvelles-elections-FSI2NPVBGJGKJLWRII44X3RYKY/">Paris Match, 12/12/2026</a>.</p>
 
 ## Après le scrutin : une législature courte
 
