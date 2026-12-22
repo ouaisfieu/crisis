@@ -931,6 +931,21 @@
      "u": "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
     }
    ]
+  },
+  {
+   "iso": "2026-12-17c",
+   "date": "17 décembre 2026",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "Presse",
+   "cible": "Déclaration de révision",
+   "citation": "« Je dirai non demain, après-demain et encore le mois prochain » (traduit du néerlandais), en réponse à la déclaration de révision voulue par De Wever.",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "P-Magazine, 22/12/2026",
+     "u": "https://p-magazine.com/nl/articles/bouchez-vreest-maar-een-tegenstander-de-kiezer"
+    }
+   ]
   }
  ]
 }

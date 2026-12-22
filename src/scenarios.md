@@ -9,7 +9,9 @@ lead: Affaires courantes, relance de la coalition ou élections anticipées. Les
 
 Depuis le 12 décembre, le gouvernement « expédie les affaires courantes » : il gère le quotidien et les urgences, mais ne prend plus de décisions majeures. **Aucun délai légal ne limite cette situation.** Faute de budget 2027, l'État fonctionne avec des **douzièmes provisoires** : chaque mois, il peut dépenser un douzième des crédits de l'année précédente. La première tranche a été votée le 17 décembre par la majorité sortante, l'opposition votant contre. Pour un dossier majeur comme le rachat du nucléaire d'Engie, la Chambre a dû voter une résolution qui donne mandat au gouvernement sortant. La Chambre, elle, n'est pas dissoute : elle peut voter des lois et accorder sa confiance à un nouveau gouvernement à tout moment.
 
-{{ [{t:"DH, 17/12/2026", u:"https://www.dhnet.be/actu/belgique/2026/12/17/direct-premiere-prise-de-parole-de-bart-de-wever-a-la-chambre-depuis-sa-demission-ce-sera-une-surprise-K57DADWOOZAITGHE5R2HGKAFVQ/"}, {t:"Paris Match, 12/12/2026", u:"https://www.parismatch.be/actualites/politique/2026/12/12/demission-du-gouvernement-belge-et-fin-de-larizona-se-dirige-t-on-vers-de-nouvelles-elections-FSI2NPVBGJGKJLWRII44X3RYKY/"}] | sources | safe }}
+La frontière reste floue. Entre le 18 et le 21 décembre, un Conseil des ministres électronique du gouvernement démissionnaire portait encore sur la prolongation du contrat de gestion de bpost, un avenant à l'accord Beliris et la réforme des pensions. Aucun texte ne dit ce qui relève des « affaires courantes » : c'est le gouvernement lui-même qui en décide, sous le contrôle a posteriori du Conseil d'État.
+
+{{ [{t:"DH, 17/12/2026", u:"https://www.dhnet.be/actu/belgique/2026/12/17/direct-premiere-prise-de-parole-de-bart-de-wever-a-la-chambre-depuis-sa-demission-ce-sera-une-surprise-K57DADWOOZAITGHE5R2HGKAFVQ/"}, {t:"Paris Match, 12/12/2026", u:"https://www.parismatch.be/actualites/politique/2026/12/12/demission-du-gouvernement-belge-et-fin-de-larizona-se-dirige-t-on-vers-de-nouvelles-elections-FSI2NPVBGJGKJLWRII44X3RYKY/"}, {t:"La Libre, 22/12/2026", u:"https://www.lalibre.be/belgique/politique-belge/2026/12/22/qui-gouverne-encore-la-belgique-tout-le-monde-se-regarde-en-chiens-de-faience-FJFLLHKKNBDW7OVS2ZE2S45C7E/"}] | sources | safe }}
 
 ## Deux voies constitutionnelles vers les urnes
 
@@ -23,20 +25,24 @@ C'est la voie choisie par De Wever le 17 décembre. Le gouvernement, la Chambre 
 
 Pour Jean Faniel (CRISP), seule cette voie permet à la prochaine législature de réviser la Constitution : c'est ce qui intéresse la N-VA (réforme de l'État) et les partis flamands qui veulent supprimer le Sénat. « Parler de Constitution, c'est parler de réforme de l'État », résume le politologue Nicolas Bouteca. Si l'article 195 lui-même figure dans la liste, il devient un « passe-partout ». Depuis 1978, le Parlement a été dissous par cette voie à chaque fois sauf en 1985.
 
-**L'obstacle est politique** : la liste doit en principe être adoptée par consensus en Conseil des ministres, et le MR refuse. Selon le politologue Bart Maddens, la Constitution n'exige pas formellement ce consensus et De Wever pourrait en théorie passer par un arrêté royal. DéFI appelle les francophones à ne voter aucune déclaration.
+**L'obstacle est politique** : la liste doit en principe être adoptée par consensus en Conseil des ministres, et le MR refuse. Il l'a confirmé dès la première réunion des experts des cabinets, le 21 décembre : le pays n'aurait pas besoin d'une « crise électorale et institutionnelle ». Selon P-Magazine, l'accord de gouvernement signé par le MR prévoyait pourtant d'ouvrir au moins l'article 195 à révision. Selon le politologue Bart Maddens, la Constitution n'exige pas formellement ce consensus et De Wever pourrait en théorie passer par un arrêté royal. DéFI appelle les francophones à ne voter aucune déclaration.
+
+**Une déclaration sans le MR ?** C'est la piste qu'envisagent la N-VA, Les Engagés, Vooruit et le CD&V. Ensemble, ils comptent **62 sièges** sur 150 *(Lecture du site, d'après la composition des groupes)*. La déclaration se vote à la majorité simple, mais le quorum exige la présence de 76 députés : il leur faudrait donc les voix, ou au moins la présence, d'une partie de l'opposition, alors que le Vlaams Belang, le PS et le PTB veulent aussi des élections. Le Sénat doit voter le même texte. Si les deux assemblées l'adoptent, le gouvernement devrait suivre ; un refus serait « très problématique », selon Marc Verdussen (UCLouvain).
+
+{{ [{t:"La Libre, 21/12/2026", u:"https://www.lalibre.be/belgique/politique-belge/2026/12/21/suite-au-blocage-du-mr-une-majorite-alternative-pourrait-etre-necessaire-pour-reviser-la-constitution-et-acter-le-retour-aux-urnes-MT5NVHGVBNH7VKLOFFYZX4WPEE/"}, {t:"VRT NWS (direct), 21/12/2026", u:"https://www.vrt.be/vrtnws/nl/liveblog/mr-kant-zich-tegen-grondwetsherziening-tijdens-eerste-vergaderin~1796023339820/"}, {t:"P-Magazine, 22/12/2026", u:"https://p-magazine.com/nl/articles/bouchez-vreest-maar-een-tegenstander-de-kiezer"}] | sources | safe }}
 
 {{ [{t:"L'Avenir / J. Faniel (CRISP), 18/12/2026", u:"https://www.lavenir.net/actu/belgique/politique/2026/12/18/delais-reforme-de-letat-et-passe-partout-tout-comprendre-sur-larticle-195-qui-peut-mener-aux-elections-A76SJFEV6VEMFKDML2V32VLFHU/"}, {t:"L'Avenir, 16/12/2026", u:"https://www.lavenir.net/actu/belgique/politique/2026/12/16/une-dissolution-en-janvier-et-des-elections-mi-mars-le-scenario-privilegie-de-bart-de-wever-JF2DX2HMSFB6DOWJJDDT3KWDAE/"}, {t:"RTBF, art. 195", u:"https://www.rtbf.be/article/article-195-de-la-constitution-bart-de-wever-l-active-pour-ouvrir-la-voie-a-des-elections-que-dit-ce-texte-11831710"}, {t:"Brussels Times, 20/12/2026", u:"https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"}, {t:"Constitution (Chambre)", u:"https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/grondwetFR.pdf"}] | sources | safe }}
 
 ## Quelle date ?
 
-**Aucune date n'est officielle au 20 décembre.** Jean Faniel juge le **14 ou le 21 mars 2027** les plus probables (le 28 mars est le dimanche de Pâques). Pour respecter le délai de quarante jours, cela suppose une déclaration publiée au plus tôt le 2 février (scrutin le 14 mars) ou le 9 février (le 21 mars). Les dates de fin janvier évoquées vers le 13 décembre supposaient une dissolution en décembre, qui n'a pas eu lieu.
+**Aucune date n'est officielle au 22 décembre.** Jean Faniel juge le **14 ou le 21 mars 2027** les plus probables (le 28 mars est le dimanche de Pâques). Pour respecter le délai de quarante jours, cela suppose une déclaration publiée au plus tôt le 2 février (scrutin le 14 mars) ou le 9 février (le 21 mars). Les dates de fin janvier évoquées vers le 13 décembre supposaient une dissolution en décembre, qui n'a pas eu lieu.
 
 ## L'arithmétique (majorité absolue : 76)
 
 </div>
 
 <div class="table-wrap"><table>
-<thead><tr><th>Scénario</th><th>Composition</th><th class="n">Sièges</th><th>Faisabilité au 20/12</th></tr></thead>
+<thead><tr><th>Scénario</th><th>Composition</th><th class="n">Sièges</th><th>Faisabilité au 22/12</th></tr></thead>
 <tbody>
 <tr><td>Arizona bis (De Wever II)</td><td>N-VA, MR, Les Engagés, Vooruit, CD&V</td><td class="n">81</td><td>Voulu par le MR, le CD&V et un temps Les Engagés ; Vooruit l'écarte désormais.</td></tr>
 <tr><td>Anders à la place de Vooruit</td><td>N-VA, MR, LE, CD&V + Anders + Dedecker et Lachaert</td><td class="n">76</td><td>Zéro marge ; jugé trop fragile par Les Engagés, Bouchez préfère Vooruit. Anders est à 3,8 % dans les sondages.</td></tr>
@@ -44,6 +50,7 @@ Pour Jean Faniel (CRISP), seule cette voie permet à la prochaine législature d
 <tr><td>Sans la N-VA (type Vivaldi)</td><td>PS, MR, LE, Vooruit, CD&V, Anders (+ écologistes)</td><td class="n">80-89</td><td>Quasi nulle : minoritaire côté flamand.</td></tr>
 <tr><td>Gouvernement minoritaire</td><td>Soutien texte par texte</td><td class="n">&lt; 76</td><td>Étranger à la tradition belge.</td></tr>
 <tr><td>Affaires courantes prolongées</td><td>Statu quo et douzièmes provisoires</td><td class="n">—</td><td>Situation par défaut tant que rien n'est décidé.</td></tr>
+<tr><td>Déclaration de révision sans le MR</td><td>N-VA, LE, Vooruit, CD&V + une partie de l'opposition</td><td class="n">62 + ?</td><td>Envisagée après le refus du MR le 21/12 ; suppose un appui de l'opposition et un gouvernement qui passe outre le consensus.</td></tr>
 <tr><td>Élections anticipées</td><td>Art. 46 (76 voix) ou art. 195</td><td class="n">—</td><td>Voulues par la N-VA, Vooruit et l'opposition sauf Anders ; refusées par le MR.</td></tr>
 </tbody></table></div>
 
