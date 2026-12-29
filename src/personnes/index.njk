@@ -8,7 +8,7 @@ lead: Les personnes qui comptent dans la crise, avec leur rôle, leur parti, leu
   ["Chambre", ["de-roover","ronse","piedboeuf","dedecker","lachaert","de-maegd"]],
   ["Opposition", ["magnette","hedebouw","van-grieken","pas","rohonyi","de-smet","de-gucht"]],
   ["Régions", ["diependaele","dolimont","dillies"]],
-  ["Autres figures", ["beke","de-crem","wilmes"]]
+  ["Autres figures", ["beke","de-crem","wilmes","lejeune","aernoudt","white"]]
 ] %}
 {% for g in groupes %}
 <h2>{{ g[0] }}</h2>
@@ -16,7 +16,7 @@ lead: Les personnes qui comptent dans la crise, avec leur rôle, leur parti, leu
 <thead><tr><th>Personne</th><th>Parti</th><th>Rôle</th><th class="n">Déclarations</th><th class="n">Événements</th></tr></thead>
 <tbody>
 {% for id in g[1] %}{% set p = graphe.personnes | findBy("id", id) %}{% set parti = partis | findBy("id", p.parti) %}
-<tr><td><a href="/personnes/{{ p.id }}/"><strong>{{ p.nom }}</strong></a></td><td>{{ parti.nom if parti else "Indépendant" }}</td><td>{{ p.role }}</td><td class="n">{{ (relations.citations | personQuotes(p)).length }}</td><td class="n">{{ (chronologie.events | personEvents(p)).length }}</td></tr>
+<tr><td><a href="/personnes/{{ p.id }}/"><strong>{{ p.nom }}</strong></a></td><td>{{ parti.nom if parti else (p.etiquette or "Indépendant") }}</td><td>{{ p.role }}</td><td class="n">{{ (relations.citations | personQuotes(p)).length }}</td><td class="n">{{ (chronologie.events | personEvents(p)).length }}</td></tr>
 {% endfor %}
 </tbody></table></div>
 {% endfor %}

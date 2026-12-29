@@ -33,18 +33,22 @@ Pour Jean Faniel (CRISP), seule cette voie permet à la prochaine législature d
 
 {{ [{t:"L'Avenir / J. Faniel (CRISP), 18/12/2026", u:"https://www.lavenir.net/actu/belgique/politique/2026/12/18/delais-reforme-de-letat-et-passe-partout-tout-comprendre-sur-larticle-195-qui-peut-mener-aux-elections-A76SJFEV6VEMFKDML2V32VLFHU/"}, {t:"L'Avenir, 16/12/2026", u:"https://www.lavenir.net/actu/belgique/politique/2026/12/16/une-dissolution-en-janvier-et-des-elections-mi-mars-le-scenario-privilegie-de-bart-de-wever-JF2DX2HMSFB6DOWJJDDT3KWDAE/"}, {t:"RTBF, art. 195", u:"https://www.rtbf.be/article/article-195-de-la-constitution-bart-de-wever-l-active-pour-ouvrir-la-voie-a-des-elections-que-dit-ce-texte-11831710"}, {t:"Brussels Times, 20/12/2026", u:"https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"}, {t:"Constitution (Chambre)", u:"https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/grondwetFR.pdf"}] | sources | safe }}
 
+**Écarter les ministres MR ?** Le politologue Carl Devos (UGent) évoque une autre voie : retirer leurs portefeuilles aux ministres MR, y compris en affaires courantes, pour lever leur veto au Conseil des ministres. La révocation relève formellement du Roi, la parité linguistique impose de remplacer les francophones (par exemple par deux ministres Engagés) et de retirer deux néerlandophones, et il faudrait l'accord des Engagés, du CD&V et de Vooruit. Le précédent de 1977, quand Leo Tindemans obtint le départ des ministres du Rassemblement wallon, n'avait pas abouti à la révision visée.
+
+{{ [{t:"21News, 22/12/2026", u:"https://www.21news.be/de-wever-pourrait-il-faire-evincer-les-ministres-mr-pour-contourner-le-veto-de-bouchez/"}] | sources | safe }}
+
 ## Quelle date ?
 
-**Aucune date n'est officielle au 22 décembre.** Jean Faniel juge le **14 ou le 21 mars 2027** les plus probables (le 28 mars est le dimanche de Pâques). Pour respecter le délai de quarante jours, cela suppose une déclaration publiée au plus tôt le 2 février (scrutin le 14 mars) ou le 9 février (le 21 mars). Les dates de fin janvier évoquées vers le 13 décembre supposaient une dissolution en décembre, qui n'a pas eu lieu.
+**Aucune date n'est officielle au 29 décembre.** Certaines sources évoquent aussi le 18 avril, voire mai. Jean Faniel juge le **14 ou le 21 mars 2027** les plus probables (le 28 mars est le dimanche de Pâques). Pour respecter le délai de quarante jours, cela suppose une déclaration publiée au plus tôt le 2 février (scrutin le 14 mars) ou le 9 février (le 21 mars). Les dates de fin janvier évoquées vers le 13 décembre supposaient une dissolution en décembre, qui n'a pas eu lieu.
 
 ## L'arithmétique (majorité absolue : 76)
 
 </div>
 
 <div class="table-wrap"><table>
-<thead><tr><th>Scénario</th><th>Composition</th><th class="n">Sièges</th><th>Faisabilité au 22/12</th></tr></thead>
+<thead><tr><th>Scénario</th><th>Composition</th><th class="n">Sièges</th><th>Faisabilité au 29/12</th></tr></thead>
 <tbody>
-<tr><td>Arizona bis (De Wever II)</td><td>N-VA, MR, Les Engagés, Vooruit, CD&V</td><td class="n">81</td><td>Voulu par le MR, le CD&V et un temps Les Engagés ; Vooruit l'écarte désormais.</td></tr>
+<tr><td>Arizona bis (De Wever II)</td><td>N-VA, MR, Les Engagés, Vooruit, CD&V</td><td class="n">81</td><td>Relancé par De Wever le 28/12 avec une offre remaniée pour Vooruit, qui ne l'a pas rejetée ; elle repose sur une TVA à 22 % que le MR refuse.</td></tr>
 <tr><td>Anders à la place de Vooruit</td><td>N-VA, MR, LE, CD&V + Anders + Dedecker et Lachaert</td><td class="n">76</td><td>Zéro marge ; jugé trop fragile par Les Engagés, Bouchez préfère Vooruit. Anders est à 3,8 % dans les sondages.</td></tr>
 <tr><td>PS à la place du MR</td><td>N-VA, PS, LE, Vooruit, CD&V</td><td class="n">77</td><td>Exclu avant des élections ; c'est en revanche la majorité qu'évoque Rousseau pour l'après-scrutin.</td></tr>
 <tr><td>Sans la N-VA (type Vivaldi)</td><td>PS, MR, LE, Vooruit, CD&V, Anders (+ écologistes)</td><td class="n">80-89</td><td>Quasi nulle : minoritaire côté flamand.</td></tr>

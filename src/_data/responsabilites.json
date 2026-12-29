@@ -116,6 +116,24 @@
        "u": "https://www.lalibre.be/belgique/politique-belge/2026/08/26/le-conseil-des-ministres-une-coquille-vide-les-grandes-decisions-se-prennent-en-kern-ou-les-ministres-de-ligue-2-sont-rarement-convies-OHCVWGRJDNBIPFA5FIHYRJRJWQ/"
       }
      ]
+    },
+    {
+     "texte": "Mène deux voies à la fois : il fait préparer la déclaration de révision qui ouvre la route des urnes (17-21 décembre) et, pendant la trêve, soumet à Vooruit un nouveau tableau budgétaire qui remet sur la table la TVA à 22 % (28-29 décembre). Le contenu de l'offre n'est connu que par des fuites de « sources haut placées ».",
+     "statut": "probable",
+     "sources": [
+      {
+       "t": "La Libre, 21/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/21/suite-au-blocage-du-mr-une-majorite-alternative-pourrait-etre-necessaire-pour-reviser-la-constitution-et-acter-le-retour-aux-urnes-MT5NVHGVBNH7VKLOFFYZX4WPEE/"
+      },
+      {
+       "t": "Bruzz/Belga, 29/12/2026",
+       "u": "https://www.bruzz.be/actua/politiek/premier-de-wever-doet-nieuw-voorstel-om-vooruit-toch-weer-aan-boord-te-krijgen-2026-12-29"
+      },
+      {
+       "t": "Paris Match/Belga, 29/12/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/12/29/bart-de-wever-soumet-une-nouvelle-proposition-a-vooruit-dans-lespoir-de-relancer-le-gouvernement-4JUNN6XSYFHT3A4TNH3VVU3I6U/"
+      }
+     ]
     }
    ],
    "reproches": [
@@ -215,13 +233,28 @@
        "u": "https://www.21news.be/georges-louis-bouchez-veut-sauver-larizona-ne-jetons-pas-tout-a-la-poubelle-pour-un-milliard/"
       }
      ]
+    },
+    {
+     "texte": "Bloque la déclaration de révision dès la première réunion des experts (21 décembre). Selon P-Magazine, l'accord de gouvernement signé par le MR prévoyait pourtant déjà d'ouvrir l'article 195 à révision.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "La Libre, 21/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/21/suite-au-blocage-du-mr-une-majorite-alternative-pourrait-etre-necessaire-pour-reviser-la-constitution-et-acter-le-retour-aux-urnes-MT5NVHGVBNH7VKLOFFYZX4WPEE/"
+      },
+      {
+       "t": "P-Magazine, 22/12/2026",
+       "u": "https://p-magazine.com/nl/articles/bouchez-vreest-maar-een-tegenstander-de-kiezer"
+      }
+     ]
     }
    ],
    "reproches": [
     "Exerce un pouvoir de veto sans porter aucune responsabilité ministérielle : c'est la définition même de la particratie.",
     "Le veto sur la TVA a fermé la principale piste de recettes et reporté la charge sur l'index et la sécurité sociale, donc sur les salariés et les allocataires.",
     "Le refus de vote du 10 décembre a montré qu'une majorité de remplacement à une voix (avec Anders) était ingouvernable, ce qui a ruiné sa propre stratégie (analyse de Dave Sinardet).",
-    "Refuse des élections au moment où les sondages lui prédisent jusqu'à 7 sièges de moins."
+    "Refuse des élections au moment où les sondages lui prédisent jusqu'à 7 sièges de moins.",
+    "Ferme les deux issues à la fois : il refuse la déclaration de révision qui permettrait des élections et, par la voix de son chef de cabinet, la hausse de TVA sur laquelle repose la tentative de relance de fin décembre."
    ],
    "defense": [
     "Le MR n'a pas pu s'exprimer sur l'ultime proposition, Rousseau ayant quitté la table à 1 h 45 (version du siège du MR).",
@@ -300,6 +333,26 @@
       {
        "t": "Brussels Times, 20/12/2026",
        "u": "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
+      }
+     ]
+    },
+    {
+     "texte": "Avec le CD&V, bloque l'achat de onze F-35 supplémentaires (2,4 milliards) voulu par Theo Francken.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "La Libre, 22/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/22/qui-gouverne-encore-la-belgique-tout-le-monde-se-regarde-en-chiens-de-faience-FJFLLHKKNBDW7OVS2ZE2S45C7E/"
+      }
+     ]
+    },
+    {
+     "texte": "Réserve une première réaction « pour le moins réservée » à la nouvelle offre de De Wever (28-29 décembre), sans la rejeter formellement.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "21News, 29/12/2026",
+       "u": "https://www.21news.be/tva-a-22-bart-de-wever-relance-les-negociations-pour-sauver-larizona/"
       }
      ]
     }
@@ -386,6 +439,16 @@
        "u": "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
       }
      ]
+    },
+    {
+     "texte": "Le 21 décembre, en affaires courantes, la ministre suspend pour six mois le président du SPF Justice, Geert De Poorter, inculpé début décembre.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "Paris Match/Belga, 21/12/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/12/21/enquete-pour-corruption-le-president-du-spf-justice-geert-de-poorter-suspendu-pour-six-mois-par-annelies-verlinden-XSW45DNJYZGQ7ER34WLM4CKE54/"
+      }
+     ]
     }
    ],
    "reproches": [
@@ -443,6 +506,26 @@
       {
        "t": "21News",
        "u": "https://www.21news.be/chute-du-gouvernement-nous-sommes-en-route-vers-de-nouvelles-elections-affirme-yvan-verougstraete/"
+      }
+     ]
+    },
+    {
+     "texte": "Maxime Prévot refuse d'engager l'achat de onze F-35 en affaires courantes, contre l'avis de Theo Francken et malgré la pression publique de l'ambassadeur américain (21-25 décembre).",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "DH/Belga, 25/12/2026",
+       "u": "https://www.dhnet.be/actu/belgique/2026/12/25/chantage-americain-sur-les-f-35-bill-white-avait-raison-clame-theo-francken-ONX4P42QIZD45CKHY4CYK4KEI4/"
+      }
+     ]
+    },
+    {
+     "texte": "Perdent le 22 décembre un élu provincial liégeois, Jean-Denis Lejeune, au profit du MR.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, 22/12/2026",
+       "u": "https://www.rtbf.be/article/jean-denis-lejeune-quitte-les-engages-et-rejoint-le-mr-11833845"
       }
      ]
     }

@@ -18,7 +18,7 @@ eleventyComputed:
 {% set resp = responsabilites.acteurs | findBy("id", p.resp) if p.resp else null %}
 
 <p class="person-meta">
-  {% if parti %}<a class="chip" href="/acteurs/#{{ parti.id }}">{{ parti.nom }}</a>{% else %}<span class="chip">Sans parti</span>{% endif %}
+  {% if parti %}<a class="chip" href="/acteurs/#{{ parti.id }}">{{ parti.nom }}</a>{% else %}<span class="chip">{{ p.etiquette or "Sans parti" }}</span>{% endif %}
   <a class="chip" href="/graphe/?n=pers:{{ p.id }}">◎ Dans le graphe</a>
   <a class="chip" href="/personnes/">Toutes les personnes</a>
 </p>
