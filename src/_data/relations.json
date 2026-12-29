@@ -60,6 +60,39 @@
        "u": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-apres-bart-de-wever-georges-louis-bouchez-sexplique-dans-une-video-OBQJVEUUQZE6HPVPQGU4SHCQ24/"
       }
      ]
+    },
+    {
+     "date": "21 décembre 2026",
+     "texte": "Le MR bloque, dès la première réunion des experts, la déclaration de révision voulue par De Wever pour aller aux élections.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "La Libre, 21/12/2026",
+       "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/21/suite-au-blocage-du-mr-une-majorite-alternative-pourrait-etre-necessaire-pour-reviser-la-constitution-et-acter-le-retour-aux-urnes-MT5NVHGVBNH7VKLOFFYZX4WPEE/"
+      }
+     ]
+    },
+    {
+     "date": "22 décembre 2026",
+     "texte": "De Wever envoie Jan Jambon chez Bouchez. Selon De Standaard, il s'agit de savoir si le MR accepterait la TVA à 22 % ; Bouchez ne répond pas sur ce point.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "Bruzz, 22/12/2026",
+       "u": "https://www.bruzz.be/actua/politiek/mr-blijft-hopen-op-een-doorstart-van-de-federale-regering-2026-12-22"
+      }
+     ]
+    },
+    {
+     "date": "28-29 décembre 2026",
+     "texte": "La nouvelle offre de De Wever à Vooruit repose en partie sur cette hausse de TVA. Le chef de cabinet de Bouchez ne voit pas pourquoi il changerait d'avis.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "21News, 29/12/2026",
+       "u": "https://www.21news.be/tva-a-22-bart-de-wever-relance-les-negociations-pour-sauver-larizona/"
+      }
+     ]
     }
    ]
   },
@@ -120,6 +153,32 @@
       {
        "t": "Le Vif, 14/12/2026",
        "u": "https://www.levif.be/belgique/politique/live/budget-federal/conner-rousseau-sexprime-pour-la-premiere-fois-apres-la-demission-de-de-wever-il-y-a-des-personnes-autour-de-la-table-en-qui-je-naurai-jamais-confiance-1472017/"
+      }
+     ]
+    },
+    {
+     "date": "24 décembre 2026",
+     "texte": "Pendant la trêve, De Wever explore discrètement une relance et pourrait donner « une dernière chance » à Vooruit.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "Business AM, 24/12/2026",
+       "u": "https://fr.businessam.be/pendant-les-vacances-de-noel-de-wever-tente-de-sauver-le-gouvernement-federal-et-pourrait-donner-une-derniere-chance-au-parti-vooruit/"
+      }
+     ]
+    },
+    {
+     "date": "28-29 décembre 2026",
+     "texte": "Nouveau tableau budgétaire avec des concessions sur l'index, l'intervention majorée et la prime de rattrapage. Première réaction de Rousseau « pour le moins réservée » ; De Wever lui demande d'examiner tout le tableau avant de répondre.",
+     "statut": "attribue",
+     "sources": [
+      {
+       "t": "21News, 29/12/2026",
+       "u": "https://www.21news.be/tva-a-22-bart-de-wever-relance-les-negociations-pour-sauver-larizona/"
+      },
+      {
+       "t": "Bruzz/Belga, 29/12/2026",
+       "u": "https://www.bruzz.be/actua/politiek/premier-de-wever-doet-nieuw-voorstel-om-vooruit-toch-weer-aan-boord-te-krijgen-2026-12-29"
       }
      ]
     }
@@ -270,6 +329,21 @@
        "u": "https://www.lalibre.be/belgique/politique-belge/2026/03/20/bart-de-wever-se-fait-remonter-les-bretelles-un-massage-pour-regler-les-tensions-au-sein-de-larizona-voici-les-immanquables-politiques-ALLAHTWNPVHF5JXBTADNYWUW2E/"
       }
      ]
+    },
+    {
+     "date": "22 décembre 2026",
+     "texte": "Jean-Denis Lejeune, élu provincial liégeois, quitte Les Engagés pour le MR, qui en fait son délégué à la justice et aux victimes. Un an plus tôt, le député Michel De Maegd avait fait le chemin inverse.",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "RTBF, 22/12/2026",
+       "u": "https://www.rtbf.be/article/jean-denis-lejeune-quitte-les-engages-et-rejoint-le-mr-11833845"
+      },
+      {
+       "t": "Paris Match, 22/12/2026",
+       "u": "https://www.parismatch.be/actualites/politique/2026/12/22/le-mr-devoile-un-nouveau-membre-bien-connu-des-belges-jean-denis-lejeune-rejoint-le-mouvement-de-georges-louis-bouchez-AM5NT4P7PFGYJBHCNSE4RBGXCU/"
+      }
+     ]
     }
    ]
   },
@@ -411,6 +485,27 @@
       {
        "t": "RTBF, 16/12/2026",
        "u": "https://www.rtbf.be/article/le-royaume-fantome-11830859"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "francken-prevot",
+   "a": "Theo Francken",
+   "b": "Maxime Prévot",
+   "type": "mefiance",
+   "label": "Deux ministres, deux lectures des affaires courantes",
+   "resume": "Le ministre de la Défense et le ministre des Affaires étrangères s'opposent publiquement sur ce qu'un gouvernement démissionnaire peut engager.",
+   "episodes": [
+    {
+     "date": "21-25 décembre 2026",
+     "texte": "Prévot juge « pas opportun » d'engager plusieurs milliards pour onze F-35 en affaires courantes et rappelle que la Belgique fait « ses propres choix en toute souveraineté ». Francken soutient que l'achat est couvert par la loi de programmation militaire et que l'ambassadeur américain « a raison ».",
+     "statut": "confirme",
+     "sources": [
+      {
+       "t": "DH/Belga, 25/12/2026",
+       "u": "https://www.dhnet.be/actu/belgique/2026/12/25/chantage-americain-sur-les-f-35-bill-white-avait-raison-clame-theo-francken-ONX4P42QIZD45CKHY4CYK4KEI4/"
       }
      ]
     }
@@ -944,6 +1039,104 @@
     {
      "t": "P-Magazine, 22/12/2026",
      "u": "https://p-magazine.com/nl/articles/bouchez-vreest-maar-een-tegenstander-de-kiezer"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-21w",
+   "date": "21-22 décembre 2026",
+   "qui": "Bill White",
+   "canal": "Conférence de presse et X",
+   "cible": "Gouvernement belge, F-35",
+   "citation": "Le report de l'achat des F-35 met en danger l'accord de coproduction ; il dit avoir dû en informer Donald Trump.",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Paris Match, 21/12/2026",
+     "u": "https://www.parismatch.be/actualites/monde/2026/12/21/lambassadeur-des-etats-unis-bill-white-met-en-garde-le-gouvernement-belge-il-evoque-de-potentielles-consequences-WCRBIK3335B6BNZMDSCCWZVXSQ/"
+    },
+    {
+     "t": "DH, 22/12/2026",
+     "u": "https://www.dhnet.be/actu/monde/2026/12/22/notre-accord-de-coproduction-est-en-danger-linaction-de-la-belgique-ma-contraint-a-informer-trump-bill-white-en-remet-une-couche-sur-les-f-35-JYMNL6D2FFDHTOPEDX3XZMXUBM/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-22l",
+   "date": "22 décembre 2026",
+   "qui": "Georges-Louis Bouchez",
+   "canal": "Presse",
+   "cible": "Arizona",
+   "citation": "« Aucune relation n'a été rompue. J'ai des contacts avec tout le monde. » Le MR travaille « à trouver une solution pour le gouvernement », pas à une campagne (traduit du néerlandais).",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "Bruzz, 22/12/2026",
+     "u": "https://www.bruzz.be/actua/politiek/mr-blijft-hopen-op-een-doorstart-van-de-federale-regering-2026-12-22"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-22m",
+   "date": "22 décembre 2026",
+   "qui": "Jean-Denis Lejeune",
+   "canal": "Conférence de presse du MR",
+   "cible": "Politique pénale",
+   "citation": "« Les personnes qui sont des chardons, il faut les enlever de la pelouse. » Sur une candidature : « Je suis à la disposition du MR. »",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "RTBF, 22/12/2026",
+     "u": "https://www.rtbf.be/article/jean-denis-lejeune-quitte-les-engages-et-rejoint-le-mr-11833845"
+    },
+    {
+     "t": "Paris Match, 22/12/2026",
+     "u": "https://www.parismatch.be/actualites/politique/2026/12/22/le-mr-devoile-un-nouveau-membre-bien-connu-des-belges-jean-denis-lejeune-rejoint-le-mouvement-de-georges-louis-bouchez-AM5NT4P7PFGYJBHCNSE4RBGXCU/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-25",
+   "date": "25 décembre 2026",
+   "qui": "Theo Francken",
+   "canal": "X",
+   "cible": "Maxime Prévot, F-35",
+   "citation": "L'ambassadeur américain « a raison » ; « de nombreux alliés sont impatients de décrocher ce prestigieux contrat de coproduction ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "DH/Belga, 25/12/2026",
+     "u": "https://www.dhnet.be/actu/belgique/2026/12/25/chantage-americain-sur-les-f-35-bill-white-avait-raison-clame-theo-francken-ONX4P42QIZD45CKHY4CYK4KEI4/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-25b",
+   "date": "Décembre 2026",
+   "qui": "Maxime Prévot",
+   "canal": "Presse",
+   "cible": "Theo Francken, F-35",
+   "citation": "Il n'est pas « opportun » d'engager plusieurs milliards en affaires courantes ; la Belgique fait « ses propres choix en toute souveraineté ».",
+   "statut": "confirme",
+   "sources": [
+    {
+     "t": "DH/Belga, 25/12/2026",
+     "u": "https://www.dhnet.be/actu/belgique/2026/12/25/chantage-americain-sur-les-f-35-bill-white-avait-raison-clame-theo-francken-ONX4P42QIZD45CKHY4CYK4KEI4/"
+    }
+   ]
+  },
+  {
+   "iso": "2026-12-29",
+   "date": "29 décembre 2026",
+   "qui": "Rudy Aernoudt",
+   "canal": "Presse (De Standaard)",
+   "cible": "Bart De Wever, TVA",
+   "citation": "Le chef de cabinet de Bouchez ne voit pas pourquoi le président du MR changerait d'avis sur la hausse générale de la TVA.",
+   "statut": "attribue",
+   "sources": [
+    {
+     "t": "21News, 29/12/2026",
+     "u": "https://www.21news.be/tva-a-22-bart-de-wever-relance-les-negociations-pour-sauver-larizona/"
     }
    ]
   }

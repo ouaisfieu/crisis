@@ -314,6 +314,33 @@
    "alias": [
     "Dilliès"
    ]
+  },
+  {
+   "id": "lejeune",
+   "nom": "Jean-Denis Lejeune",
+   "parti": "mr",
+   "role": "Conseiller provincial à Liège, passé des Engagés au MR le 22 décembre 2026",
+   "alias": [
+    "Lejeune"
+   ]
+  },
+  {
+   "id": "aernoudt",
+   "nom": "Rudy Aernoudt",
+   "parti": "mr",
+   "role": "Chef de cabinet du président du MR",
+   "alias": [
+    "Aernoudt"
+   ]
+  },
+  {
+   "id": "white",
+   "nom": "Bill White",
+   "etiquette": "Diplomate, hors partis belges",
+   "role": "Ambassadeur des États-Unis en Belgique",
+   "alias": [
+    "Bill White"
+   ]
   }
  ],
  "institutions": [
